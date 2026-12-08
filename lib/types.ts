@@ -53,6 +53,8 @@ export interface Spot {
   officialUrl: string
   area: string
   imageUrl?: string | null
+  // 記事の会場名・タイトルから施設を判定する際の別表記(「上野公園」「竹の台広場」「東博」等)
+  aliases?: string[]
 }
 
 // README「5. 管理する情報 - ニュース」準拠

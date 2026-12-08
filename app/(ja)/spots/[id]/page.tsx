@@ -12,13 +12,16 @@ import {
   getFutureEvents,
   getOngoingEvents,
   getPastEvents,
+  getEventStatus,
   getSpot,
   spots,
 } from "@/lib/data"
-import { todayStr } from "@/lib/date"
+import { formatDateRange, formatMonth, todayStr } from "@/lib/date"
+import { getVenueKey, SPOT_HUBS } from "@/lib/spot-venues"
 import { getI18n } from "@/lib/i18n"
 import { absoluteUrl, eventListJsonLd, jsonLdString, pageMetadata, pageUrl } from "@/lib/seo"
-import { articlePath, isListedEvent, type Spot } from "@/lib/types"
+import { articlePath, isEventArticle, isListedEvent, type NewsArticle, type Spot } from "@/lib/types"
+import { EVENT_STATUS_LABELS } from "@/components/elements/card"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 
 // 施設種別→Schema.orgの型。該当が無いものはTouristAttraction
@@ -53,6 +56,44 @@ const getSpotContents = (spot: Spot) => {
   }
 }
 
+// 会場別のイベント(開催中・予定を先に、次に終了済を新しい順)。会場定義のある施設のみ
+const VENUE_LIMIT = 6
+const getVenueGroups = (spot: Spot, today: string) => {
+  const config = SPOT_HUBS[spot.id]
+  if (!config) return []
+  const events = getArticlesBySpot(spot.id).filter(isListedEvent)
+  const rank = (e: (typeof events)[number]) => (getEventStatus(e, today) === "ended" ? 1 : 0)
+  return config.venues
+    .map((venue) => {
+      const inVenue = events
+        .filter((e) => getVenueKey(config, e) === venue.key)
+        .sort(
+          (a, b) =>
+            rank(a) - rank(b) ||
+            (rank(a) === 0
+              ? a.eventStartDate.localeCompare(b.eventStartDate)
+              : b.eventEndDate.localeCompare(a.eventEndDate))
+        )
+      return {
+        venue,
+        active: inVenue.filter((e) => rank(e) === 0).length,
+        total: inVenue.length,
+        events: inVenue.slice(0, VENUE_LIMIT),
+      }
+    })
+    .filter((g) => g.total > 0)
+}
+
+// 終了済イベントを終了月ごとにまとめる(新しい月から)
+const groupByEndMonth = <T extends NewsArticle & { eventEndDate: string }>(events: T[]) => {
+  const groups = new Map<string, T[]>()
+  for (const e of events) {
+    const key = e.eventEndDate.slice(0, 7)
+    groups.set(key, [...(groups.get(key) ?? []), e])
+  }
+  return Array.from(groups.entries())
+}
+
 export const generateStaticParams = () => spots.map((s) => ({ id: s.id }))
 
 export const generateMetadata = async ({
@@ -67,12 +108,15 @@ export const generateMetadata = async ({
   const { t } = i18n
   const spot = i18n.spot(original)
   const { ongoing, future } = getSpotContents(original)
+  const hub = SPOT_HUBS[original.id]
   const metadata = await pageMetadata({
-    title: t({
-      ja: `${spot.name}のイベント・展示情報`,
-      en: `${spot.name}: Events & Exhibitions`,
-      "zh-cn": `${spot.name}活动・展览资讯`,
-    }),
+    title: hub
+      ? t(hub.heading)
+      : t({
+          ja: `${spot.name}のイベント・展示情報`,
+          en: `${spot.name}: Events & Exhibitions`,
+          "zh-cn": `${spot.name}活动・展览资讯`,
+        }),
     description: t({
       ja: `上野の${spot.type}「${spot.name}」で開催中のイベント${ongoing.length}件・今後の開催予定${future.length}件、展示・関連ニュースをまとめて紹介。所在地: ${spot.address}`,
       en: `${ongoing.length} current and ${future.length} upcoming events, exhibitions and news at ${spot.name} (${spot.type}) in Ueno. Address: ${spot.address}`,
@@ -107,6 +151,9 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     .sort((a, b) => Number(b.type === original.type) - Number(a.type === original.type))
     .slice(0, 4)
   const mapUrl = googleMapsUrl(spot.lat, spot.lng)
+  const hub = SPOT_HUBS[original.id]
+  const venueGroups = getVenueGroups(original, todayStr())
+  const pastByMonth = groupByEndMonth(pastEvents)
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -181,11 +228,13 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           {spot.type}
         </span>
         <h1 style={{ fontSize: "1.25rem", margin: "0 0 .5rem" }}>
-          {t({
-            ja: `${spot.name}のイベント・展示情報`,
-            en: `${spot.name}: Events & Exhibitions`,
-            "zh-cn": `${spot.name}活动・展览资讯`,
-          })}
+          {hub
+            ? t(hub.heading)
+            : t({
+                ja: `${spot.name}のイベント・展示情報`,
+                en: `${spot.name}: Events & Exhibitions`,
+                "zh-cn": `${spot.name}活动・展览资讯`,
+              })}
         </h1>
         <p
           style={{
@@ -282,6 +331,59 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         </section>
       )}
 
+      {venueGroups.length > 0 && (
+        <section>
+          <h2 style={sectionHeadingStyle}>
+            {t({ ja: `${spot.name}の会場別イベント`, en: `Events by area in ${spot.name}`, "zh-cn": `${spot.name}各会场的活动` })}
+          </h2>
+          <nav aria-label={t({ ja: "会場", en: "Areas", "zh-cn": "会场" })}>
+            <ul style={{ listStyle: "none", padding: 0, margin: "0 0 1rem", display: "flex", flexWrap: "wrap", gap: ".5rem", fontSize: ".8125rem" }}>
+              {venueGroups.map(({ venue, active, total }) => (
+                <li key={venue.key}>
+                  <a href={`#venue-${venue.key}`} style={{ ...linkStyle, display: "inline-block", border: "1px solid var(--border)", borderRadius: "2px", padding: ".25rem .75rem", textDecoration: "none" }}>
+                    {t(venue.label)}
+                    {t({
+                      ja: `(開催予定${active}件/全${total}件)`,
+                      en: ` (${active} upcoming / ${total})`,
+                      "zh-cn": `(预定${active}/共${total})`,
+                    })}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          {venueGroups.map(({ venue, total, events }) => (
+            <div key={venue.key} id={`venue-${venue.key}`} style={{ marginBottom: "1rem" }}>
+              <h3 style={{ fontSize: ".9375rem", margin: "0 0 .25rem" }}>{t(venue.label)}</h3>
+              <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: ".875rem", lineHeight: 1.9 }}>
+                {events.map((original) => {
+                  const e = i18n.article(original)
+                  return (
+                    <li key={e.id}>
+                      <Link href={articlePath(e)} style={linkStyle}>
+                        {e.title}
+                      </Link>
+                      <span style={{ color: "var(--secondary)", fontSize: ".75rem" }}>
+                        {" "}({t(EVENT_STATUS_LABELS[getEventStatus(e, todayStr())])}・{formatDateRange(e.eventStartDate, e.eventEndDate, locale)})
+                      </span>
+                    </li>
+                  )
+                })}
+              </ul>
+              {total > events.length && (
+                <p style={{ fontSize: ".75rem", color: "var(--secondary)", margin: ".25rem 0 0" }}>
+                  {t({
+                    ja: `ほか${total - events.length}件は下の「終了したイベント」に掲載。`,
+                    en: `${total - events.length} more in "Past events" below.`,
+                    "zh-cn": `其余${total - events.length}场见下方「已结束的活动」。`,
+                  })}
+                </p>
+              )}
+            </div>
+          ))}
+        </section>
+      )}
+
       {exhibitions.length > 0 && (
         <section>
           <h2 style={sectionHeadingStyle}>
@@ -315,22 +417,24 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       {pastEvents.length > 0 && (
         <section>
           <h2 style={sectionHeadingStyle}>{t({ ja: "終了したイベント", en: "Past events", "zh-cn": "已结束的活动" })}</h2>
-          <ul
-            style={{
-              margin: 0,
-              paddingLeft: "1.25rem",
-              fontSize: ".875rem",
-              lineHeight: 1.9,
-            }}
-          >
-            {pastEvents.map(i18n.article).map((e) => (
-              <li key={e.id}>
-                <Link href={articlePath(e)} style={linkStyle}>
-                  {e.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {pastByMonth.map(([month, events]) => (
+            <div key={month} style={{ marginBottom: ".75rem" }}>
+              <h3 style={{ fontSize: ".875rem", margin: "0 0 .25rem" }}>{formatMonth(`${month}-01T00:00:00`, locale)}</h3>
+              <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: ".875rem", lineHeight: 1.9 }}>
+                {events.map(i18n.article).map((e) => (
+                  <li key={e.id}>
+                    <Link href={articlePath(e)} style={linkStyle}>
+                      {e.title}
+                    </Link>
+                    <span style={{ color: "var(--secondary)", fontSize: ".75rem" }}>
+                      {" "}({formatDateRange(e.eventStartDate, e.eventEndDate, locale)}
+                      {isEventArticle(e) && e.eventLocation ? `・${e.eventLocation}` : ""})
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
       )}
 

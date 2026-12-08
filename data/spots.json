@@ -8,7 +8,18 @@
     "lng": 139.7737,
     "officialUrl": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
     "imageUrl": "/images/spots/99896fc2c8f89426.jpg",
-    "id": "ueno-park"
+    "id": "ueno-park",
+    "aliases": [
+      "上野公園",
+      "竹の台広場",
+      "竹の台（噴水）広場",
+      "噴水広場",
+      "噴水前広場",
+      "弁天門前広場",
+      "袴腰広場",
+      "不忍池",
+      "水上音楽堂"
+    ]
   },
   {
     "name": "東京都美術館",
@@ -19,7 +30,10 @@
     "lng": 139.7727,
     "officialUrl": "https://www.tobikan.jp/exhibition/",
     "imageUrl": "/images/spots/52a9ec8596ee63aa.jpg",
-    "id": "tobikan"
+    "id": "tobikan",
+    "aliases": [
+      "都美館"
+    ]
   },
   {
     "id": "tnm",
@@ -30,7 +44,11 @@
     "lng": 139.7765,
     "officialUrl": "https://www.tnm.jp/modules/r_free_page/index.php?id=1255",
     "area": "上野公園",
-    "imageUrl": "/images/spots/f6a8227c5c9536ed.jpg"
+    "imageUrl": "/images/spots/f6a8227c5c9536ed.jpg",
+    "aliases": [
+      "東博",
+      "トーハク"
+    ]
   },
   {
     "name": "国立科学博物館",
@@ -41,7 +59,10 @@
     "lng": 139.7756,
     "officialUrl": "https://www.kahaku.go.jp/tenji/exhibitions.html",
     "imageUrl": "/images/spots/2c562dcb4916cde2.webp",
-    "id": "kahaku"
+    "id": "kahaku",
+    "aliases": [
+      "科博"
+    ]
   },
   {
     "name": "上野動物園",
@@ -63,7 +84,10 @@
     "lng": 139.7746,
     "officialUrl": "https://www.0101.co.jp/058/",
     "imageUrl": "/images/spots/20b0b3038e21fd4d.webp",
-    "id": "ueno-marui"
+    "id": "ueno-marui",
+    "aliases": [
+      "マルイ上野"
+    ]
   },
   {
     "name": "エキュート上野",
@@ -74,7 +98,11 @@
     "lng": 139.7773,
     "officialUrl": "https://www.ecute.jp/ueno/",
     "imageUrl": "/images/spots/5e3349fbed856780.jpg",
-    "id": "ecute-ueno"
+    "id": "ecute-ueno",
+    "aliases": [
+      "ecute上野",
+      "ecute 上野"
+    ]
   },
   {
     "name": "松坂屋上野店",
@@ -85,7 +113,10 @@
     "lng": 139.7745,
     "officialUrl": "https://www.matsuzakaya.co.jp/ueno/",
     "imageUrl": "/images/spots/262f86b05291ebef.jpg",
-    "id": "matsuzakaya-ueno"
+    "id": "matsuzakaya-ueno",
+    "aliases": [
+      "松坂屋上野"
+    ]
   },
   {
     "name": "上野の森美術館",
@@ -107,7 +138,12 @@
     "lng": 139.7719,
     "officialUrl": "https://museum.geidai.ac.jp/",
     "imageUrl": "/images/spots/78b6f4c23bede14e.jpg",
-    "id": "geidai"
+    "id": "geidai",
+    "aliases": [
+      "東京芸術大学大学美術館",
+      "藝大美術館",
+      "芸大美術館"
+    ]
   },
   {
     "name": "国立西洋美術館",
@@ -118,7 +154,10 @@
     "lng": 139.776,
     "officialUrl": "https://www.nmwa.go.jp/jp/",
     "imageUrl": "/images/spots/7eaa7e398ef1bf22.jpg",
-    "id": "nmwa"
+    "id": "nmwa",
+    "aliases": [
+      "西洋美術館"
+    ]
   },
   {
     "name": "台東区立したまちミュージアム",
@@ -129,7 +168,11 @@
     "lng": 139.7727,
     "officialUrl": "https://www.taitogeibun.net/shitamachi/",
     "imageUrl": "/images/spots/be1782bda1bf0c37.jpg",
-    "id": "shitamachi-museum"
+    "id": "shitamachi-museum",
+    "aliases": [
+      "したまちミュージアム",
+      "下町風俗資料館"
+    ]
   },
   {
     "name": "東京文化会館",
@@ -162,7 +205,10 @@
     "lng": 139.7731,
     "officialUrl": "https://www.taitogeibun.net/sougakudou/",
     "imageUrl": "/images/spots/39d2be8f746b6bb2.jpg",
-    "id": "sougakudou"
+    "id": "sougakudou",
+    "aliases": [
+      "奏楽堂"
+    ]
   },
   {
     "name": "不忍池辯天堂",
@@ -173,7 +219,12 @@
     "lng": 139.7713,
     "officialUrl": "https://bentendo.kaneiji.jp/",
     "imageUrl": "/images/spots/38026c176e38cd85.jpg",
-    "id": "bentendo"
+    "id": "bentendo",
+    "aliases": [
+      "不忍池弁天堂",
+      "弁天堂",
+      "辯天堂"
+    ]
   },
   {
     "id": "kyu-iwasaki-tei",
@@ -184,6 +235,9 @@
     "lng": 139.7675,
     "officialUrl": "https://www.tokyo-park.or.jp/park/kyu-iwasaki-tei/index.html",
     "area": "池之端",
-    "imageUrl": "/images/spots/e6b0185c839cd308.jpg"
+    "imageUrl": "/images/spots/e6b0185c839cd308.jpg",
+    "aliases": [
+      "旧岩崎邸"
+    ]
   }
 ]
