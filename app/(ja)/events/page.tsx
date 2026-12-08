@@ -12,6 +12,7 @@ import { todayStr } from "@/lib/date"
 import { EVENT_FEATURE_KEYS, getEventFeature } from "@/lib/event-features"
 import { getI18n, type Texts } from "@/lib/i18n"
 import { eventListJsonLd, jsonLdString, pageMetadata } from "@/lib/seo"
+import { articlePath } from "@/lib/types"
 
 const TITLES: Texts = { ja: "上野のイベント情報", en: "Events in Ueno", "zh-cn": "上野活动资讯" }
 
@@ -166,7 +167,7 @@ const Page: FC = async () => {
           <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: ".875rem", lineHeight: 1.9 }}>
             {past.map(i18n.article).map((e) => (
               <li key={e.id}>
-                <Link href={`/events/${e.id}`} style={{ color: "var(--accent)" }}>
+                <Link href={articlePath(e)} style={{ color: "var(--accent)" }}>
                   {e.title}
                 </Link>
               </li>

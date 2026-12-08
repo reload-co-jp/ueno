@@ -1,6 +1,6 @@
 import { Link } from "@/components/elements/link"
 import { FC, ReactNode } from "react"
-import { NewsArticle, Spot, Store, isEventArticle } from "@/lib/types"
+import { articlePath, NewsArticle, Spot, Store, isEventArticle } from "@/lib/types"
 import { getEventStatus, type EventStatus } from "@/lib/data"
 import { formatDate, formatDateRange, todayStr } from "@/lib/date"
 import { getI18n, type Texts } from "@/lib/i18n"
@@ -72,7 +72,7 @@ export const ArticleCard: FC<{ article: NewsArticle }> = async ({
   const status = isEvent ? getEventStatus(article, todayStr()) : "upcoming"
   return (
     <Link
-      href={isEvent ? `/events/${article.id}` : `/articles/${article.id}`}
+      href={articlePath(article)}
       className="card"
     >
       <Media image={image} fallback={label} />

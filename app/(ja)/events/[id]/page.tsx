@@ -8,6 +8,7 @@ import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, CardGrid, EVENT_STATUS_LABELS, EventStatusBadge } from "@/components/elements/card"
 import { RelatedLinks } from "@/components/elements/related-links"
 import { SpotEvents } from "@/components/elements/spot-events"
+import { EventSeries, NextEditionNote } from "@/components/elements/event-series"
 import { getArticleImageUrl, getEvent, getRelatedArticles, getArticleSpots, getStore, allArticles, getPrimaryArticle, getEventStatus } from "@/lib/data"
 import { formatDate, formatDateRange, todayStr } from "@/lib/date"
 import { EVENT_FEATURE_KEYS, getEventFeature } from "@/lib/event-features"
@@ -21,11 +22,11 @@ import {
   parseFeeYen,
   SITE_NAMES,
 } from "@/lib/seo"
-import { isEventArticle } from "@/lib/types"
+import { articlePath, hasEventPage } from "@/lib/types"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 
 export const generateStaticParams = () =>
-  allArticles.filter(isEventArticle).map((e) => ({ id: e.id }))
+  allArticles.filter(hasEventPage).map((e) => ({ id: e.id }))
 
 export const generateMetadata = async ({
   params,
@@ -39,7 +40,7 @@ export const generateMetadata = async ({
   const { locale } = i18n
   const event = i18n.article(original)
   // 重複記事は先行記事を正規URLとする
-  const alternates = localeAlternates(locale, `/events/${(getPrimaryArticle(original) ?? original).id}`)
+  const alternates = localeAlternates(locale, articlePath(getPrimaryArticle(original) ?? original))
   const imageUrl = getArticleImageUrl(original)
   const description = articleDescription(original, locale)
   // 「イベント名｜開催日・会場」。会場は短い表記の場合のみ(長いtitleを避ける)
@@ -175,6 +176,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         {formatDateRange(event.eventStartDate, event.eventEndDate, locale)}
       </p>
       <p style={{ fontSize: ".75rem", color: "var(--secondary)", margin: 0 }}>{event.area}</p>
+      <NextEditionNote article={original} />
       {status === "ended" && (
         <p role="note" style={{ fontSize: ".875rem", margin: 0, padding: ".5rem .875rem", background: "var(--green-soft)" }}>
           {t({
@@ -276,6 +278,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           </CardGrid>
         </div>
       )}
+
+      <EventSeries article={original} />
 
       <SpotEvents excludeId={original.id} spots={relatedSpots} />
 

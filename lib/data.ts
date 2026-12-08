@@ -1,7 +1,7 @@
 import storesJson from "@/data/stores.json"
 import spotsJson from "@/data/spots.json"
 import newsJson from "@/data/news.json"
-import { isEventArticle, type Store, type Spot, type NewsArticle, type Category } from "@/lib/types"
+import { hasEventPage, isEventArticle, isListedEvent, type Store, type Spot, type NewsArticle, type Category } from "@/lib/types"
 
 export const stores = storesJson as Store[]
 export const spots = spotsJson as Spot[]
@@ -38,7 +38,7 @@ export const getStore = (id: string) => stores.find((s) => s.id === id)
 export const getSpot = (id: string) => spots.find((s) => s.id === id)
 export const getArticle = (id: string) => allArticles.find((n) => n.id === id)
 // イベントもnews.json内のcategory: "event"記事として管理する
-export const getEvent = (id: string) => allArticles.find((n) => n.id === id && isEventArticle(n))
+export const getEvent = (id: string) => allArticles.find((n) => n.id === id && hasEventPage(n))
 
 // 記事に画像が無い場合、関連スポット(会場名一致を優先)の画像をフォールバックとして使う。
 // altは画像の実際の被写体に合わせ、フォールバック時は施設名にする
@@ -97,13 +97,37 @@ export const getArticlesByArea = (area: string) =>
 export const getArticlesByStore = (storeId: string) =>
   news.filter((n) => n.relatedStoreIds.includes(storeId))
 
-// relatedSpotIdsに加え、会場名・タイトルに施設名を含む記事も施設に紐付ける(収集時の紐付け漏れを補完)
+// 施設名・別表記を長い順に照合する。一致部分は伏せ字にし、短い表記の二重一致
+// (「不忍池辯天堂」内の「不忍池」等)を防ぐ
+const SPOT_NAME_ENTRIES = spots
+  .flatMap((s) => [s.name, ...(s.aliases ?? [])].map((name) => ({ id: s.id, name })))
+  .sort((a, b) => b.name.length - a.name.length)
+
+// 住所の括弧書き「（東京都台東区上野公園13-9）」や「上野公園7-20」は施設の所在地表記であり、
+// 会場が上野公園であることを意味しないため照合前に除く
+const stripAddresses = (text: string) =>
+  text
+    .replace(/[（(][^）)]*(?:東京都|台東区|丁目|\d+-\d+)[^）)]*[）)]/g, " ")
+    .replace(/上野公園\s*[0-9０-９]/g, " ")
+
+const matchSpotIds = (text: string) => {
+  let rest = stripAddresses(text)
+  const ids: string[] = []
+  for (const { id, name } of SPOT_NAME_ENTRIES) {
+    if (!rest.includes(name)) continue
+    ids.push(id)
+    rest = rest.split(name).join("□")
+  }
+  return ids
+}
+
+// relatedSpotIdsに加え、会場名・タイトルに施設名(別表記含む)を含む記事も施設に紐付ける(収集時の紐付け漏れを補完)。
+// 本文・概要は主催者名や周辺施設の紹介を含み誤判定が多いため対象外
 const articleSpotIdsCache = new Map<string, string[]>()
 export const getArticleSpotIds = (article: NewsArticle): string[] => {
   const cached = articleSpotIdsCache.get(article.id)
   if (cached) return cached
-  const text = `${article.eventLocation ?? ""} ${article.title}`
-  const matched = spots.filter((s) => text.includes(s.name)).map((s) => s.id)
+  const matched = matchSpotIds(`${article.eventLocation ?? ""} ${article.title}`)
   // 会場名・タイトルで一致した施設を先頭に(収集時の紐付けより会場の特定精度が高い)
   const ids = Array.from(new Set([...matched, ...article.relatedSpotIds]))
   articleSpotIdsCache.set(article.id, ids)
@@ -153,9 +177,10 @@ export const getRelatedArticles = (article: NewsArticle, limit = 3) =>
     .slice(0, limit)
     .map(({ n }) => n)
 
+// イベント一覧・特集・月別アーカイブの母集合(POP UPは /popup/ で扱うため除く)
 export const getUpcomingEvents = () =>
   news
-    .filter(isEventArticle)
+    .filter(isListedEvent)
     .sort((a, b) => b.eventStartDate.localeCompare(a.eventStartDate))
 
 const toDateOnly = (iso: string) => iso.slice(0, 10)
@@ -252,3 +277,59 @@ export const getGourmetNewOpenings = () =>
       return hasGourmetStore || GOURMET_KEYWORDS.some((kw) => n.title.includes(kw))
     })
     .sort(compareArticles)
+
+// POP UP・期間限定ショップを開催状態別に分ける(/popup/ 用)。開催期間が本文から読み取れない記事はundated
+export const getPopups = (today: string) => {
+  const all = getArticlesByCategory("popup")
+  const dated = all.filter(isEventArticle)
+  return {
+    ongoing: dated
+      .filter((e) => getEventStatus(e, today) === "ongoing")
+      .sort((a, b) => compareEventsBySchedule(a, b, today)),
+    future: dated
+      .filter((e) => getEventStatus(e, today) === "upcoming")
+      .sort((a, b) => a.eventStartDate.localeCompare(b.eventStartDate)),
+    past: dated
+      .filter((e) => getEventStatus(e, today) === "ended")
+      .sort((a, b) => b.eventEndDate.localeCompare(a.eventEndDate)),
+    undated: all.filter((a) => !isEventArticle(a)),
+  }
+}
+
+// 毎年・定期開催イベントの別開催回(「第2回いも煮会」と翌年の「第3回いも煮会」等)。
+// 回数・西暦・Vol.表記を除いたタイトルが前方一致し、開催時期が180日以上離れている記事を同シリーズとみなす
+// (同じ開催回の別記事を誤って結び付けないため)。終了した回から次回開催への導線に使う
+const SERIES_MIN_KEY_LENGTH = 6
+const SERIES_MIN_GAP_DAYS = 180
+const seriesKey = (title: string) =>
+  title
+    .normalize("NFKC")
+    .replace(/【[^】]*】/g, "")
+    .replace(/第\s*\d+\s*回/g, "")
+    .replace(/20\d\d\s*年?/g, "")
+    .replace(/vol\.?\s*\d+/gi, "")
+    .replace(/[「」『』“”"'\s・、。!?～〜~\-–—()（）:：]/g, "")
+    .toLowerCase()
+const editionTime = (a: NewsArticle) => new Date(a.eventStartDate ?? a.publishedAt).getTime()
+const SERIES_CATEGORIES: Category[] = ["event", "exhibition"]
+
+export const getSeriesArticles = (article: NewsArticle) => {
+  if (!SERIES_CATEGORIES.includes(article.category)) return []
+  const key = seriesKey(article.title)
+  if (key.length < SERIES_MIN_KEY_LENGTH) return []
+  return news
+    .filter((other) => {
+      if (other.id === article.id || !SERIES_CATEGORIES.includes(other.category)) return false
+      const otherKey = seriesKey(other.title)
+      const [short, long] = key.length <= otherKey.length ? [key, otherKey] : [otherKey, key]
+      if (short.length < SERIES_MIN_KEY_LENGTH || !long.startsWith(short)) return false
+      return Math.abs(editionTime(other) - editionTime(article)) >= SERIES_MIN_GAP_DAYS * DAY_MS
+    })
+    .sort((a, b) => editionTime(b) - editionTime(a))
+}
+
+// この回より後に開催される(または公開された)最も近い回
+export const getNextEdition = (article: NewsArticle) =>
+  getSeriesArticles(article)
+    .filter((other) => editionTime(other) > editionTime(article))
+    .at(-1)

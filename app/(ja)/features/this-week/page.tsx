@@ -10,7 +10,7 @@ import { formatShortRange, thisWeekRange, toDateStr, todayStr } from "@/lib/date
 import { getEventFeature } from "@/lib/event-features"
 import { getI18n, type Texts } from "@/lib/i18n"
 import { eventListJsonLd, jsonLdString, pageMetadata } from "@/lib/seo"
-import type { NewsArticle } from "@/lib/types"
+import { articlePath, type NewsArticle } from "@/lib/types"
 
 const TITLES: Texts = {
   ja: "今週の上野｜イベント・展示・新店舗",
@@ -157,7 +157,7 @@ const Page: FC = async () => {
           <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: ".875rem", lineHeight: 1.9 }}>
             {weekend.events.map(i18n.article).map((e) => (
               <li key={e.id}>
-                <Link href={`/events/${e.id}`} style={{ color: "var(--accent)" }}>
+                <Link href={articlePath(e)} style={{ color: "var(--accent)" }}>
                   {e.title}
                 </Link>
               </li>

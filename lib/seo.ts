@@ -9,7 +9,7 @@ import {
   type Locale,
   type Texts,
 } from "@/lib/i18n"
-import { isEventArticle, type NewsArticle } from "@/lib/types"
+import { articlePath, isEventArticle, type NewsArticle } from "@/lib/types"
 
 export const SITE_URL = "https://ueno.reload.co.jp"
 export const SITE_NAME = "上野ライブ"
@@ -98,7 +98,7 @@ export const eventListJsonLd = (
         eventStatus: "https://schema.org/EventScheduled",
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
         location: { "@type": "Place", name: e.eventLocation ?? e.area },
-        url: pageUrl(localePath(locale, `/events/${e.id}`)),
+        url: pageUrl(localePath(locale, articlePath(e))),
       },
     })),
 })

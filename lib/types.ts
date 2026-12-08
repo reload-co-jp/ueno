@@ -53,6 +53,8 @@ export interface Spot {
   officialUrl: string
   area: string
   imageUrl?: string | null
+  // 記事の会場名・タイトルから施設を判定する際の別表記(「上野公園」「竹の台広場」「東博」等)
+  aliases?: string[]
 }
 
 // README「5. 管理する情報 - ニュース」準拠
@@ -81,6 +83,9 @@ export interface NewsArticle {
   eventFee?: string
   eventOrganizer?: string
   eventOfficialUrl?: string
+  // 公開後に本文の「イベント情報」から開催日を補完した記事。既に /articles/[id] で検索流入があるため
+  // URLを維持し、/events/[id] ページは生成しない(scripts/10-backfill-event-info.ts で設定)
+  keepArticleUrl?: boolean
 }
 
 // イベント記事(開催日時を持つ記事)の型ガード。カテゴリはevent以外(展示会/POP UP等)もありうる
@@ -88,6 +93,23 @@ export const isEventArticle = (
   article: NewsArticle
 ): article is NewsArticle & { eventStartDate: string; eventEndDate: string } =>
   !!article.eventStartDate && !!article.eventEndDate
+
+// イベント個別ページ(/events/[id])を持つ記事か
+export const hasEventPage = (
+  article: NewsArticle
+): article is NewsArticle & { eventStartDate: string; eventEndDate: string } =>
+  isEventArticle(article) && !article.keepArticleUrl
+
+// 記事の正規パス。イベントページを持つ記事は /events/[id]、それ以外は /articles/[id]。
+// 一覧・関連記事・sitemap・canonical等、記事へのリンクはすべてこれを使う
+export const articlePath = (article: NewsArticle) =>
+  hasEventPage(article) ? `/events/${article.id}` : `/articles/${article.id}`
+
+// イベント一覧(/events/・特集・月別)に掲載する記事。POP UPは /popup/ で開催期間別に扱う
+export const isListedEvent = (
+  article: NewsArticle
+): article is NewsArticle & { eventStartDate: string; eventEndDate: string } =>
+  isEventArticle(article) && article.category !== "popup"
 
 // 翻訳スクリプト(scripts/9-translate.ts)が生成。hashは翻訳元の日本語フィールドのハッシュ(差分翻訳用)
 export const ARTICLE_TRANSLATABLE_FIELDS = [

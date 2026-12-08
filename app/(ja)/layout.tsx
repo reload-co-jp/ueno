@@ -25,7 +25,7 @@ import {
   LOCALE_META,
   type Texts,
 } from "@/lib/i18n"
-import { isEventArticle } from "@/lib/types"
+import { articlePath } from "@/lib/types"
 import {
   jsonLdString,
   localeAlternates,
@@ -100,7 +100,7 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
     .filter((a) => isArticleTranslated(a.id, locale))
     .slice(0, 5)
     .map((a) => ({
-      href: path(isEventArticle(a) ? `/events/${a.id}` : `/articles/${a.id}`),
+      href: path(articlePath(a)),
       title: article(a).title,
     }))
   const siteName = SITE_NAMES[locale]

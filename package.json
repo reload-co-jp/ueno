@@ -21,7 +21,8 @@
     "enrich-articles": "tsx scripts/7-enrich-articles.ts",
     "translate": "tsx scripts/9-translate.ts",
     "admin": "tsx scripts/admin-server.ts",
-    "pipeline": "pnpm scrape && pnpm extract && pnpm dedupe-and-link && pnpm generate-articles && pnpm publish-drafts && pnpm translate"
+    "pipeline": "pnpm scrape && pnpm extract && pnpm dedupe-and-link && pnpm generate-articles && pnpm publish-drafts && pnpm translate",
+    "backfill-event-info": "tsx scripts/10-backfill-event-info.ts"
   },
   "keywords": [],
   "author": "",
