@@ -3,7 +3,7 @@
 import { compareArticles, getFutureEvents, getOngoingEvents, getPastEvents, news, spots, stores } from "@/lib/data"
 import { formatDotDate, formatEventSpan, todayStr } from "@/lib/date"
 import { categoryLabel, localizeArticle, localizeSpot, localizeStore, type Locale, type Texts } from "@/lib/i18n"
-import { isEventArticle } from "@/lib/types"
+import { articlePath, isListedEvent } from "@/lib/types"
 
 export interface SearchEntry {
   // 種別ラベル(イベント・スポット等)
@@ -55,7 +55,7 @@ export const buildSearchIndex = (locale: Locale): SearchEntry[] => {
     return {
       k,
       t: a.title,
-      h: `/events/${a.id}`,
+      h: articlePath(a),
       d: [formatEventSpan(a.eventStartDate, a.eventEndDate), a.eventLocation].filter(Boolean).join(" ・ "),
       s: text(a.title, e.title, a.eventLocation, a.area, a.eventFee, categoryLabel(a.category, locale), a.summary),
     }
@@ -74,14 +74,14 @@ export const buildSearchIndex = (locale: Locale): SearchEntry[] => {
       return { k: kind("store"), t: s.name, h: `/stores/${s.id}`, d: s.category, s: text(s.name, original.name, s.category, s.address, s.area) }
     }),
     ...news
-      .filter((n) => !isEventArticle(n))
+      .filter((n) => !isListedEvent(n))
       .sort(compareArticles)
       .map((n) => {
         const a = localizeArticle(n, locale)
         return {
           k: categoryLabel(a.category, locale),
           t: a.title,
-          h: `/articles/${a.id}`,
+          h: articlePath(a),
           d: formatDotDate(a.publishedAt),
           s: text(a.title, n.title, a.area, categoryLabel(a.category, locale), a.summary),
         }

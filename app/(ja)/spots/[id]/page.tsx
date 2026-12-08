@@ -18,7 +18,7 @@ import {
 import { todayStr } from "@/lib/date"
 import { getI18n } from "@/lib/i18n"
 import { absoluteUrl, eventListJsonLd, jsonLdString, pageMetadata, pageUrl } from "@/lib/seo"
-import { isEventArticle, type Spot } from "@/lib/types"
+import { articlePath, isListedEvent, type Spot } from "@/lib/types"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 
 // 施設種別→Schema.orgの型。該当が無いものはTouristAttraction
@@ -49,7 +49,7 @@ const getSpotContents = (spot: Spot) => {
     pastEvents: getPastEvents(today).filter(
       (e) => isAtSpot(e) && e.category !== "exhibition"
     ),
-    news: rest.filter((a) => a.category !== "exhibition" && !isEventArticle(a)),
+    news: rest.filter((a) => a.category !== "exhibition" && !isListedEvent(a)),
   }
 }
 
@@ -325,7 +325,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           >
             {pastEvents.map(i18n.article).map((e) => (
               <li key={e.id}>
-                <Link href={`/events/${e.id}`} style={linkStyle}>
+                <Link href={articlePath(e)} style={linkStyle}>
                   {e.title}
                 </Link>
               </li>

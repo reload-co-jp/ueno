@@ -21,11 +21,11 @@ import {
   parseFeeYen,
   SITE_NAMES,
 } from "@/lib/seo"
-import { isEventArticle } from "@/lib/types"
+import { articlePath, hasEventPage } from "@/lib/types"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 
 export const generateStaticParams = () =>
-  allArticles.filter(isEventArticle).map((e) => ({ id: e.id }))
+  allArticles.filter(hasEventPage).map((e) => ({ id: e.id }))
 
 export const generateMetadata = async ({
   params,
@@ -39,7 +39,7 @@ export const generateMetadata = async ({
   const { locale } = i18n
   const event = i18n.article(original)
   // 重複記事は先行記事を正規URLとする
-  const alternates = localeAlternates(locale, `/events/${(getPrimaryArticle(original) ?? original).id}`)
+  const alternates = localeAlternates(locale, articlePath(getPrimaryArticle(original) ?? original))
   const imageUrl = getArticleImageUrl(original)
   const description = articleDescription(original, locale)
   // 「イベント名｜開催日・会場」。会場は短い表記の場合のみ(長いtitleを避ける)

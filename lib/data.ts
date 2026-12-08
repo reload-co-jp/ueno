@@ -1,7 +1,7 @@
 import storesJson from "@/data/stores.json"
 import spotsJson from "@/data/spots.json"
 import newsJson from "@/data/news.json"
-import { isEventArticle, type Store, type Spot, type NewsArticle, type Category } from "@/lib/types"
+import { hasEventPage, isEventArticle, isListedEvent, type Store, type Spot, type NewsArticle, type Category } from "@/lib/types"
 
 export const stores = storesJson as Store[]
 export const spots = spotsJson as Spot[]
@@ -38,7 +38,7 @@ export const getStore = (id: string) => stores.find((s) => s.id === id)
 export const getSpot = (id: string) => spots.find((s) => s.id === id)
 export const getArticle = (id: string) => allArticles.find((n) => n.id === id)
 // イベントもnews.json内のcategory: "event"記事として管理する
-export const getEvent = (id: string) => allArticles.find((n) => n.id === id && isEventArticle(n))
+export const getEvent = (id: string) => allArticles.find((n) => n.id === id && hasEventPage(n))
 
 // 記事に画像が無い場合、関連スポット(会場名一致を優先)の画像をフォールバックとして使う。
 // altは画像の実際の被写体に合わせ、フォールバック時は施設名にする
@@ -153,9 +153,10 @@ export const getRelatedArticles = (article: NewsArticle, limit = 3) =>
     .slice(0, limit)
     .map(({ n }) => n)
 
+// イベント一覧・特集・月別アーカイブの母集合(POP UPは /popup/ で扱うため除く)
 export const getUpcomingEvents = () =>
   news
-    .filter(isEventArticle)
+    .filter(isListedEvent)
     .sort((a, b) => b.eventStartDate.localeCompare(a.eventStartDate))
 
 const toDateOnly = (iso: string) => iso.slice(0, 10)
@@ -252,3 +253,21 @@ export const getGourmetNewOpenings = () =>
       return hasGourmetStore || GOURMET_KEYWORDS.some((kw) => n.title.includes(kw))
     })
     .sort(compareArticles)
+
+// POP UP・期間限定ショップを開催状態別に分ける(/popup/ 用)。開催期間が本文から読み取れない記事はundated
+export const getPopups = (today: string) => {
+  const all = getArticlesByCategory("popup")
+  const dated = all.filter(isEventArticle)
+  return {
+    ongoing: dated
+      .filter((e) => getEventStatus(e, today) === "ongoing")
+      .sort((a, b) => compareEventsBySchedule(a, b, today)),
+    future: dated
+      .filter((e) => getEventStatus(e, today) === "upcoming")
+      .sort((a, b) => a.eventStartDate.localeCompare(b.eventStartDate)),
+    past: dated
+      .filter((e) => getEventStatus(e, today) === "ended")
+      .sort((a, b) => b.eventEndDate.localeCompare(a.eventEndDate)),
+    undated: all.filter((a) => !isEventArticle(a)),
+  }
+}

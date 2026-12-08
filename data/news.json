@@ -375,7 +375,10 @@
     "imageUrl": "/images/articles/ab3cc6272112431f.jpg",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000122.000166988.html"
-    ]
+    ],
+    "eventStartDate": "2026-08-28",
+    "eventEndDate": "2026-09-06",
+    "keepArticleUrl": true
   },
   {
     "id": "21",
@@ -390,7 +393,11 @@
     "imageUrl": "/images/articles/50ad76fa246539b6.png",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000029.000023229.html"
-    ]
+    ],
+    "eventStartDate": "2026-09-19",
+    "eventEndDate": "2026-11-03",
+    "eventLocation": "上野東照宮ぼたん苑（東京都台東区上野公園9-88）",
+    "keepArticleUrl": true
   },
   {
     "id": "22",
@@ -444,7 +451,10 @@
     "imageUrl": "/images/articles/0ddd218e57745b56.jpg",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000008937.000016064.html"
-    ]
+    ],
+    "eventStartDate": "2026-05-29",
+    "eventEndDate": "2026-06-07",
+    "keepArticleUrl": true
   },
   {
     "id": "25",
@@ -461,7 +471,10 @@
     "imageUrl": "/images/articles/c08ff8cd15a70337.jpg",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000114.000141077.html"
-    ]
+    ],
+    "eventStartDate": "2026-04-10",
+    "eventEndDate": "2026-04-19",
+    "keepArticleUrl": true
   },
   {
     "id": "26",
@@ -495,7 +508,11 @@
     "imageUrl": "/images/articles/50dd993158494997.jpg",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000009.000132826.html"
-    ]
+    ],
+    "eventStartDate": "2025-12-26",
+    "eventEndDate": "2026-01-05",
+    "eventLocation": "上野マルイ5F イベントスペース",
+    "keepArticleUrl": true
   },
   {
     "id": "28",
@@ -513,7 +530,11 @@
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000233.000036261.html",
       "https://prtimes.jp/topics/keywords/%E4%B8%8A%E9%87%8E%E3%83%9E%E3%83%AB%E3%82%A4"
-    ]
+    ],
+    "eventStartDate": "2025-12-22",
+    "eventEndDate": "2026-01-08",
+    "eventLocation": "1階イベントスペース",
+    "keepArticleUrl": true
   },
   {
     "id": "29",
@@ -530,7 +551,11 @@
     "imageUrl": "/images/articles/1e203741f34b077b.jpg",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000661.000059072.html"
-    ]
+    ],
+    "eventStartDate": "2025-07-04",
+    "eventEndDate": "2025-07-13",
+    "eventLocation": "上野マルイ 5F",
+    "keepArticleUrl": true
   },
   {
     "id": "30",
@@ -547,7 +572,11 @@
     "imageUrl": "/images/articles/487654cb7a79d0f1.png",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000203.000026677.html"
-    ]
+    ],
+    "eventStartDate": "2025-04-04",
+    "eventEndDate": "2025-04-20",
+    "eventLocation": "上野マルイ 5階 カレンダリウム（東京都台東区上野6丁目15-1）",
+    "keepArticleUrl": true
   },
   {
     "id": "31",
@@ -582,7 +611,11 @@
     "imageUrl": "/images/articles/caef09f4b492788a.jpg",
     "sources": [
       "https://prtimes.jp/main/html/rd/p/000000460.000029654.html"
-    ]
+    ],
+    "eventStartDate": "2024-11-29",
+    "eventEndDate": "2024-12-15",
+    "eventLocation": "上野マルイ5階",
+    "keepArticleUrl": true
   },
   {
     "id": "33",
@@ -1588,7 +1621,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "imageUrl": "/images/articles/6c43c50a5275266d.jpg",
-    "duplicateOf": "189"
+    "duplicateOf": "189",
+    "eventStartDate": "2026-09-20",
+    "eventEndDate": "2026-09-22",
+    "eventLocation": "JMFビル高田馬場（Primegate高田馬場）2F（東京都新宿区高田馬場2-13-2）",
+    "keepArticleUrl": true
   },
   {
     "id": "99",
@@ -1624,7 +1661,10 @@
       "ueno-marui"
     ],
     "imageUrl": "/images/articles/48165c3a04b275b9.jpg",
-    "duplicateOf": "25"
+    "duplicateOf": "25",
+    "eventStartDate": "2026-04-10",
+    "eventEndDate": "2026-04-19",
+    "keepArticleUrl": true
   },
   {
     "id": "101",
@@ -1660,7 +1700,11 @@
       "ueno-marui"
     ],
     "imageUrl": "/images/articles/f5da67ea459ae2ab.jpg",
-    "duplicateOf": "32"
+    "duplicateOf": "32",
+    "eventStartDate": "2024-11-29",
+    "eventEndDate": "2024-12-15",
+    "eventLocation": "上野マルイ5階",
+    "keepArticleUrl": true
   },
   {
     "id": "103",
@@ -1678,7 +1722,10 @@
       "ueno-marui"
     ],
     "imageUrl": null,
-    "duplicateOf": "25"
+    "duplicateOf": "25",
+    "eventStartDate": "2026-04-10",
+    "eventEndDate": "2026-04-19",
+    "keepArticleUrl": true
   },
   {
     "id": "104",
@@ -1696,7 +1743,10 @@
       "ueno-marui"
     ],
     "imageUrl": null,
-    "duplicateOf": "25"
+    "duplicateOf": "25",
+    "eventStartDate": "2026-04-10",
+    "eventEndDate": "2026-04-19",
+    "keepArticleUrl": true
   },
   {
     "id": "105",
@@ -1714,7 +1764,11 @@
       "ueno-marui"
     ],
     "imageUrl": "/images/articles/f57935a407e9ceb3.jpg",
-    "duplicateOf": "28"
+    "duplicateOf": "28",
+    "eventStartDate": "2025-12-22",
+    "eventEndDate": "2026-01-08",
+    "eventLocation": "上野マルイ 1階イベントスペース",
+    "keepArticleUrl": true
   },
   {
     "id": "106",
@@ -1730,7 +1784,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "imageUrl": "/images/articles/b3bc0e8ac20a5c93.jpg",
-    "duplicateOf": "29"
+    "duplicateOf": "29",
+    "eventStartDate": "2025-07-04",
+    "eventEndDate": "2025-07-13",
+    "eventLocation": "上野マルイ 5F",
+    "keepArticleUrl": true
   },
   {
     "id": "107",
@@ -1748,7 +1806,10 @@
       "ueno-marui"
     ],
     "imageUrl": "/images/articles/230069bd99f631e6.jpg",
-    "duplicateOf": "30"
+    "duplicateOf": "30",
+    "eventStartDate": "2025-04-04",
+    "eventEndDate": "2025-04-20",
+    "keepArticleUrl": true
   },
   {
     "id": "108",
@@ -1780,7 +1841,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "imageUrl": null,
-    "duplicateOf": "171"
+    "duplicateOf": "171",
+    "eventStartDate": "2026-11-29",
+    "eventEndDate": "2026-11-29",
+    "eventLocation": "台東区生涯学習センター ミレニアムホール",
+    "keepArticleUrl": true
   },
   {
     "id": "110",
@@ -1795,7 +1860,10 @@
     "area": "上野",
     "relatedStoreIds": [],
     "relatedSpotIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-08-29",
+    "eventEndDate": "2026-08-29",
+    "keepArticleUrl": true
   },
   {
     "id": "111",
@@ -1810,7 +1878,10 @@
     "area": "上野",
     "relatedStoreIds": [],
     "relatedSpotIds": [],
-    "imageUrl": "/images/articles/ba8ee1322f355750.png"
+    "imageUrl": "/images/articles/ba8ee1322f355750.png",
+    "eventStartDate": "2026-09-27",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "112",
@@ -1825,7 +1896,10 @@
     "area": "上野",
     "relatedStoreIds": [],
     "relatedSpotIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-03",
+    "eventEndDate": "2026-10-03",
+    "keepArticleUrl": true
   },
   {
     "id": "113",
@@ -1841,7 +1915,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "imageUrl": null,
-    "duplicateOf": "53"
+    "duplicateOf": "53",
+    "eventStartDate": "2026-08-21",
+    "eventEndDate": "2026-08-23",
+    "eventLocation": "上野恩賜公園 噴水前広場",
+    "keepArticleUrl": true
   },
   {
     "id": "114",
@@ -1857,7 +1935,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "imageUrl": null,
-    "duplicateOf": "112"
+    "duplicateOf": "112",
+    "eventStartDate": "2026-10-03",
+    "eventEndDate": "2026-10-03",
+    "keepArticleUrl": true
   },
   {
     "id": "115",
@@ -1875,7 +1956,11 @@
       "ueno-park"
     ],
     "imageUrl": null,
-    "duplicateOf": "53"
+    "duplicateOf": "53",
+    "eventStartDate": "2026-08-21",
+    "eventEndDate": "2026-08-23",
+    "eventLocation": "上野恩賜公園噴水前広場",
+    "keepArticleUrl": true
   },
   {
     "id": "116",
@@ -1910,7 +1995,11 @@
     "relatedSpotIds": [
       "tobikan"
     ],
-    "imageUrl": "/images/articles/a9070fc6f6599abc.jpg"
+    "imageUrl": "/images/articles/a9070fc6f6599abc.jpg",
+    "eventStartDate": "2027-09-11",
+    "eventEndDate": "2027-12-12",
+    "eventLocation": "東京都美術館",
+    "keepArticleUrl": true
   },
   {
     "id": "118",
@@ -3074,7 +3163,10 @@
     "area": "上野",
     "relatedStoreIds": [],
     "relatedSpotIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-08-31",
+    "eventEndDate": "2026-09-13",
+    "keepArticleUrl": true
   },
   {
     "id": "184",
@@ -3188,7 +3280,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "imageUrl": "/images/articles/bfd5b91745dff3d8.jpg",
-    "duplicateOf": "177"
+    "duplicateOf": "177",
+    "eventStartDate": "2026-09-19",
+    "eventEndDate": "2026-09-23",
+    "eventLocation": "上野恩賜公園・噴水広場",
+    "keepArticleUrl": true
   },
   {
     "id": "191",
@@ -4002,7 +4098,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/c733bfa53d263d9b.jpg"
+    "imageUrl": "/images/articles/c733bfa53d263d9b.jpg",
+    "eventStartDate": "2026-08-08",
+    "eventEndDate": "2026-08-08",
+    "eventLocation": "上野恩賜公園・不忍池周辺、袴腰広場",
+    "keepArticleUrl": true
   },
   {
     "id": "236",
@@ -4246,7 +4346,11 @@
     "relatedSpotIds": [],
     "relatedEventIds": [],
     "imageUrl": "/images/articles/b4b9e94914a74f3b.jpg",
-    "duplicateOf": "236"
+    "duplicateOf": "236",
+    "eventStartDate": "2026-10-03",
+    "eventEndDate": "2026-10-04",
+    "eventLocation": "上野恩賜公園 竹の台（噴水）広場（東京都台東区上野公園5-15）",
+    "keepArticleUrl": true
   },
   {
     "id": "250",
@@ -4321,7 +4425,11 @@
     ],
     "relatedEventIds": [],
     "imageUrl": null,
-    "duplicateOf": "167"
+    "duplicateOf": "167",
+    "eventStartDate": "2026-10-31",
+    "eventEndDate": "2026-10-31",
+    "eventLocation": "台東区立したまちミュージアム付設展示場 旧吉田屋酒店",
+    "keepArticleUrl": true
   },
   {
     "id": "254",
@@ -4444,7 +4552,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-11",
+    "eventEndDate": "2026-11-15",
+    "eventLocation": "陳列館(東京藝術大学大学美術館)",
+    "keepArticleUrl": true
   },
   {
     "id": "261",
@@ -4513,7 +4625,11 @@
       "kyu-iwasaki-tei"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-10",
+    "eventEndDate": "2026-12-06",
+    "eventLocation": "旧岩崎邸庭園ほか都立9庭園（台東区池之端1-3-45）",
+    "keepArticleUrl": true
   },
   {
     "id": "265",
@@ -4631,7 +4747,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2027-03-27",
+    "eventEndDate": "2027-05-23",
+    "eventLocation": "東京藝術大学大学美術館 本館",
+    "keepArticleUrl": true
   },
   {
     "id": "272",
@@ -4650,7 +4770,11 @@
     ],
     "relatedEventIds": [],
     "imageUrl": "/images/articles/4c767306a6c96209.jpg",
-    "duplicateOf": "135"
+    "duplicateOf": "135",
+    "eventStartDate": "2026-10-18",
+    "eventEndDate": "2026-11-29",
+    "eventLocation": "旧岩崎邸庭園（東京都台東区池之端1-3-45）",
+    "keepArticleUrl": true
   },
   {
     "id": "273",
@@ -4872,7 +4996,10 @@
       "ecute-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-09-14",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "286",
@@ -4888,7 +5015,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-09-14",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "287",
@@ -4955,7 +5085,10 @@
     "relatedSpotIds": [],
     "relatedEventIds": [],
     "imageUrl": null,
-    "duplicateOf": "275"
+    "duplicateOf": "275",
+    "eventStartDate": "2026-09-14",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "291",
@@ -4972,7 +5105,10 @@
     "relatedSpotIds": [],
     "relatedEventIds": [],
     "imageUrl": null,
-    "duplicateOf": "285"
+    "duplicateOf": "285",
+    "eventStartDate": "2026-09-14",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "292",
@@ -5149,7 +5285,10 @@
     ],
     "relatedEventIds": [],
     "imageUrl": null,
-    "duplicateOf": "285"
+    "duplicateOf": "285",
+    "eventStartDate": "2026-09-14",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "302",
@@ -5625,7 +5764,10 @@
     ],
     "relatedEventIds": [],
     "imageUrl": null,
-    "duplicateOf": "275"
+    "duplicateOf": "275",
+    "eventStartDate": "2026-09-14",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "329",
@@ -5644,7 +5786,10 @@
     ],
     "relatedEventIds": [],
     "imageUrl": null,
-    "duplicateOf": "285"
+    "duplicateOf": "285",
+    "eventStartDate": "2026-09-14",
+    "eventEndDate": "2026-09-27",
+    "keepArticleUrl": true
   },
   {
     "id": "330",
@@ -5681,7 +5826,11 @@
       "sougakudou"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-23",
+    "eventEndDate": "2026-11-23",
+    "eventLocation": "旧東京音楽学校奏楽堂",
+    "keepArticleUrl": true
   },
   {
     "id": "332",
@@ -5699,7 +5848,10 @@
       "ecute-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-09-28",
+    "eventEndDate": "2026-10-12",
+    "keepArticleUrl": true
   },
   {
     "id": "333",
@@ -5733,7 +5885,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-21",
+    "eventEndDate": "2026-12-05",
+    "eventLocation": "東京藝術大学大学美術館 陳列館",
+    "keepArticleUrl": true
   },
   {
     "id": "335",
@@ -5751,7 +5907,11 @@
       "kyu-iwasaki-tei"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-16",
+    "eventEndDate": "2026-11-16",
+    "eventLocation": "旧岩崎邸庭園（東京都台東区池之端1-3-45）",
+    "keepArticleUrl": true
   },
   {
     "id": "336",
@@ -5769,7 +5929,11 @@
       "tnm"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/7477be000fb1e243.jpg"
+    "imageUrl": "/images/articles/7477be000fb1e243.jpg",
+    "eventStartDate": "2027-01-13",
+    "eventEndDate": "2027-03-22",
+    "eventLocation": "東京国立博物館（東京都台東区上野公園13-9、上野公園内）",
+    "keepArticleUrl": true
   },
   {
     "id": "337",
@@ -5804,7 +5968,11 @@
       "nmwa"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/99d4925e15aba7ac.webp"
+    "imageUrl": "/images/articles/99d4925e15aba7ac.webp",
+    "eventStartDate": "2027-09-18",
+    "eventEndDate": "2028-01-16",
+    "eventLocation": "国立西洋美術館",
+    "keepArticleUrl": true
   },
   {
     "id": "339",
@@ -5822,7 +5990,11 @@
       "nmwa"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/31a60297cce21272.webp"
+    "imageUrl": "/images/articles/31a60297cce21272.webp",
+    "eventStartDate": "2026-10-20",
+    "eventEndDate": "2027-01-11",
+    "eventLocation": "国立西洋美術館",
+    "keepArticleUrl": true
   },
   {
     "id": "340",
@@ -5910,11 +6082,11 @@
   },
   {
     "id": "345",
-    "title": "李暁七マーラータン 上野店がオープン",
+    "title": "李暁七マーラータン 上野店｜上野御徒町駅69mに麻辣湯の店が2026年10月1日オープン",
     "category": "new_opening",
     "publishedAt": "2026-09-30T16:23:51.460Z",
-    "summary": "上野御徒町駅から69mの中華料理・四川料理の店が2026年10月1日にオープン。予算は夜・昼ともに￥1,000～￥1,999。",
-    "body": "【上野】李暁七マーラータン 上野店が10月1日にオープン！\n\n2026年10月1日、上野エリアに中華料理・四川料理の店「李暁七マーラータン 上野店」がオープンしました。\n\n所在地は東京都台東区上野4-2-5で、1階と2階の2フロアに出店しています。上野御徒町駅からはわずか69mと駅のすぐ近くにあり、電車を降りて迷わず立ち寄れる立地です。上野・御徒町エリアで働く人の昼食や、仕事帰り、買い物帰りの食事にも使いやすいでしょう。\n\nジャンルは中華料理・四川料理です。店名にある「マーラータン(麻辣湯)」は、四川料理の特徴である「麻(しびれる辛さ)」と「辣(ピリッとした辛さ)」を名前に含む料理です。四川料理の辛さやしびれを味わいたい人は、チェックしておきたい一軒です。\n\n予算は昼・夜ともに1,000円〜1,999円です。ランチでもディナーでも同じ価格帯で利用でき、1,000円台で食事ができるため、気軽に足を運びやすい店といえます。\n\n上野は多くの飲食店が集まる街で、そのなかでも駅から69mという近さは大きな魅力です。昼と夜で予算が変わらないため、時間帯を気にせず使いやすい点も特徴です。\n\n営業時間や定休日、メニューの詳細などは、現時点では公表されている情報がありません。来店前に最新情報を確認しておくと安心です。\n\n店舗情報\n- 店名:李暁七マーラータン 上野店\n- 住所:東京都台東区上野4-2-5 1F・2F\n- オープン日:2026年10月1日\n- アクセス:上野御徒町駅から69m",
+    "summary": "四川料理・麻辣湯（マーラータン）の「李暁七マーラータン 上野店」が2026年10月1日、台東区上野4-2-5にオープン。上野御徒町駅から69m、予算は昼・夜とも1,000円台。",
+    "body": "【上野】李暁七マーラータン 上野店が10月1日にオープン！\n\n2026年10月1日、上野エリアに中華料理・四川料理の店「李暁七マーラータン 上野店」がオープンしました。\n\n所在地は東京都台東区上野4-2-5で、1階と2階の2フロアに出店しています。上野御徒町駅からはわずか69mと駅のすぐ近くにあり、電車を降りて迷わず立ち寄れる立地です。上野・御徒町エリアで働く人の昼食や、仕事帰り、買い物帰りの食事にも使いやすいでしょう。\n\nジャンルは中華料理・四川料理です。店名にある「マーラータン(麻辣湯)」は、四川料理の特徴である「麻(しびれる辛さ)」と「辣(ピリッとした辛さ)」を名前に含む料理です。四川料理の辛さやしびれを味わいたい人は、チェックしておきたい一軒です。\n\n予算は昼・夜ともに1,000円〜1,999円です。ランチでもディナーでも同じ価格帯で利用でき、1,000円台で食事ができるため、気軽に足を運びやすい店といえます。\n\n上野は多くの飲食店が集まる街で、そのなかでも駅から69mという近さは大きな魅力です。昼と夜で予算が変わらないため、時間帯を気にせず使いやすい点も特徴です。\n\n営業時間や定休日、メニューの詳細などは、現時点では公表されている情報がありません。来店前に最新情報を確認しておくと安心です。\n\n店舗情報\n- 店名:李暁七マーラータン 上野店\n- 住所:東京都台東区上野4-2-5 1F・2F\n- オープン日:2026年10月1日\n- アクセス:上野御徒町駅から69m\n- ジャンル:中華料理・四川料理\n- 予算:昼・夜とも1,000円〜1,999円\n- 営業時間・定休日:未公表(来店前に要確認)",
     "sources": [
       "https://tabelog.com/tokyo/C13106/C36324/rstLst/cond16-00-00/"
     ],
@@ -5922,7 +6094,8 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "updatedAt": "2026-12-08T00:00:00.000Z"
   },
   {
     "id": "346",
@@ -5956,7 +6129,11 @@
       "ueno-mori"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/5afe404d573cb6fc.png"
+    "imageUrl": "/images/articles/5afe404d573cb6fc.png",
+    "eventStartDate": "2026-10-10",
+    "eventEndDate": "2027-01-10",
+    "eventLocation": "上野の森美術館",
+    "keepArticleUrl": true
   },
   {
     "id": "348",
@@ -5974,7 +6151,11 @@
       "kodomo-library"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-11",
+    "eventEndDate": "2026-11-11",
+    "eventLocation": "国際子ども図書館",
+    "keepArticleUrl": true
   },
   {
     "id": "349",
@@ -5990,7 +6171,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-09",
+    "eventEndDate": "2026-10-12",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "350",
@@ -6008,7 +6193,11 @@
       "ueno-park"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-17",
+    "eventEndDate": "2026-10-18",
+    "eventLocation": "上野恩賜公園 不忍池周辺",
+    "keepArticleUrl": true
   },
   {
     "id": "351",
@@ -6024,7 +6213,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-21",
+    "eventEndDate": "2026-10-25",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "352",
@@ -6042,7 +6235,11 @@
       "ueno-park"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-23",
+    "eventEndDate": "2026-10-25",
+    "eventLocation": "上野恩賜公園 弁天門前広場",
+    "keepArticleUrl": true
   },
   {
     "id": "353",
@@ -6060,7 +6257,11 @@
       "ueno-park"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-23",
+    "eventEndDate": "2026-10-25",
+    "eventLocation": "上野恩賜公園 園内全域",
+    "keepArticleUrl": true
   },
   {
     "id": "354",
@@ -6076,7 +6277,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-30",
+    "eventEndDate": "2026-11-03",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "355",
@@ -6092,7 +6297,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-31",
+    "eventEndDate": "2026-11-01",
+    "eventLocation": "上野恩賜公園 袴腰広場・弁天門前広場",
+    "keepArticleUrl": true
   },
   {
     "id": "356",
@@ -6110,7 +6319,11 @@
       "kahaku"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-31",
+    "eventEndDate": "2027-02-21",
+    "eventLocation": "国立科学博物館",
+    "keepArticleUrl": true
   },
   {
     "id": "357",
@@ -6128,7 +6341,11 @@
       "kahaku"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-27",
+    "eventEndDate": "2027-02-28",
+    "eventLocation": "国立科学博物館",
+    "keepArticleUrl": true
   },
   {
     "id": "358",
@@ -6144,7 +6361,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-06",
+    "eventEndDate": "2027-04-18",
+    "eventLocation": "国際子ども図書館 レンガ棟3階 本のミュージアム",
+    "keepArticleUrl": true
   },
   {
     "id": "359",
@@ -6244,7 +6465,11 @@
       "sougakudou"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/312b7b0548b7e9ad.jpg"
+    "imageUrl": "/images/articles/312b7b0548b7e9ad.jpg",
+    "eventStartDate": "2026-12-04",
+    "eventEndDate": "2026-12-04",
+    "eventLocation": "旧東京音楽学校奏楽堂",
+    "keepArticleUrl": true
   },
   {
     "id": "365",
@@ -6260,7 +6485,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-23",
+    "eventEndDate": "2026-10-25",
+    "eventLocation": "東京藝術大学大学美術館 陳列館",
+    "keepArticleUrl": true
   },
   {
     "id": "366",
@@ -6278,7 +6507,11 @@
       "matsuzakaya-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/af5db1371780596e.jpg"
+    "imageUrl": "/images/articles/af5db1371780596e.jpg",
+    "eventStartDate": "2026-10-07",
+    "eventEndDate": "2026-10-13",
+    "eventLocation": "松坂屋上野店",
+    "keepArticleUrl": true
   },
   {
     "id": "367",
@@ -6314,7 +6547,11 @@
       "geidai"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-20",
+    "eventEndDate": "2026-12-02",
+    "eventLocation": "東京藝術大学大学美術館 本館",
+    "keepArticleUrl": true
   },
   {
     "id": "369",
@@ -6440,7 +6677,11 @@
       "ueno-zoo"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/57d96e5b0e4a5c24.jpg"
+    "imageUrl": "/images/articles/57d96e5b0e4a5c24.jpg",
+    "eventStartDate": "2026-10-25",
+    "eventEndDate": "2026-10-25",
+    "eventLocation": "上野動物園管理事務所3階　会議室（詳細は当選者にメールで案内）",
+    "keepArticleUrl": true
   },
   {
     "id": "376",
@@ -6476,7 +6717,11 @@
       "ueno-zoo"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/a9f1551292e9d60d.jpg"
+    "imageUrl": "/images/articles/a9f1551292e9d60d.jpg",
+    "eventStartDate": "2026-09-22",
+    "eventEndDate": "2026-09-22",
+    "eventLocation": "上野動物園",
+    "keepArticleUrl": true
   },
   {
     "id": "378",
@@ -6494,7 +6739,11 @@
       "ueno-park"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/8add23e907cdfa53.jpg"
+    "imageUrl": "/images/articles/8add23e907cdfa53.jpg",
+    "eventStartDate": "2026-10-08",
+    "eventEndDate": "2026-10-08",
+    "eventLocation": "上野恩賜公園",
+    "keepArticleUrl": true
   },
   {
     "id": "379",
@@ -6609,7 +6858,11 @@
       "nmwa"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-03-28",
+    "eventEndDate": "2027-01-11",
+    "eventLocation": "国立西洋美術館（常設展内）",
+    "keepArticleUrl": true
   },
   {
     "id": "386",
@@ -6891,7 +7144,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/cb694cdec029630d.jpg"
+    "imageUrl": "/images/articles/cb694cdec029630d.jpg",
+    "eventStartDate": "2026-11-28",
+    "eventEndDate": "2026-11-28",
+    "eventLocation": "上野検車区",
+    "keepArticleUrl": true
   },
   {
     "id": "403",
@@ -7028,7 +7285,11 @@
       "matsuzakaya-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-10-21",
+    "eventEndDate": "2026-10-27",
+    "eventLocation": "松坂屋上野店",
+    "keepArticleUrl": true
   },
   {
     "id": "411",
@@ -7128,7 +7389,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/5d563c16b1266c2c.jpg"
+    "imageUrl": "/images/articles/5d563c16b1266c2c.jpg",
+    "eventStartDate": "2026-11-01",
+    "eventEndDate": "2026-11-01",
+    "keepArticleUrl": true
   },
   {
     "id": "417",
@@ -7262,7 +7526,10 @@
       "ecute-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/8b3c0e33a49a5ae0.jpg"
+    "imageUrl": "/images/articles/8b3c0e33a49a5ae0.jpg",
+    "eventStartDate": "2026-10-13",
+    "eventEndDate": "2026-10-25",
+    "keepArticleUrl": true
   },
   {
     "id": "425",
@@ -7426,7 +7693,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/474050badf78037d.jpg"
+    "imageUrl": "/images/articles/474050badf78037d.jpg",
+    "eventStartDate": "2026-10-20",
+    "eventEndDate": "2026-11-22",
+    "eventLocation": "CREATIVE HUB UENO \"es\"（JR上野駅構内）",
+    "keepArticleUrl": true
   },
   {
     "id": "435",
@@ -7474,7 +7745,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/3cb83a0f0dec34a0.jpg"
+    "imageUrl": "/images/articles/3cb83a0f0dec34a0.jpg",
+    "eventStartDate": "2026-11-01",
+    "eventEndDate": "2026-11-01",
+    "eventLocation": "旧東京音楽学校奏楽堂（東京都台東区上野公園）",
+    "keepArticleUrl": true
   },
   {
     "id": "438",
@@ -7558,7 +7833,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/272e3ea34a2b49a3.jpg"
+    "imageUrl": "/images/articles/272e3ea34a2b49a3.jpg",
+    "eventStartDate": "2026-10-30",
+    "eventEndDate": "2026-11-01",
+    "eventLocation": "上野グリーンクラブ（東京都台東区上野公園3-42）",
+    "keepArticleUrl": true
   },
   {
     "id": "443",
@@ -7752,7 +8031,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/2b2cb510cc1ff1d0.jpg"
+    "imageUrl": "/images/articles/2b2cb510cc1ff1d0.jpg",
+    "eventStartDate": "2026-10-31",
+    "eventEndDate": "2026-11-01",
+    "eventLocation": "JR上野駅入谷改札外「パンダ橋」",
+    "keepArticleUrl": true
   },
   {
     "id": "455",
@@ -7986,7 +8269,11 @@
       "nmwa"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/93cad3d6a8d4cee3.webp"
+    "imageUrl": "/images/articles/93cad3d6a8d4cee3.webp",
+    "eventStartDate": "2027-03-20",
+    "eventEndDate": "2027-07-19",
+    "eventLocation": "国立西洋美術館",
+    "keepArticleUrl": true
   },
   {
     "id": "469",
@@ -8020,7 +8307,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/49abf97453442e37.jpg"
+    "imageUrl": "/images/articles/49abf97453442e37.jpg",
+    "eventStartDate": "2026-11-21",
+    "eventEndDate": "2026-11-21",
+    "eventLocation": "上野恩賜公園野外ステージ",
+    "keepArticleUrl": true
   },
   {
     "id": "471",
@@ -8036,7 +8327,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/e4da8823d69bc1ce.png"
+    "imageUrl": "/images/articles/e4da8823d69bc1ce.png",
+    "eventStartDate": "2026-10-29",
+    "eventEndDate": "2026-11-03",
+    "eventLocation": "松坂屋上野店",
+    "keepArticleUrl": true
   },
   {
     "id": "472",
@@ -8138,7 +8433,10 @@
       "ecute-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/3634138bdff1c09f.jpg"
+    "imageUrl": "/images/articles/3634138bdff1c09f.jpg",
+    "eventStartDate": "2026-10-26",
+    "eventEndDate": "2026-11-08",
+    "keepArticleUrl": true
   },
   {
     "id": "478",
@@ -8154,7 +8452,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/acd13a2b51953b38.jpg"
+    "imageUrl": "/images/articles/acd13a2b51953b38.jpg",
+    "eventStartDate": "2026-11-23",
+    "eventEndDate": "2026-11-23",
+    "keepArticleUrl": true
   },
   {
     "id": "479",
@@ -8238,7 +8539,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/0d7e7a5c0985d842.jpg"
+    "imageUrl": "/images/articles/0d7e7a5c0985d842.jpg",
+    "eventStartDate": "2026-10-31",
+    "eventEndDate": "2026-10-31",
+    "eventLocation": "上野恩賜公園〜東京国立博物館",
+    "keepArticleUrl": true
   },
   {
     "id": "485",
@@ -8341,7 +8646,11 @@
       "nmwa"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-06-30",
+    "eventEndDate": "2027-01-11",
+    "eventLocation": "国立西洋美術館(常設展内)",
+    "keepArticleUrl": true
   },
   {
     "id": "491",
@@ -8375,7 +8684,11 @@
       "kahaku"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/1f185ffa176cdbe6.jpg"
+    "imageUrl": "/images/articles/1f185ffa176cdbe6.jpg",
+    "eventStartDate": "2026-11-05",
+    "eventEndDate": "2027-01-11",
+    "eventLocation": "国立科学博物館 地球館1階オープンスペース",
+    "keepArticleUrl": true
   },
   {
     "id": "493",
@@ -8393,7 +8706,11 @@
       "shitamachi-museum"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-07-07",
+    "eventEndDate": "2026-11-01",
+    "eventLocation": "台東区立したまちミュージアム",
+    "keepArticleUrl": true
   },
   {
     "id": "494",
@@ -8411,7 +8728,11 @@
       "shitamachi-museum"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-03",
+    "eventEndDate": "2027-02-28",
+    "eventLocation": "台東区立したまちミュージアム",
+    "keepArticleUrl": true
   },
   {
     "id": "495",
@@ -8428,7 +8749,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/99a7421f421ba34d.jpg"
+    "imageUrl": "/images/articles/99a7421f421ba34d.jpg",
+    "eventStartDate": "2026-11-01",
+    "eventEndDate": "2026-11-30",
+    "eventLocation": "浅草～上野（東京メトロ銀座線4駅＋台東区内6スポット、計10か所）",
+    "keepArticleUrl": true
   },
   {
     "id": "496",
@@ -8601,7 +8926,11 @@
       "ueno-zoo"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/96e6aee9c667c508.jpg"
+    "imageUrl": "/images/articles/96e6aee9c667c508.jpg",
+    "eventStartDate": "2026-11-07",
+    "eventEndDate": "2026-11-08",
+    "eventLocation": "上野動物園",
+    "keepArticleUrl": true
   },
   {
     "id": "506",
@@ -8685,7 +9014,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-22",
+    "eventEndDate": "2026-11-22",
+    "keepArticleUrl": true
   },
   {
     "id": "511",
@@ -8703,7 +9035,11 @@
       "tnm"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/5423889b63298dd8.png"
+    "imageUrl": "/images/articles/5423889b63298dd8.png",
+    "eventStartDate": "2026-12-12",
+    "eventEndDate": "2026-12-13",
+    "eventLocation": "東京国立博物館 庭園内「九条館」（東京都台東区上野公園13-9）",
+    "keepArticleUrl": true
   },
   {
     "id": "512",
@@ -8867,7 +9203,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/6cca108b3fb9bc5d.jpg"
+    "imageUrl": "/images/articles/6cca108b3fb9bc5d.jpg",
+    "eventStartDate": "2027-03-19",
+    "eventEndDate": "2027-04-17",
+    "eventLocation": "上野公園内の旧東京音楽学校奏楽堂、各美術館・博物館ほか。新たに東京芸術劇場コンサートホール、ミューザ川崎シンフォニーホール、日本製鉄紀尾井ホール、浜離宮朝日ホール 音楽ホール、TOPPANホールが追加",
+    "keepArticleUrl": true
   },
   {
     "id": "522",
@@ -8901,7 +9241,11 @@
       "ueno-park"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-06",
+    "eventEndDate": "2026-11-08",
+    "eventLocation": "上野恩賜公園 不忍池周辺",
+    "keepArticleUrl": true
   },
   {
     "id": "524",
@@ -8917,7 +9261,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-07",
+    "eventEndDate": "2026-11-07",
+    "eventLocation": "上野恩賜公園 ポケットパーク",
+    "keepArticleUrl": true
   },
   {
     "id": "525",
@@ -8933,7 +9281,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-14",
+    "eventEndDate": "2026-11-15",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "526",
@@ -8951,7 +9303,11 @@
       "ueno-park"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-14",
+    "eventEndDate": "2026-11-14",
+    "eventLocation": "上野恩賜公園 不忍池周辺",
+    "keepArticleUrl": true
   },
   {
     "id": "527",
@@ -8967,7 +9323,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-26",
+    "eventEndDate": "2026-11-29",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "528",
@@ -8983,7 +9343,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-29",
+    "eventEndDate": "2026-11-29",
+    "eventLocation": "上野恩賜公園 ポケットパーク",
+    "keepArticleUrl": true
   },
   {
     "id": "529",
@@ -9001,7 +9365,11 @@
       "tnm"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-09-29",
+    "eventEndDate": "2026-12-20",
+    "eventLocation": "東京国立博物館",
+    "keepArticleUrl": true
   },
   {
     "id": "530",
@@ -9068,7 +9436,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/7e2df48b0c4df0c9.jpg"
+    "imageUrl": "/images/articles/7e2df48b0c4df0c9.jpg",
+    "eventStartDate": "2026-05-17",
+    "eventEndDate": "2026-05-17",
+    "keepArticleUrl": true
   },
   {
     "id": "534",
@@ -9156,7 +9527,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/a10bd6edcdce9a31.png"
+    "imageUrl": "/images/articles/a10bd6edcdce9a31.png",
+    "eventStartDate": "2026-11-09",
+    "eventEndDate": "2026-11-15",
+    "eventLocation": "JR上野駅 中央改札外 グランドコンコース",
+    "keepArticleUrl": true
   },
   {
     "id": "539",
@@ -9204,7 +9579,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/bad9d7296573130d.jpg"
+    "imageUrl": "/images/articles/bad9d7296573130d.jpg",
+    "eventStartDate": "2026-11-19",
+    "eventEndDate": "2026-11-19",
+    "eventLocation": "谷中キャリアカフェ（東京都台東区谷中3-11-15）",
+    "keepArticleUrl": true
   },
   {
     "id": "542",
@@ -9402,7 +9781,11 @@
       "ueno-mori"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/42afe35176396562.jpg"
+    "imageUrl": "/images/articles/42afe35176396562.jpg",
+    "eventStartDate": "2027-05-12",
+    "eventEndDate": "2027-05-17",
+    "eventLocation": "上野の森美術館",
+    "keepArticleUrl": true
   },
   {
     "id": "554",
@@ -9648,7 +10031,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-11-09",
+    "eventEndDate": "2026-11-23",
+    "keepArticleUrl": true
   },
   {
     "id": "568",
@@ -9664,7 +10050,10 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/05587a8b8a048c8c.jpg"
+    "imageUrl": "/images/articles/05587a8b8a048c8c.jpg",
+    "eventStartDate": "2026-11-09",
+    "eventEndDate": "2026-11-29",
+    "keepArticleUrl": true
   },
   {
     "id": "569",
@@ -9682,7 +10071,11 @@
       "geidai"
     ],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-14",
+    "eventEndDate": "2026-12-22",
+    "eventLocation": "東京藝術大学大学美術館 本館・陳列館",
+    "keepArticleUrl": true
   },
   {
     "id": "570",
@@ -9764,7 +10157,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/b709ff0c96c3c783.jpg"
+    "imageUrl": "/images/articles/b709ff0c96c3c783.jpg",
+    "eventStartDate": "2026-11-13",
+    "eventEndDate": "2026-11-29",
+    "eventLocation": "ビストロ・ノーガ",
+    "keepArticleUrl": true
   },
   {
     "id": "575",
@@ -9782,7 +10179,11 @@
       "ecute-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/5a7389109d279c1b.jpg"
+    "imageUrl": "/images/articles/5a7389109d279c1b.jpg",
+    "eventStartDate": "2026-11-09",
+    "eventEndDate": "2026-12-25",
+    "eventLocation": "エキュート上野（JR上野駅 改札内3F／公園改札外）",
+    "keepArticleUrl": true
   },
   {
     "id": "576",
@@ -9816,7 +10217,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/e89d38496d9ce0b2.jpg"
+    "imageUrl": "/images/articles/e89d38496d9ce0b2.jpg",
+    "eventStartDate": "2026-11-28",
+    "eventEndDate": "2026-11-28",
+    "eventLocation": "東叡山 寛永寺（東京都台東区上野桜木1丁目14番11号）※正門からは入場不可",
+    "keepArticleUrl": true
   },
   {
     "id": "578",
@@ -9834,7 +10239,11 @@
       "ueno-zoo"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/4c9f368a23384a2f.jpg"
+    "imageUrl": "/images/articles/4c9f368a23384a2f.jpg",
+    "eventStartDate": "2026-11-29",
+    "eventEndDate": "2026-11-29",
+    "eventLocation": "恩賜上野動物園",
+    "keepArticleUrl": true
   },
   {
     "id": "579",
@@ -9884,7 +10293,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/b33a7805a7e6b80e.jpg"
+    "imageUrl": "/images/articles/b33a7805a7e6b80e.jpg",
+    "eventStartDate": "2026-12-05",
+    "eventEndDate": "2026-12-05",
+    "eventLocation": "上野駅〜田端操車場〜土浦駅",
+    "keepArticleUrl": true
   },
   {
     "id": "582",
@@ -10121,7 +10534,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/69cf2b802a42a2f7.jpg"
+    "imageUrl": "/images/articles/69cf2b802a42a2f7.jpg",
+    "eventStartDate": "2026-11-20",
+    "eventEndDate": "2026-11-21",
+    "eventLocation": "多慶屋(上野御徒町)",
+    "keepArticleUrl": true
   },
   {
     "id": "599",
@@ -10206,7 +10623,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/66bb6578c16fcec8.jpg"
+    "imageUrl": "/images/articles/66bb6578c16fcec8.jpg",
+    "eventStartDate": "2026-11-21",
+    "eventEndDate": "2026-11-23",
+    "eventLocation": "ワイズロード上野アサゾー（東京都台東区上野3-19-4 KEN BUILDING 1F）",
+    "keepArticleUrl": true
   },
   {
     "id": "604",
@@ -10354,7 +10775,11 @@
       "ueno-marui"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/1af69ed901f75f45.jpg"
+    "imageUrl": "/images/articles/1af69ed901f75f45.jpg",
+    "eventStartDate": "2027-01-22",
+    "eventEndDate": "2027-01-31",
+    "eventLocation": "上野マルイ",
+    "keepArticleUrl": true
   },
   {
     "id": "613",
@@ -10386,7 +10811,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/7459cc1b10239129.jpg"
+    "imageUrl": "/images/articles/7459cc1b10239129.jpg",
+    "eventStartDate": "2026-11-28",
+    "eventEndDate": "2026-11-29",
+    "eventLocation": "御徒町南口駅前広場（通称：おかちまちパンダ広場）（東京都台東区上野三丁目26番地）",
+    "keepArticleUrl": true
   },
   {
     "id": "615",
@@ -10484,7 +10913,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-05",
+    "eventEndDate": "2026-12-06",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水前広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "622",
@@ -10500,7 +10933,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-06",
+    "eventEndDate": "2026-12-06",
+    "eventLocation": "上野恩賜公園 ポケットパーク",
+    "keepArticleUrl": true
   },
   {
     "id": "623",
@@ -10516,7 +10953,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-12",
+    "eventEndDate": "2026-12-13",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水前広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "624",
@@ -10532,7 +10973,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-12",
+    "eventEndDate": "2026-12-13",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水前広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "625",
@@ -10548,7 +10993,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-12",
+    "eventEndDate": "2026-12-12",
+    "eventLocation": "上野恩賜公園 ポケットパーク",
+    "keepArticleUrl": true
   },
   {
     "id": "626",
@@ -10564,7 +11013,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-19",
+    "eventEndDate": "2026-12-20",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水前広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "627",
@@ -10580,7 +11033,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-20",
+    "eventEndDate": "2026-12-20",
+    "eventLocation": "上野恩賜公園 ポケットパーク",
+    "keepArticleUrl": true
   },
   {
     "id": "628",
@@ -10596,7 +11053,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2026-12-26",
+    "eventEndDate": "2026-12-27",
+    "eventLocation": "上野恩賜公園 竹の台広場（噴水前広場）",
+    "keepArticleUrl": true
   },
   {
     "id": "629",
@@ -10612,7 +11073,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": null
+    "imageUrl": null,
+    "eventStartDate": "2027-01-06",
+    "eventEndDate": "2027-01-15",
+    "eventLocation": "東京藝術大学大学美術館 陳列館",
+    "keepArticleUrl": true
   },
   {
     "id": "630",
@@ -10662,7 +11127,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/14890a4a17e8caf9.jpg"
+    "imageUrl": "/images/articles/14890a4a17e8caf9.jpg",
+    "eventStartDate": "2026-12-12",
+    "eventEndDate": "2026-12-12",
+    "eventLocation": "上野",
+    "keepArticleUrl": true
   },
   {
     "id": "633",
@@ -10679,7 +11148,11 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/f3044f5ddecbc86f.png"
+    "imageUrl": "/images/articles/f3044f5ddecbc86f.png",
+    "eventStartDate": "2026-12-05",
+    "eventEndDate": "2026-12-20",
+    "eventLocation": "アメ横商店街（参加37店舗）、上野動物園",
+    "keepArticleUrl": true
   },
   {
     "id": "634",
@@ -10697,7 +11170,11 @@
       "matsuzakaya-ueno"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/f740d0aa4d8de4e2.webp"
+    "imageUrl": "/images/articles/f740d0aa4d8de4e2.webp",
+    "eventStartDate": "2026-12-11",
+    "eventEndDate": "2026-12-11",
+    "eventLocation": "松坂屋上野店",
+    "keepArticleUrl": true
   },
   {
     "id": "635",
@@ -10817,6 +11294,10 @@
       "tnm"
     ],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/e6fe3aa7e2607cca.png"
+    "imageUrl": "/images/articles/e6fe3aa7e2607cca.png",
+    "eventStartDate": "2026-12-16",
+    "eventEndDate": "2026-12-16",
+    "eventLocation": "東京国立博物館 本館（東京都台東区上野公園13-9）",
+    "keepArticleUrl": true
   }
 ]

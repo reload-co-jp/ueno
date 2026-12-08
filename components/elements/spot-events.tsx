@@ -7,7 +7,7 @@ import {
 } from "@/lib/data"
 import { formatDateRange, todayStr } from "@/lib/date"
 import { getI18n } from "@/lib/i18n"
-import type { Spot } from "@/lib/types"
+import { articlePath, type Spot } from "@/lib/types"
 
 const LIMIT = 5
 
@@ -75,7 +75,7 @@ export const SpotEvents: FC<{ excludeId?: string; spots: Spot[] }> = async ({
             .map(i18n.article)
             .map((e) => (
               <li key={e.id}>
-                <Link href={`/events/${e.id}`} style={{ color: "var(--accent)" }}>
+                <Link href={articlePath(e)} style={{ color: "var(--accent)" }}>
                   {e.title}
                 </Link>
                 <span style={{ color: "var(--secondary)", fontSize: ".75rem" }}>

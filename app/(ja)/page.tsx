@@ -24,13 +24,12 @@ import {
 } from "@/lib/data"
 import { getEventFeature } from "@/lib/event-features"
 import { getI18n } from "@/lib/i18n"
-import { isEventArticle, type NewsArticle } from "@/lib/types"
+import { articlePath, isEventArticle, isListedEvent, type NewsArticle } from "@/lib/types"
 
 type EventArticle = NewsArticle & { eventStartDate: string; eventEndDate: string }
 
-// イベント記事は正規URLの /events/[id] へリンクする
-const articleHref = (article: NewsArticle) =>
-  isEventArticle(article) ? `/events/${article.id}` : `/articles/${article.id}`
+// 記事は正規URL(イベントページを持つ記事は /events/[id])へリンクする
+const articleHref = articlePath
 
 const MUSEUM_TYPES = ["美術館", "博物館"]
 const isArtEvent = (e: NewsArticle) =>
@@ -108,7 +107,7 @@ const Page: FC = async () => {
     .slice(0, 8)
   // 開催日の無いイベント・展示会記事もニュースには混ぜない(イベントとニュースの分離)
   const latestNews = news
-    .filter((n) => !isEventArticle(n) && n.category !== "event" && n.category !== "exhibition")
+    .filter((n) => !isListedEvent(n) && n.category !== "event" && n.category !== "exhibition")
     .sort(compareArticles)
     .slice(0, 7)
   const featuredNews = latestNews.find((n) => getArticleImage(n)) ?? latestNews[0]
@@ -149,7 +148,7 @@ const Page: FC = async () => {
           const e = localized(original)
           return (
             <li key={e.id} style={{ borderBottom: "1px solid var(--border)" }}>
-              <Link href={`/events/${e.id}`} className="row event-row">
+              <Link href={articlePath(e)} className="row event-row">
                 <span className="event-when">
                   <span className="tag">{label(original)}</span>
                   {formatEventSpan(e.eventStartDate, e.eventEndDate)}
@@ -264,7 +263,7 @@ const Page: FC = async () => {
         />
         <div className="events-layout">
           {fe && featuredEvent && (
-            <Link href={`/events/${fe.id}`} className="card feature-card">
+            <Link href={articlePath(fe)} className="card feature-card">
               <Media
                 image={fe.image}
                 fallback={i18n.category(fe.category)}
@@ -374,7 +373,7 @@ const Page: FC = async () => {
               return (
                 <CompactCard
                   key={e.id}
-                  href={`/events/${e.id}`}
+                  href={articlePath(e)}
                   image={e.image}
                   label={e.eventLocation ?? e.area}
                   title={e.title}

@@ -6,6 +6,7 @@ import { readFile, writeFile } from "node:fs/promises"
 import path from "node:path"
 import { allArticles } from "@/lib/data"
 import type { NewsArticle } from "@/lib/types"
+import { parseEventInfo } from "./lib/parse-event-info"
 import { downloadAndSaveImage, isLocalImage } from "./lib/save-image"
 
 const DRAFTS_PATH = path.join(process.cwd(), "data", "drafts", "articles.json")
@@ -36,6 +37,17 @@ const main = async () => {
     // 外部URLのままの画像は自前保存に差し替える。他サイトへのホットリンクを避けるため。
     if (draft.imageUrl && !isLocalImage("articles", draft.imageUrl)) {
       draft.imageUrl = await downloadAndSaveImage("articles", draft.imageUrl)
+    }
+
+    // イベント・展示会・POP UPは本文の「イベント情報」欄から開催日・会場を構造化する
+    // (一覧・特集・月別アーカイブへの掲載、開催状態の表示、Event構造化データに使う)
+    if (["event", "exhibition", "popup"].includes(draft.category) && !draft.eventStartDate) {
+      const info = parseEventInfo(draft)
+      if (info) {
+        draft.eventStartDate = info.eventStartDate
+        draft.eventEndDate = info.eventEndDate
+        if (!draft.eventLocation && info.eventLocation) draft.eventLocation = info.eventLocation
+      }
     }
 
     draft.id = String(nextId++)

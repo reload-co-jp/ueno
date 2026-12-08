@@ -5,7 +5,7 @@ import { EVENT_FEATURE_KEYS, getEventFeature } from "@/lib/event-features"
 import { GENRES, genreEvents, genreSlug, PERIODS } from "@/lib/genres"
 import { isArticleTranslated, LOCALES } from "@/lib/i18n"
 import { localeAlternates, pageUrl, SITE_URL } from "@/lib/seo"
-import { isEventArticle } from "@/lib/types"
+import { articlePath } from "@/lib/types"
 
 export const dynamic = "force-static"
 
@@ -63,8 +63,8 @@ const sitemap = (): MetadataRoute.Sitemap => {
 
   const articleEntries = news.map((n) => ({
     id: n.id,
-    // イベント記事は /events/[id] を正規URLとする(/articles/[id] のcanonicalも同様)
-    url: pageUrl(isEventArticle(n) ? `/events/${n.id}` : `/articles/${n.id}`),
+    // イベントページを持つ記事は /events/[id] を正規URLとする(/articles/[id] のcanonicalも同様)
+    url: pageUrl(articlePath(n)),
     lastModified: n.updatedAt ?? n.publishedAt,
     changeFrequency: "weekly" as const,
     priority: 0.6,
