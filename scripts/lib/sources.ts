@@ -1,4 +1,11 @@
 // README「2. 情報源」「情報源の優先順位」準拠
+import {
+  KAHAKU_EXHIBITIONS_FORM,
+  kahakuExhibitionsToHtml,
+  matsuzakayaToHtml,
+  uenoZooToHtml,
+} from "./source-adapters"
+
 export type SourceType =
   | "government" // 1. 行政・公的機関
   | "official_site" // 2. 店舗・施設の公式サイト
@@ -33,6 +40,14 @@ export interface Source {
   // 設定すると、このパターンを含むhrefを詳細ページURL候補として収集し、
   // sourcesには一覧ページURLでなく該当項目の詳細ページURLを採用する(extract.ts参照)。
   detailLinkPattern?: string
+  // 一覧ページがJSで描画されるサイト向け(source-adapters.ts参照)。
+  // fetchUrl: 実際に取得するURL(ページが描画に使うJSON API等)。urlは人が見る一覧ページのまま残し、
+  //           詳細リンクが無い項目のsourcesや相対URLの解決に使う。
+  // fetchForm: 指定時はfetchUrlへmultipart/form-dataでPOSTする。
+  // toHtml: 取得した本文を抽出用HTMLへ変換する(省略時はRSSならHTML化、それ以外はそのまま)。
+  fetchUrl?: string
+  fetchForm?: Record<string, string>
+  toHtml?: (body: string) => string
 }
 
 export const SOURCES: Source[] = [
@@ -80,6 +95,24 @@ export const SOURCES: Source[] = [
     detailLinkPattern: "news.google.com/rss/articles/",
   },
   {
+    id: "google-news-ameyoko",
+    name: "Googleニュース「アメ横」",
+    url: "https://news.google.com/rss/search?q=%E3%82%A2%E3%83%A1%E6%A8%AA&hl=ja&gl=JP&ceid=JP:ja",
+    type: "media",
+    categoryHints: ["local_news"],
+    strictAreaFilter: true,
+    detailLinkPattern: "news.google.com/rss/articles/",
+  },
+  {
+    id: "google-news-okachimachi",
+    name: "Googleニュース「御徒町」",
+    url: "https://news.google.com/rss/search?q=%E5%BE%A1%E5%BE%92%E7%94%BA&hl=ja&gl=JP&ceid=JP:ja",
+    type: "media",
+    categoryHints: ["local_news"],
+    strictAreaFilter: true,
+    detailLinkPattern: "news.google.com/rss/articles/",
+  },
+  {
     id: "tabelog-ueno-new",
     name: "食べログ「上野の新規オープン」",
     url: "https://tabelog.com/tokyo/C13106/C36324/rstLst/cond16-00-00/",
@@ -110,6 +143,11 @@ export const SOURCES: Source[] = [
     type: "official_site",
     categoryHints: ["exhibition"],
     strictAreaFilter: false,
+    // 一覧はJS描画。ページが叩く展示一覧APIから取得し、上野本館の開催中・予定分だけHTML化する
+    fetchUrl: "https://www.kahaku.go.jp/json/air_query/air_query_api.php",
+    fetchForm: KAHAKU_EXHIBITIONS_FORM,
+    toHtml: kahakuExhibitionsToHtml,
+    detailLinkPattern: "/tenji-event/",
   },
   {
     id: "ueno-mori",
@@ -216,6 +254,10 @@ export const SOURCES: Source[] = [
     type: "official_site",
     categoryHints: ["event", "facility_news"],
     strictAreaFilter: false,
+    // 一覧はJS描画。ページが叩くイベント一覧APIから取得する
+    fetchUrl: "https://www.tokyo-zoo.net/api/event/event-list.jsp?id=2718",
+    toHtml: uenoZooToHtml,
+    detailLinkPattern: "/ueno/events/",
   },
   {
     id: "ueno-marui",
@@ -248,6 +290,28 @@ export const SOURCES: Source[] = [
     type: "official_site",
     categoryHints: ["event", "sale", "campaign", "popup"],
     strictAreaFilter: false,
+    // 一覧はSPA。ページが読むイベントJSONから取得する
+    fetchUrl: "https://www.matsuzakaya.co.jp/spa_assets/events/ueno.json",
+    toHtml: matsuzakayaToHtml,
+    detailLinkPattern: "/ueno/",
+  },
+  {
+    id: "atre-ueno",
+    name: "アトレ上野",
+    url: "https://www.atre.co.jp/ueno/",
+    type: "official_site",
+    categoryHints: ["new_opening", "popup", "campaign", "new_product", "event"],
+    strictAreaFilter: false,
+    detailLinkPattern: "/ueno/shopnews/",
+  },
+  {
+    id: "ueno-kanko",
+    name: "上野観光連盟",
+    url: "https://www.ueno.or.jp/",
+    type: "official_site",
+    categoryHints: ["event", "local_news"],
+    strictAreaFilter: false,
+    detailLinkPattern: "ueno.or.jp/post/",
   },
 ]
 

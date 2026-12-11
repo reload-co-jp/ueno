@@ -1,0 +1,175 @@
+// 一覧ページがJSで描画され、静的HTMLに本文が無いサイト向けのアダプタ。
+// 各サイトがページ描画に使っているJSON APIのレスポンスを、
+// 「項目ごとに <li><a href=詳細URL><img src=画像>タイトル</a> 日程 説明</li>」形式のHTMLへ変換する。
+// 以降は通常のHTMLソースと同じ処理(本文テキスト化・画像候補・詳細リンク候補の抽出)に流す(extract.ts参照)。
+// 終了済みの項目はここで落とす(過去分まで返すAPIがあり、LLM入力の上限(MAX_CHARS)を圧迫するため)。
+
+const escapeHtml = (s: string): string =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+
+const stripTags = (s: string): string =>
+  s
+    .replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+
+// 日本時間の今日(YYYYMMDD)。終了済み判定に使う。
+const todayJst = (): string =>
+  new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10).replace(/-/g, "")
+
+const digits = (s: string | null | undefined): string => (s ?? "").replace(/\D/g, "").slice(0, 8)
+
+interface AdapterItem {
+  title: string
+  url?: string | null
+  image?: string | null
+  period?: string
+  details?: string
+}
+
+const toListHtml = (items: AdapterItem[]): string => {
+  const lis = items.map((item) => {
+    const img = item.image ? `<img src="${escapeHtml(item.image)}" alt="">` : ""
+    const label = `${img}${escapeHtml(item.title)}`
+    const head = item.url ? `<a href="${escapeHtml(item.url)}">${label}</a>` : label
+    const rest = [item.period, item.details].filter(Boolean).map((s) => escapeHtml(s!)).join(" / ")
+    return `<li>${head}${rest ? ` ${rest}` : ""}</li>`
+  })
+  // <main>で包む: extract.tsの画像候補抽出は本文領域(main/article等)内のimgのみ対象
+  return `<html><body><main><ul>\n${lis.join("\n")}\n</ul></main></body></html>`
+}
+
+const parseJson = <T>(body: string): T | null => {
+  try {
+    return JSON.parse(body) as T
+  } catch {
+    return null
+  }
+}
+
+// 上野動物園 イベントカレンダー(/api/event/event-list.jsp)
+interface ZooEvent {
+  href: string
+  date: string[] | null
+  everyday: unknown
+  img: string | null
+  headingText: string
+  leadText: string | null
+  detailList: { heading: string; content?: string; display?: string }[] | null
+  isCancelled: boolean
+}
+
+export const uenoZooToHtml = (body: string): string => {
+  const data = parseJson<{ items: ZooEvent[] }>(body)
+  if (!data) return body
+  const today = todayJst()
+  const items = data.items
+    .filter((e) => !e.isCancelled)
+    .filter((e) => {
+      const dates = (e.date ?? []).map(digits)
+      return dates.length === 0 || dates.some((d) => d >= today)
+    })
+    .map((e): AdapterItem => {
+      const dates = (e.date ?? []).slice().sort()
+      const period = dates.length ? `開催日: ${dates[0]}〜${dates[dates.length - 1]}` : undefined
+      const details = [
+        e.leadText,
+        ...(e.detailList ?? []).map((d) => {
+          const v = d.content || d.display
+          // 未入力の項目は見出し名がそのまま値に入っていることがある(「開催時間: 開催時間」)
+          return v && v !== d.heading ? `${d.heading}: ${v}` : null
+        }),
+      ]
+        .filter(Boolean)
+        .join(" ")
+      // CMSの装飾記法({{b}}…{{/b}})を除く
+      return { title: e.headingText, url: e.href, image: e.img, period, details: details.replace(/\{\{\/?\w+\}\}/g, "") }
+    })
+  return toListHtml(items)
+}
+
+// 松坂屋上野店 イベントカレンダー(/spa_assets/events/ueno.json)
+interface MatsuzakayaEvent {
+  eventName: string
+  eventStartDate: string
+  eventEndDate: string
+  displayDate: string
+  eventUrl: string | null
+  comment1: string | null
+  comment2: string | null
+  eventImage: string | null
+}
+
+export const matsuzakayaToHtml = (body: string): string => {
+  const data = parseJson<
+    { largeEventHallName: string; eventHalls: { eventHallName: string; events: MatsuzakayaEvent[] }[] }[]
+  >(body)
+  if (!Array.isArray(data)) return body
+  const today = todayJst()
+  const items: AdapterItem[] = []
+  for (const large of data) {
+    for (const hall of large.eventHalls) {
+      for (const e of hall.events) {
+        if (digits(e.eventEndDate) < today) continue
+        const start = digits(e.eventStartDate)
+        const end = digits(e.eventEndDate)
+        items.push({
+          title: e.eventName,
+          url: e.eventUrl || null,
+          image: e.eventImage || null,
+          period: `会期: ${start}〜${end}(${e.displayDate})`,
+          details: [`会場: ${hall.eventHallName}`, e.comment1, e.comment2].filter(Boolean).join(" "),
+        })
+      }
+    }
+  }
+  return toListHtml(items)
+}
+
+// 国立科学博物館 展示一覧(/json/air_query/air_query_api.php)。
+// 筑波実験植物園・附属自然教育園(白金台)等の上野以外の施設分も返るため、上野本館分だけ残す。
+interface KahakuNews {
+  cms_news_id: number
+  cms_news_category_major_name: string
+  cms_news_category_class_name: string
+  title: string
+  body: string | null
+  thumbnail_file_name: string | null
+  preferred_layout_dirname: string | null
+  event_schedule: { start_month_date: string | null; end_month_date: string | null }[] | null
+}
+
+export const KAHAKU_EXHIBITIONS_FORM: Record<string, string> = {
+  cache_id: "news00000070",
+  setting_file: "nbb00000070.json",
+  block_file: "nabi00216474.json",
+  count: "20",
+  category__in:
+    "tbg_tenji_tokubetsu,tbg_tenji_kikaku,ins_tenji_tokubetsu,ins_tenji_kikaku,tenji_mini,tbg_tenji_mini,sts_tenji_mini,tenji_tokubetsu,tenji_kikaku",
+  order: "date_desc",
+  not_ues_cache: "true",
+  access_url: "https://www.kahaku.go.jp/tenji/exhibitions.html",
+}
+
+export const kahakuExhibitionsToHtml = (body: string): string => {
+  const data = parseJson<{ json: KahakuNews[] }>(body)
+  if (!data?.json) return body
+  const today = todayJst()
+  const items = data.json
+    .filter((n) => n.cms_news_category_major_name === "国立科学博物館")
+    .filter((n) => (n.event_schedule ?? []).some((s) => digits(s.end_month_date) >= today))
+    .map((n): AdapterItem => {
+      const schedule = n.event_schedule ?? []
+      const id = `nid${String(n.cms_news_id).padStart(8, "0")}`
+      return {
+        title: n.title.replace(/\s+/g, " "),
+        url: `/${n.preferred_layout_dirname || "tenji-event"}/${id}.html`,
+        image: n.thumbnail_file_name ? `/event/albums/${n.cms_news_id}/${n.thumbnail_file_name}` : null,
+        period: `会期: ${schedule[0]?.start_month_date ?? ""}〜${schedule[schedule.length - 1]?.end_month_date ?? ""}`,
+        details: [n.cms_news_category_class_name, stripTags(n.body ?? "").slice(0, 300)].filter(Boolean).join(" "),
+      }
+    })
+  return toListHtml(items)
+}

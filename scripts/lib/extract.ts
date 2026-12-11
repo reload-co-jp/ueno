@@ -54,6 +54,10 @@ const rssToHtml = (body: string): string => {
   return `<html><body><ul>${items.join("\n")}</ul></body></html>`
 }
 
+// ソース固有の変換(JSON API等、source-adapters.ts)があればそれを、無ければRSS→HTML変換を適用する
+const bodyToHtml = (source: Source, body: string): string =>
+  source.toHtml ? source.toHtml(body) : rssToHtml(body)
+
 // HTML本文からノイズ(script/style/nav等)を除いたテキストを抽出
 export const htmlToText = (html: string): string => {
   const $ = cheerio.load(html)
@@ -268,7 +272,7 @@ const EXTRACT_PROMPT_VERSION = 2
 // LLMへの入力(本文テキスト+画像候補+詳細リンク候補+プロンプトのバージョン)のハッシュ。
 // 取得日時が違っても入力が同一なら抽出結果も同一とみなし、LLM再抽出を省く(scripts/2-extract.ts)。
 export const extractInputHash = (source: Source, body: string, pageUrl: string): string => {
-  const html = rssToHtml(body)
+  const html = bodyToHtml(source, body)
   const detailLinks = source.detailLinkPattern
     ? extractDetailLinkCandidates(html, pageUrl, source.detailLinkPattern)
     : []
@@ -284,7 +288,7 @@ export const extractFromHtml = async (
   body: string,
   pageUrl: string
 ): Promise<ExtractedItem[]> => {
-  const html = rssToHtml(body)
+  const html = bodyToHtml(source, body)
   const text = htmlToText(html)
   if (!text) return []
 

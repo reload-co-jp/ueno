@@ -22,8 +22,15 @@ const RAW_DIR = path.join(process.cwd(), "data", "raw")
 export const fetchRaw = async (source: Source): Promise<RawRecord> => {
   const fetchedAt = new Date().toISOString()
   try {
-    const res = await fetch(source.url, {
+    let body: FormData | undefined
+    if (source.fetchForm) {
+      body = new FormData()
+      for (const [k, v] of Object.entries(source.fetchForm)) body.append(k, v)
+    }
+    const res = await fetch(source.fetchUrl ?? source.url, {
+      method: body ? "POST" : "GET",
       headers: { "User-Agent": USER_AGENT, "Accept-Language": "ja,en;q=0.5" },
+      body,
     })
     const html = await res.text()
     return {
