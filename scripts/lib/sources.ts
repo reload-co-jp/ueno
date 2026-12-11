@@ -113,14 +113,6 @@ export const SOURCES: Source[] = [
     detailLinkPattern: "news.google.com/rss/articles/",
   },
   {
-    id: "tabelog-ueno-new",
-    name: "食べログ「上野の新規オープン」",
-    url: "https://tabelog.com/tokyo/C13106/C36324/rstLst/cond16-00-00/",
-    type: "database",
-    categoryHints: ["new_opening"],
-    strictAreaFilter: false,
-  },
-  {
     id: "tobikan",
     name: "東京都美術館",
     url: "https://www.tobikan.jp/exhibition/",
@@ -258,14 +250,6 @@ export const SOURCES: Source[] = [
     fetchUrl: "https://www.tokyo-zoo.net/api/event/event-list.jsp?id=2718",
     toHtml: uenoZooToHtml,
     detailLinkPattern: "/ueno/events/",
-  },
-  {
-    id: "ueno-marui",
-    name: "上野マルイ",
-    url: "https://www.0101.co.jp/058/event/",
-    type: "official_site",
-    categoryHints: ["event", "popup", "sale", "campaign", "new_opening"],
-    strictAreaFilter: false,
   },
   {
     id: "ecute-ueno-campaign",
