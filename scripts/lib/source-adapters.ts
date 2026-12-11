@@ -1,3 +1,5 @@
+import { PAGE_SEPARATOR } from "./fetch-raw"
+
 // 一覧ページがJSで描画され、静的HTMLに本文が無いサイト向けのアダプタ。
 // 各サイトがページ描画に使っているJSON APIのレスポンスを、
 // 「項目ごとに <li><a href=詳細URL><img src=画像>タイトル</a> 日程 説明</li>」形式のHTMLへ変換する。
@@ -171,5 +173,41 @@ export const kahakuExhibitionsToHtml = (body: string): string => {
         details: [n.cms_news_category_class_name, stripTags(n.body ?? "").slice(0, 300)].filter(Boolean).join(" "),
       }
     })
+  return toListHtml(items)
+}
+
+// 開店閉店.com 東京カテゴリのRSS(複数ページ、PAGE_SEPARATORで連結済み)。
+// 区単位の分類が無いため東京全域の記事が来る。本文の住所等から上野エリアの記事だけ残す。
+// (サイト内検索 /?s= はrobots.txtで禁止されているため使わない)
+const UENO_AREA_PATTERN =
+  /台東区(上野|東上野|北上野|台東|池之端|谷中|下谷)|文京区(湯島|根津)|御徒町|アメ横|京成上野|上野駅|上野公園|上野広小路/
+
+export const kaitenHeitenToHtml = (body: string): string => {
+  const items: AdapterItem[] = []
+  const seen = new Set<string>()
+  for (const page of body.split(PAGE_SEPARATOR)) {
+    for (const m of page.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+      const xml = m[1]
+      const pick = (tag: string) =>
+        xml
+          .match(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`))?.[1]
+          ?.replace(/^<!\[CDATA\[|\]\]>$/g, "")
+          .trim() ?? ""
+      const link = pick("link")
+      if (!link || seen.has(link)) continue
+      const title = stripTags(pick("title")).replace(/&#8211;/g, "–")
+      const content = stripTags(pick("content:encoded") || pick("description"))
+      if (!UENO_AREA_PATTERN.test(`${title} ${content}`)) continue
+      seen.add(link)
+      const pubDate = pick("pubDate")
+      const published = pubDate ? new Date(pubDate).toISOString().slice(0, 10) : ""
+      items.push({
+        title,
+        url: link,
+        period: published ? `掲載日: ${published}` : undefined,
+        details: content.slice(0, 400),
+      })
+    }
+  }
   return toListHtml(items)
 }

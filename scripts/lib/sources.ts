@@ -1,6 +1,7 @@
 // README「2. 情報源」「情報源の優先順位」準拠
 import {
   KAHAKU_EXHIBITIONS_FORM,
+  kaitenHeitenToHtml,
   kahakuExhibitionsToHtml,
   matsuzakayaToHtml,
   uenoZooToHtml,
@@ -47,6 +48,8 @@ export interface Source {
   // toHtml: 取得した本文を抽出用HTMLへ変換する(省略時はRSSならHTML化、それ以外はそのまま)。
   fetchUrl?: string
   fetchForm?: Record<string, string>
+  // 追加で取得するページ(RSSの2ページ目以降等)。本文はPAGE_SEPARATORで連結して保存される(fetch-raw.ts)
+  extraFetchUrls?: string[]
   toHtml?: (body: string) => string
 }
 
@@ -95,6 +98,16 @@ export const SOURCES: Source[] = [
     detailLinkPattern: "news.google.com/rss/articles/",
   },
   {
+    id: "google-news-ueno-open",
+    name: "Googleニュース「上野 オープン」",
+    // 新規オープン・閉店の報道を拾う(食べログの新店一覧がクローラーを拒否するようになったための代替)
+    url: "https://news.google.com/rss/search?q=%E4%B8%8A%E9%87%8E+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3+when%3A14d&hl=ja&gl=JP&ceid=JP:ja",
+    type: "media",
+    categoryHints: ["new_opening"],
+    strictAreaFilter: true,
+    detailLinkPattern: "news.google.com/rss/articles/",
+  },
+  {
     id: "google-news-ameyoko",
     name: "Googleニュース「アメ横」",
     url: "https://news.google.com/rss/search?q=%E3%82%A2%E3%83%A1%E6%A8%AA&hl=ja&gl=JP&ceid=JP:ja",
@@ -111,6 +124,20 @@ export const SOURCES: Source[] = [
     categoryHints: ["local_news"],
     strictAreaFilter: true,
     detailLinkPattern: "news.google.com/rss/articles/",
+  },
+  {
+    id: "kaiten-heiten-tokyo",
+    name: "開店閉店.com 東京",
+    url: "https://kaiten-heiten.com/category/tokyo/",
+    type: "media",
+    categoryHints: ["new_opening", "closing"],
+    strictAreaFilter: true,
+    // 東京全域のRSS(1ページ約10件≒1日分)。取得間隔が空いても取りこぼさないよう5ページ分取得し、
+    // 住所等で上野エリアの記事だけに絞る(source-adapters.ts)
+    fetchUrl: "https://kaiten-heiten.com/category/tokyo/feed/",
+    extraFetchUrls: [2, 3, 4, 5].map((n) => `https://kaiten-heiten.com/category/tokyo/feed/?paged=${n}`),
+    toHtml: kaitenHeitenToHtml,
+    detailLinkPattern: "kaiten-heiten.com/",
   },
   {
     id: "tobikan",

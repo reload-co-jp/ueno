@@ -19,6 +19,10 @@ export interface RawRecord {
 
 const RAW_DIR = path.join(process.cwd(), "data", "raw")
 
+// Source.extraFetchUrls で取得した複数ページの本文を連結する区切り
+export const PAGE_SEPARATOR = "\n<!-- ueno-navi:page-break -->\n"
+const EXTRA_PAGE_INTERVAL_MS = 2000
+
 export const fetchRaw = async (source: Source): Promise<RawRecord> => {
   const fetchedAt = new Date().toISOString()
   try {
@@ -32,7 +36,14 @@ export const fetchRaw = async (source: Source): Promise<RawRecord> => {
       headers: { "User-Agent": USER_AGENT, "Accept-Language": "ja,en;q=0.5" },
       body,
     })
-    const html = await res.text()
+    let html = await res.text()
+    // 追加ページ(RSSの2ページ目以降等)。本文をPAGE_SEPARATORで連結し、toHtml側で分割する。
+    // 対象サイトへの負荷配慮で1ページごとにインターバルを空け、取得失敗したページは飛ばす。
+    for (const url of source.extraFetchUrls ?? []) {
+      await sleep(EXTRA_PAGE_INTERVAL_MS)
+      const page = await fetchHtml(url)
+      if (page) html += PAGE_SEPARATOR + page
+    }
     return {
       sourceId: source.id,
       sourceName: source.name,
