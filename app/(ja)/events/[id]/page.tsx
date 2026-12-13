@@ -18,9 +18,12 @@ import {
   articleDescription,
   jsonLdString,
   localeAlternates,
+  newsArticleJsonLd,
+  pageRobots,
   pageUrl,
   parseFeeYen,
   SITE_NAMES,
+  socialImages,
 } from "@/lib/seo"
 import { articlePath, hasEventPage } from "@/lib/types"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
@@ -52,23 +55,27 @@ export const generateMetadata = async ({
         ? i18n.spot(spots[0]).name
         : undefined
   const title = `${event.title}｜${formatDateRange(event.eventStartDate, event.eventEndDate, locale)}${venueName ? `・${venueName}` : ""}`
+  const social = socialImages(imageUrl, event.title)
   return {
     title,
     description,
     alternates,
     // 未翻訳の英語・簡体字版は日本語版と重複するため検索対象外
-    robots: isArticleTranslated(original.id, locale) ? undefined : { index: false, follow: true },
+    robots: pageRobots(isArticleTranslated(original.id, locale)),
     openGraph: {
-      type: "website",
+      type: "article",
       url: alternates.canonical,
       title,
       description,
       siteName: SITE_NAMES[locale],
       locale: LOCALE_META[locale].og,
-      images: imageUrl ? [imageUrl] : undefined,
+      publishedTime: event.publishedAt,
+      modifiedTime: event.updatedAt ?? event.publishedAt,
+      section: i18n.category(event.category),
+      images: social.og,
     },
     twitter: {
-      card: "summary",
+      ...social.twitter,
       title,
       description,
     },
@@ -133,11 +140,22 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     inLanguage: LOCALE_META[locale].hreflang,
   }
 
+  // イベント告知も記事として Google ニュース・Discover の対象にする
+  const articleJsonLd = newsArticleJsonLd(original, locale, {
+    url,
+    imageUrl,
+    section: i18n.category(event.category),
+  })
+
   return (
     <article style={{ display: "flex", flexDirection: "column", gap: "1rem", maxWidth: "75rem" }}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(articleJsonLd) }}
       />
       <Breadcrumb
         items={[

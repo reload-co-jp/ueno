@@ -21,7 +21,17 @@ import {
 } from "@/lib/data"
 import { formatDate, formatDateRange, todayStr } from "@/lib/date"
 import { getI18n, isArticleTranslated, LOCALE_META } from "@/lib/i18n"
-import { absoluteUrl, articleDescription, jsonLdString, localeAlternates, pageUrl, SITE_NAMES } from "@/lib/seo"
+import {
+  absoluteUrl,
+  articleDescription,
+  jsonLdString,
+  localeAlternates,
+  newsArticleJsonLd,
+  pageRobots,
+  pageUrl,
+  SITE_NAMES,
+  socialImages,
+} from "@/lib/seo"
 import { articlePath, Category, isEventArticle } from "@/lib/types"
 
 // 一覧ページを持つカテゴリのみ。それ以外はパンくずでリンクなし表示。
@@ -54,12 +64,13 @@ export const generateMetadata = async ({
   const alternates = localeAlternates(locale, articlePath(primary))
   const imageUrl = getArticleImageUrl(original)
   const description = articleDescription(original, locale)
+  const social = socialImages(imageUrl, article.title)
   return {
     title: article.title,
     description,
     alternates,
     // 未翻訳の英語・簡体字版は日本語版と重複するため検索対象外
-    robots: isArticleTranslated(original.id, locale) ? undefined : { index: false, follow: true },
+    robots: pageRobots(isArticleTranslated(original.id, locale)),
     openGraph: {
       type: "article",
       url: alternates.canonical,
@@ -68,10 +79,12 @@ export const generateMetadata = async ({
       siteName: SITE_NAMES[locale],
       locale: LOCALE_META[locale].og,
       publishedTime: article.publishedAt,
-      images: imageUrl ? [imageUrl] : undefined,
+      modifiedTime: article.updatedAt ?? article.publishedAt,
+      section: i18n.category(article.category),
+      images: social.og,
     },
     twitter: {
-      card: "summary",
+      ...social.twitter,
       title: article.title,
       description,
     },
@@ -85,7 +98,6 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const i18n = await getI18n()
   const { locale, t, path } = i18n
   const article = i18n.article(original)
-  const siteName = SITE_NAMES[locale]
 
   const relatedStores = original.relatedStoreIds.map(getStore).filter(Boolean)
   const relatedSpots = getArticleSpots(original)
@@ -122,22 +134,11 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   }
   // 終了後の誘導先。POP UPはPOP UP一覧、それ以外はイベント一覧(会場が定まる場合は施設のイベント情報も)
   const isPopup = original.category === "popup"
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "NewsArticle",
-    headline: article.title,
-    description: article.summary,
-    // ページ上に表示している画像のみ(プレースホルダは含めない)
-    image: imageUrl ? [absoluteUrl(imageUrl)] : undefined,
-    datePublished: article.publishedAt,
-    dateModified: article.updatedAt ?? article.publishedAt,
-    articleSection: i18n.category(article.category),
-    author: { "@type": "Organization", name: siteName, url: pageUrl(path("/")) },
-    publisher: { "@type": "Organization", name: siteName },
-    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+  const jsonLd = newsArticleJsonLd(original, locale, {
     url,
-    inLanguage: LOCALE_META[locale].hreflang,
-  }
+    imageUrl,
+    section: i18n.category(article.category),
+  })
 
   return (
     <article

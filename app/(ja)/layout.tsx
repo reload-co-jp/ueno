@@ -28,8 +28,11 @@ import {
 import { articlePath } from "@/lib/types"
 import {
   jsonLdString,
+  DEFAULT_OG_IMAGE,
   localeAlternates,
+  pageRobots,
   pageUrl,
+  publisherJsonLd,
   SITE_NAMES,
   SITE_URL,
 } from "@/lib/seo"
@@ -66,6 +69,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     },
     description,
     alternates,
+    robots: pageRobots(),
     openGraph: {
       type: "website",
       locale: LOCALE_META[locale].og,
@@ -74,9 +78,9 @@ export const generateMetadata = async (): Promise<Metadata> => {
       title,
       description,
       // app/opengraph-image.tsx はルートレイアウト外にあり自動付与されないため明示する
-      images: ["/opengraph-image"],
+      images: [DEFAULT_OG_IMAGE],
     },
-    twitter: { card: "summary", title, description },
+    twitter: { card: "summary_large_image", title, description, images: [DEFAULT_OG_IMAGE] },
   }
 }
 
@@ -110,6 +114,7 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
     name: siteName,
     url: pageUrl(path("/")),
     inLanguage: LOCALE_META[locale].hreflang,
+    publisher: publisherJsonLd(locale),
   }
   return (
     <html
