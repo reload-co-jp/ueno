@@ -4,6 +4,8 @@ import {
   kaitenHeitenToHtml,
   kahakuExhibitionsToHtml,
   matsuzakayaToHtml,
+  tnmExhibitionsToHtml,
+  uenoZooNewsToHtml,
   uenoZooToHtml,
 } from "./source-adapters"
 
@@ -61,14 +63,6 @@ export const SOURCES: Source[] = [
     type: "government",
     categoryHints: ["event", "facility_news"],
     strictAreaFilter: false,
-  },
-  {
-    id: "taito-city-event",
-    name: "台東区公式サイト「イベント」",
-    url: "https://www.city.taito.lg.jp/bunka_kanko/sekaiisan/10kinen/gyoji.html",
-    type: "government",
-    categoryHints: ["event", "local_news"],
-    strictAreaFilter: true,
   },
   {
     id: "taito-navi-event",
@@ -149,11 +143,15 @@ export const SOURCES: Source[] = [
   },
   {
     id: "tnm",
-    name: "東京国立博物館",
-    url: "https://www.tnm.jp/modules/r_free_page/index.php?id=1255",
+    name: "東京国立博物館 特別展",
+    url: "https://www.tnm.jp/modules/r_exhibition/index.php?controller=ctg&cid=1",
     type: "official_site",
     categoryHints: ["exhibition"],
     strictAreaFilter: false,
+    // 一覧HTMLの詳細リンクは項目名を持たず対応付けできないので、同じ一覧のRSSから取得する
+    fetchUrl: "https://www.tnm.jp/modules/r_exhibition/index.php?controller=ctg_feed&cid=1&lang=ja",
+    toHtml: tnmExhibitionsToHtml,
+    detailLinkPattern: "r_free_page/index.php?id=",
   },
   {
     id: "kahaku",
@@ -235,14 +233,6 @@ export const SOURCES: Source[] = [
     strictAreaFilter: false,
   },
   {
-    id: "sougakudou-contest",
-    name: "旧東京音楽学校奏楽堂 コンクール",
-    url: "https://www.taitogeibun.net/sougakudou/contest_j/",
-    type: "official_site",
-    categoryHints: ["event"],
-    strictAreaFilter: false,
-  },
-  {
     id: "sougakudou-workshop",
     name: "旧東京音楽学校奏楽堂 講座・ワークショップ",
     url: "https://www.taitogeibun.net/sougakudou/workshop/",
@@ -279,6 +269,17 @@ export const SOURCES: Source[] = [
     detailLinkPattern: "/ueno/events/",
   },
   {
+    id: "ueno-zoo-news",
+    name: "上野動物園 お知らせ",
+    url: "https://www.tokyo-zoo.net/ueno/news/index.html",
+    type: "official_site",
+    categoryHints: ["facility_news", "event"],
+    strictAreaFilter: false,
+    // 静的HTMLだが過去1年分以上が並ぶので、直近30日の掲載分だけに絞る
+    toHtml: uenoZooNewsToHtml,
+    detailLinkPattern: "/news/",
+  },
+  {
     id: "ecute-ueno-campaign",
     name: "エキュート上野 キャンペーン",
     url: "https://www.ecute.jp/ueno/campaign",
@@ -307,15 +308,6 @@ export const SOURCES: Source[] = [
     detailLinkPattern: "/ueno/",
   },
   {
-    id: "atre-ueno",
-    name: "アトレ上野",
-    url: "https://www.atre.co.jp/ueno/",
-    type: "official_site",
-    categoryHints: ["new_opening", "popup", "campaign", "new_product", "event"],
-    strictAreaFilter: false,
-    detailLinkPattern: "/ueno/shopnews/",
-  },
-  {
     id: "ueno-kanko",
     name: "上野観光連盟",
     url: "https://www.ueno.or.jp/",
@@ -323,6 +315,15 @@ export const SOURCES: Source[] = [
     categoryHints: ["event", "local_news"],
     strictAreaFilter: false,
     detailLinkPattern: "ueno.or.jp/post/",
+  },
+  {
+    id: "yushima-tenjin",
+    name: "湯島天満宮 お知らせ",
+    url: "https://www.yushimatenjin.or.jp/news/",
+    type: "official_site",
+    categoryHints: ["event", "facility_news"],
+    strictAreaFilter: false,
+    detailLinkPattern: "yushimatenjin.or.jp/news/",
   },
 ]
 

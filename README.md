@@ -14,44 +14,45 @@
 
 ## 2. 情報源
 
+実際の取得対象・取得方法は `scripts/lib/sources.ts` が正。ここでは一覧だけを示す。
+
 ### 公的情報・地域情報
 
 - 東京都建設局・上野恩賜公園「イベント案内」
-  - https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
-- 台東区公式サイト「イベント」
-  - https://www.city.taito.lg.jp/bunka_kanko/sekaiisan/10kinen/gyoji.html
-- 台東区公式観光情報サイト「TAITOおでかけナビ」
-  - https://t-navi.city.taito.lg.jp/event?keyword=%E4%B8%8A%E9%87%8E
+- 台東区公式観光情報サイト「TAITOおでかけナビ」（キーワード「上野」）
+- 上野観光連盟
 
-### プレスリリース
+### プレスリリース・ニュース
 
 - PR TIMES「上野」
-  - https://prtimes.jp/main/action.php?run=html&page=searchkey&search_word=%E4%B8%8A%E9%87%8E
-- PR TIMES「上野マルイ」
-  - https://prtimes.jp/topics/keywords/%E4%B8%8A%E9%87%8E%E3%83%9E%E3%83%AB%E3%82%A4
+- Googleニュース「上野」「上野 オープン」「アメ横」「御徒町」
+- 開店閉店.com 東京（上野エリアの住所を含む記事だけ採用）
 
-### 店舗情報
-
-- 食べログ「上野の新規オープン」
-  - https://tabelog.com/tokyo/C13106/C36324/rstLst/cond16-00-00/
-
-### 上野の主要施設
+### 美術館・博物館・文化施設
 
 - 東京都美術館
-  - https://www.tobikan.jp/exhibition/
-- 東京国立博物館
-  - https://www.tnm.jp/modules/r_free_page/index.php?id=1255
-- 国立科学博物館
-  - https://www.kahaku.go.jp/tenji/exhibitions.html
-- 上野動物園
-  - https://www.tokyo-zoo.net/ueno/events/index.html
-- 上野マルイ
-  - https://www.0101.co.jp/058/event/?from=01_pc_st058_top_gnav-event
-- エキュート上野
-  - https://www.ecute.jp/ueno/campaign
-  - https://www.ecute.jp/ueno/limitedshop
-- 松坂屋上野店
-  - https://www.matsuzakaya.co.jp/ueno/event/
+- 東京国立博物館 特別展（RSS）
+- 国立科学博物館（展示一覧API。上野本館分だけ採用）
+- 上野の森美術館
+- 東京藝術大学大学美術館
+- 国立西洋美術館（開催中・今後の展覧会）
+- 台東区立したまちミュージアム
+- 東京文化会館
+- 国際子ども図書館
+- 旧東京音楽学校奏楽堂（演奏会・講座）
+
+### 公園・動物園・寺社
+
+- 上野動物園 イベント（API。定例の動物ガイド・添付ファイル行は除外）
+- 上野動物園 お知らせ（直近30日の掲載分だけ）
+- 旧岩崎邸庭園
+- 不忍池辯天堂
+- 湯島天満宮 お知らせ
+
+### 商業施設
+
+- エキュート上野（キャンペーン・期間限定ショップ）
+- 松坂屋上野店（全館イベント・6階催事場・歳末大市・物産展だけ。美術画廊等の小規模催事は除外）
 
 ## 情報源の優先順位
 

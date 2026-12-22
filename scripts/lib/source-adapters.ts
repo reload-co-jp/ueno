@@ -69,6 +69,10 @@ export const uenoZooToHtml = (body: string): string => {
   const today = todayJst()
   const items = data.items
     .filter((e) => !e.isCancelled)
+    // APIは画像・PDFの添付ファイルもイベントと同列に返すので、詳細ページを持つ項目だけ残す
+    .filter((e) => /^(https?:\/\/[^/]+)?\/ueno\/events\/\d+\//.test(e.href ?? ""))
+    // 「動物ガイド：〇〇」「スポットガイド：〇〇」は毎日の定例解説で、記事にする価値が無い
+    .filter((e) => !/^(動物|スポット)ガイド[：:]/.test(e.headingText))
     .filter((e) => {
       const dates = (e.date ?? []).map(digits)
       return dates.length === 0 || dates.some((d) => d >= today)
@@ -104,6 +108,9 @@ interface MatsuzakayaEvent {
   eventImage: string | null
 }
 
+const MATSUZAKAYA_HALLS = ["全館", "6階 催事場"]
+const MATSUZAKAYA_MAJOR_EVENT = /大市|物産展|大北海道展|大九州展/
+
 export const matsuzakayaToHtml = (body: string): string => {
   const data = parseJson<
     { largeEventHallName: string; eventHalls: { eventHallName: string; events: MatsuzakayaEvent[] }[] }[]
@@ -113,7 +120,11 @@ export const matsuzakayaToHtml = (body: string): string => {
   const items: AdapterItem[] = []
   for (const large of data) {
     for (const hall of large.eventHalls) {
+      const mainHall = MATSUZAKAYA_HALLS.some((name) => hall.eventHallName.includes(name))
       for (const e of hall.events) {
+        // 各階の小規模催事(美術画廊の個展・食品の短期出店等)は件数が多い割に記事にならない。
+        // 全館イベントと6階催事場(バレンタイン・大処分市等)、他会場でも館を挙げた催し(歳末大市・物産展)だけ残す
+        if (!mainHall && !MATSUZAKAYA_MAJOR_EVENT.test(e.eventName)) continue
         if (digits(e.eventEndDate) < today) continue
         const start = digits(e.eventStartDate)
         const end = digits(e.eventEndDate)
@@ -208,6 +219,47 @@ export const kaitenHeitenToHtml = (body: string): string => {
         details: content.slice(0, 400),
       })
     }
+  }
+  return toListHtml(items)
+}
+
+// 上野動物園 お知らせ一覧(/ueno/news/index.html)。静的HTMLだが過去1年分以上が並ぶため、
+// 直近の掲載分だけ残す(古いお知らせが下書き化されるのを防ぐ)。
+const ZOO_NEWS_DAYS = 30
+
+export const uenoZooNewsToHtml = (body: string): string => {
+  const since = new Date(Date.now() + 9 * 60 * 60 * 1000 - ZOO_NEWS_DAYS * 24 * 60 * 60 * 1000)
+    .toISOString()
+    .slice(0, 10)
+    .replace(/-/g, "")
+  const items: AdapterItem[] = []
+  const seen = new Set<string>()
+  for (const m of body.matchAll(/<a class="el-news__item__inner" href="([^"]+)">([\s\S]*?)<\/a>/g)) {
+    const [, href, inner] = m
+    if (seen.has(href)) continue
+    const date = inner.match(/el-news__item__date">\s*([\d.]+)/)?.[1] ?? ""
+    if (digits(date) < since) continue
+    const tag = stripTags(inner.match(/el-tag__text[^>]*>([\s\S]*?)<\/span>/)?.[1] ?? "")
+    const title = stripTags(inner.match(/el-news__item__text">([\s\S]*?)<\/div>/)?.[1] ?? "")
+    if (!title) continue
+    seen.add(href)
+    items.push({ title, url: href, period: `掲載日: ${date}${tag ? ` (${tag})` : ""}` })
+  }
+  return toListHtml(items)
+}
+
+// 東京国立博物館 特別展RSS(r_exhibition ctg_feed)。一覧HTMLは「詳細ページへ」リンクが項目名を持たず、
+// LLMが項目と詳細URLを対応付けられないため、項目ごとにlinkを持つRSSから組み立てる。
+// 汎用のRSS→HTML変換(extract.ts)はdescriptionを捨てるが、会場・会期はdescription末尾にしか無いので残す。
+export const tnmExhibitionsToHtml = (body: string): string => {
+  const decode = (s: string) =>
+    s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#13;/g, "").replace(/&amp;/g, "&")
+  const items: AdapterItem[] = []
+  for (const m of body.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+    const pick = (tag: string) => m[1].match(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`))?.[1]?.trim() ?? ""
+    const title = stripTags(decode(pick("title")))
+    if (!title) continue
+    items.push({ title, url: pick("link") || null, details: stripTags(decode(pick("description"))).slice(0, 600) })
   }
   return toListHtml(items)
 }
