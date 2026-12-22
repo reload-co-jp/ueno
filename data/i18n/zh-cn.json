@@ -5615,36 +5615,6 @@
         "hours": "11:00-21:00"
       }
     },
-    "curry-house-ueno": {
-      "hash": "0f61c1fd675971a5",
-      "fields": {
-        "name": "上野香料咖喱食堂",
-        "category": "餐饮",
-        "area": "上野广小路",
-        "address": "东京都台东区上野2-3-4",
-        "hours": "11:00-22:00"
-      }
-    },
-    "book-cafe-ueno": {
-      "hash": "09221924bca2a9fb",
-      "fields": {
-        "name": "上野书店咖啡馆 Leaf",
-        "category": "咖啡馆・书店",
-        "area": "上野站前",
-        "address": "东京都台东区上野4-8-1",
-        "hours": "9:00-20:00"
-      }
-    },
-    "select-shop-ecute": {
-      "hash": "ed26ebe630534ebf",
-      "fields": {
-        "name": "Compact Select ecute上野店",
-        "category": "杂货",
-        "area": "上野站",
-        "address": "东京都台东区上野7-1-1 ecute上野",
-        "hours": "8:00-22:00"
-      }
-    },
     "crocs-ueno-marui": {
       "hash": "9d5fa5945a7ec21f",
       "fields": {

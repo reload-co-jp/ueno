@@ -5615,36 +5615,6 @@
         "hours": "11:00-21:00"
       }
     },
-    "curry-house-ueno": {
-      "hash": "0f61c1fd675971a5",
-      "fields": {
-        "name": "Ueno Spice Curry Shokudo",
-        "category": "Restaurant",
-        "area": "Ueno-Hirokoji",
-        "address": "2-3-4 Ueno, Taito-ku, Tokyo",
-        "hours": "11:00-22:00"
-      }
-    },
-    "select-shop-ecute": {
-      "hash": "ed26ebe630534ebf",
-      "fields": {
-        "name": "Compact Select ecute Ueno",
-        "category": "General Goods",
-        "area": "Ueno Station",
-        "address": "ecute Ueno, 7-1-1 Ueno, Taito-ku, Tokyo",
-        "hours": "8:00-22:00"
-      }
-    },
-    "book-cafe-ueno": {
-      "hash": "09221924bca2a9fb",
-      "fields": {
-        "name": "Ueno Book Cafe Leaf",
-        "category": "Cafe & Bookstore",
-        "area": "Ueno Station Area",
-        "address": "4-8-1 Ueno, Taito-ku, Tokyo",
-        "hours": "9:00-20:00"
-      }
-    },
     "sushitori-shoten-okachimachi": {
       "hash": "5e99a0a20c9f827f",
       "fields": {
