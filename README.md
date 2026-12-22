@@ -163,6 +163,10 @@ Rawデータ保存
 
 同じ店舗・施設について複数の情報源が存在しても、1つのEntityに統合する。
 
+新店・リニューアル記事の店舗は `pnpm register-stores` が自動で `data/stores.json` に登録する。
+記事本文に書かれた住所(番地まで)を国土地理院の住所検索APIで緯度経度に変換し、上野周辺の範囲内に収まった店舗だけを登録する。
+住所が無い・番地が無い・期間限定ショップ・オフィス等の記事は登録しない。同名店舗が既にあれば紐付けだけ行う。
+
 ## 7. 重複管理
 
 以下のような表記を同一店舗として認識する。
@@ -267,7 +271,7 @@ Entityやイベント情報を元に記事を生成する。
 
 ```bash
 pnpm install
-pnpm pipeline   # scrape → extract → dedupe → generate-articles → publish-drafts を順次実行
+pnpm pipeline   # scrape → extract → dedupe → generate-articles → publish-drafts → register-stores → translate を順次実行
 ```
 
 | コマンド | スクリプト | 内容 |
@@ -277,9 +281,11 @@ pnpm pipeline   # scrape → extract → dedupe → generate-articles → publis
 | `pnpm dedupe-and-link` | `3-dedupe-and-link.ts` | 重複判定・店舗施設と紐付け → `data/drafts/articles.json` |
 | `pnpm generate-articles` | `4-generate-articles.ts` | ドラフト本文生成(LLM) → `articles.json`上書き |
 | `pnpm publish-drafts` | `5-publish-drafts.ts` | `data/news.json`へマージし公開、drafts空リセット |
+| `pnpm register-stores` | `11-register-stores.ts` | 新店・リニューアル記事から店舗情報を抽出し`data/stores.json`へ登録・記事と紐付け(既定は直近3日分、`--all`で全期間) |
+| `pnpm translate` | `9-translate.ts` | 記事・店舗・スポットの英語/中国語訳 → `data/i18n/` |
 | `pnpm backfill-images` | `6-backfill-images.ts` | 画像補完(任意) |
 
-`pipeline`は1〜5まで全自動実行。
+`pipeline`は1〜5、店舗登録、翻訳まで全自動実行。
 
 ### GitHub Actions
 

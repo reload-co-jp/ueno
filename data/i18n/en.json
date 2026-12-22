@@ -5644,6 +5644,406 @@
         "address": "4-8-1 Ueno, Taito-ku, Tokyo",
         "hours": "9:00-20:00"
       }
+    },
+    "sushitori-shoten-okachimachi": {
+      "hash": "5e99a0a20c9f827f",
+      "fields": {
+        "name": "Sushi and Yakitori Sushitori Shoten Okachimachi",
+        "category": "Food & Drink",
+        "area": "Okachimachi",
+        "address": "5-20-15 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "sakaba-hakozaki-ueno-hirokoji": {
+      "hash": "8d28aeb9067c4642",
+      "fields": {
+        "name": "Sakaba Hakozaki Ueno-hirokoji",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "1F, APA Hotel Keisei Ueno Ekimae Minami, 2-6-11 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "crocs-ueno-marui": {
+      "hash": "9d5fa5945a7ec21f",
+      "fields": {
+        "name": "Crocs Ueno Marui",
+        "category": "Shop",
+        "area": "Ueno Station Front",
+        "address": "Ueno Marui 1F, 6-15-1 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "bar-roots-by-dr-skin": {
+      "hash": "0b4755dc6ae18a09",
+      "fields": {
+        "name": "BAR.ROOTS by DR.SKIN Tattoo & Skin Care",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "88 Building 2F, 2-1-3 Ueno, Taito-ku, Tokyo",
+        "hours": "Closed: Sundays"
+      }
+    },
+    "jingisukan-daruma-tokyo-honten": {
+      "hash": "e4297a5d3493fc8b",
+      "fields": {
+        "name": "Jingisukan Daruma Tokyo Main Store",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "2-2-8 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "motsuyaki-nikomi-kaede-okachimachi": {
+      "hash": "ee635e748392ebfe",
+      "fields": {
+        "name": "Motsuyaki Nikomi Kaede Okachimachi",
+        "category": "Food & Drink",
+        "area": "Okachimachi",
+        "address": "GB Building 1F, 3-18-6 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "sheep-man": {
+      "hash": "33b9b93a754414ba",
+      "fields": {
+        "name": "SHEEP MAN",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "New Ueno Building 3F, 7-2-5 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "taiseiya-ueno": {
+      "hash": "cafd30d62d10ee93",
+      "fields": {
+        "name": "Taiseiya – Iekei Ramen, Direct Lineage of Daikiya",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "2-1-10 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "ueno-umaimon-yokocho": {
+      "hash": "e8556d4ed733d079",
+      "fields": {
+        "name": "All-Private-Room Izakaya with 3-Hour All-You-Can-Eat-and-Drink: Ueno Umaimon Yokocho",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "OAK Building 3F, 4-8-9 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "shin-champon": {
+      "hash": "5ba213db72566284",
+      "fields": {
+        "name": "Shin Champon",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "1F, T.C. Building No. 5, 6-7-9 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "kanmuryo-ueno-hirokoji": {
+      "hash": "e81ace55f5fc73f4",
+      "fields": {
+        "name": "Kanmuryo Ueno-Hirokoji",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "3F GAOH Kuromon Building, 2-1-9 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "inari-shoten-ueno": {
+      "hash": "eb5a302b2775722b",
+      "fields": {
+        "name": "Inari Shoten Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "6F (610), Nandaimon Ueno Ekimae Building, 7-2-1 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "kaisen-ichiba-happo-ueno": {
+      "hash": "b89a23c264265877",
+      "fields": {
+        "name": "Kaisen Ichiba Happo Ueno",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "2F Ameyoko Center Building, 4-7-8 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "hakata-shoten-okachimachi": {
+      "hash": "5351c8e61f290635",
+      "fields": {
+        "name": "Hakata Shoten Okachimachi",
+        "category": "Food & Drink",
+        "area": "Okachimachi",
+        "address": "6F-7F, Hatoya Building No. 3, 3-27-3 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "homes-pasta-ueno": {
+      "hash": "a38c9488ad542c42",
+      "fields": {
+        "name": "Home's Pasta Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "OAK Building 2F, 4-8-9 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "wagyu-hitsumabushi-ichizen": {
+      "hash": "f456dc720d5033d4",
+      "fields": {
+        "name": "Wagyu Hitsumabushi Ichizen",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "PARCO_ya Ueno 6F, 3-24-6 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "obanzai-katsuragi-ueno": {
+      "hash": "d1cd9ddeab3835c5",
+      "fields": {
+        "name": "On Obanzai Katsuragi",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "1-14-2 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "yakiniku-yan": {
+      "hash": "cb5524a252dec5ef",
+      "fields": {
+        "name": "Yakiniku Yan",
+        "category": "Food & Drink",
+        "area": "Okachimachi",
+        "address": "6-8-4 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "a5-wagyu-sakaba-gyu-musubi-ueno-okachimachi": {
+      "hash": "2915cd9d1b6332b5",
+      "fields": {
+        "name": "A5 Wagyu Sakaba Gyumusubi Ueno-Okachimachi",
+        "category": "Food & Drink",
+        "area": "Okachimachi",
+        "address": "B1F Suguru Bldg., 5-23-11 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "yasaimakikushi-kamameshi-torisakaba-ueno-ekimae": {
+      "hash": "87a62ba1aede8580",
+      "fields": {
+        "name": "Vegetable-Wrapped Skewers & Kamameshi Tori Sakaba Ueno Ekimae",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "Yamada Building 5F, 6-14-6 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "dining-darts-bar-bee-ueno": {
+      "hash": "ca5786c0c976ae55",
+      "fields": {
+        "name": "Dining Darts Bar Bee Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "Shin-Miyakoda Building 5F, 6-13-9 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "kaisen-izakaya-misaki-ueno": {
+      "hash": "2e904118ef9f14dc",
+      "fields": {
+        "name": "Misaki Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "630, 6F Nandaimon Ueno Ekimae Building, 7-2-1 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "ramen-senju-okachimachi": {
+      "hash": "4725d9185e14658e",
+      "fields": {
+        "name": "Ramen Senju Okachimachi",
+        "category": "Food & Drink",
+        "area": "Okachimachi",
+        "address": "1F Minori Building, 4-2-5 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "uoyoshi-sakaba-ueno": {
+      "hash": "02db3a093d9c9d71",
+      "fields": {
+        "name": "Uokichi Sakaba Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "1F, 6-13-7 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "horumon-sakaba-ueno": {
+      "hash": "4574ef21eb2432ed",
+      "fields": {
+        "name": "Horumon Sakaba Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Station area",
+        "address": "1F Ono Building, 6-13-5 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "shimantoya-ueno": {
+      "hash": "fbb2f863abe59d16",
+      "fields": {
+        "name": "Shimantoya Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "6-13-3 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "tokyo-monja-sakaba-konaya-dashinosuke": {
+      "hash": "d3a1d1197ca475bd",
+      "fields": {
+        "name": "Tokyo Monja Sakaba Konaya Dashinosuke",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "5F Veritas Okano Eisen Building, 6-14-7 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "vietnam-ryori-bakonchao-ueno-honten": {
+      "hash": "6dbd9f66d61d6c80",
+      "fields": {
+        "name": "Vietnamese Restaurant Ba Con Chao Ueno Main Branch",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "Actiole Ueno 2F, 4-5-5 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "li-xiaoqi-malatang-ueno": {
+      "hash": "ac7efa7a11c2a6d4",
+      "fields": {
+        "name": "Li Xiaoqi Malatang Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "1F-2F, 4-2-5 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "stamina-yakiniku-horumon": {
+      "hash": "1895adec96e72187",
+      "fields": {
+        "name": "Stamina Yakiniku Horumon",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "3F, 4-2-5 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "fujishin-ueno": {
+      "hash": "41bfa77093126449",
+      "fields": {
+        "name": "Fujishin",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "1F Ameyoko Center Building, 4-7-8 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "nidaime-nihonbashi-udagawa": {
+      "hash": "22e4ba3b029d94ca",
+      "fields": {
+        "name": "Nidaime Nihonbashi Udagawa",
+        "category": "Food & Drink",
+        "area": "Ueno-hirokoji",
+        "address": "TS Shinobazu Annex 1F, 2-11-2 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "gyoza-bar-fuku-ueno": {
+      "hash": "4896693e5274514e",
+      "fields": {
+        "name": "Gyoza Bar Fuku Ueno",
+        "category": "Food & Drink",
+        "area": "Okachimachi",
+        "address": "2F Choja Building, 3-21-10 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "horumon-yakiniku-en-ueno-ekimae": {
+      "hash": "bdc66c4c10d70ebe",
+      "fields": {
+        "name": "Hormone Yakiniku Enishi Ueno Ekimae",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "B1F, 6-16-15 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "shokudo-hashitohashi": {
+      "hash": "7ff8bb0d749b521a",
+      "fields": {
+        "name": "Shokudo Hashitohashi",
+        "category": "Food & Drink",
+        "area": "Yushima",
+        "address": "1F Jingisukan Building, 1-9-8 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "tattoo-studio-kagerou-ueno": {
+      "hash": "a1aa8b00f4688cc4",
+      "fields": {
+        "name": "Tattoo Studio KAGEROU Ueno",
+        "category": "Beauty & Health",
+        "area": "Ueno-hirokoji",
+        "address": "Marutoku Building 2F, 4-5-11 Ueno, Taito-ku, Tokyo",
+        "hours": "10:00-21:00"
+      }
+    },
+    "tantei-camp-gekijo-ueno": {
+      "hash": "165e0b4e87acd2df",
+      "fields": {
+        "name": "Tantei Camp Theater Ueno",
+        "category": "Entertainment",
+        "area": "Negishi / Iriya",
+        "address": "1F Experiful Garage, 1-5-22 Shitaya, Taito-ku, Tokyo",
+        "hours": "Varies by performance schedule (reservation only)"
+      }
+    },
+    "chocoma-ueno-pandabashiguchi": {
+      "hash": "e57bd2cd19b2b16e",
+      "fields": {
+        "name": "Chokoma Unmanned Massage Shop, Ueno Panda Bridge Exit",
+        "category": "Beauty & Health",
+        "area": "Higashi-Ueno",
+        "address": "1F Hattori Building, 4-13-3 Higashi-Ueno, Taito-ku, Tokyo",
+        "hours": "Open 24 hours, year-round"
+      }
+    },
+    "otakaraya-ueno-marui": {
+      "hash": "98d9dcec473b051e",
+      "fields": {
+        "name": "Otakaraya Ueno Marui (High-Price Buyback Shop)",
+        "category": "Services",
+        "area": "Ueno Station Area",
+        "address": "Ueno Marui, 6-15-1 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "glen-clyde-sockclub-tokyo": {
+      "hash": "b5bfdf6f8b1cb76f",
+      "fields": {
+        "name": "GLEN CLYDE SOCKCLUB TOKYO",
+        "category": "Shop",
+        "area": "Okachimachi",
+        "address": "Inside 2k540, 5-9-23 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "marble-tokyo": {
+      "hash": "4a9edc3b3dd8ac71",
+      "fields": {
+        "name": "MARBLE TOKYO",
+        "category": "General Goods",
+        "area": "Okachimachi",
+        "address": "Inside 2k540, 5-9-23 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "anker-store-ueno-station": {
+      "hash": "5e565aa9d4d1d8aa",
+      "fields": {
+        "name": "Anker Store (Ueno Station)",
+        "category": "Shop",
+        "area": "Ueno Station",
+        "address": "Inside Ueno Station, 7-1-1 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "sushi-kaiseki-okuno": {
+      "hash": "293e323fc0f9879a",
+      "fields": {
+        "name": "Sushi Kaiseki Okuno",
+        "category": "Food & Drink",
+        "area": "Ueno Park",
+        "address": "Inside Tokyo National Museum, 13-9 Uenokoen, Taito-ku, Tokyo"
+      }
+    },
+    "shimada-kowari-seizaisho-2k540": {
+      "hash": "d9b70726e70ad8b4",
+      "fields": {
+        "name": "Shimada Kowari Seizaisho",
+        "category": "Lifestyle Goods",
+        "area": "Okachimachi",
+        "address": "Inside 2k540, 5-9-23 Ueno, Taito-ku, Tokyo"
+      }
     }
   }
 }
