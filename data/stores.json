@@ -3,16 +3,16 @@
     "id": "gongcha-ueno-marui",
     "name": "ゴンチャ 上野マルイ店",
     "category": "ドリンク",
-    "address": "東京都台東区上野6-15-1 上野マルイ 1F",
+    "address": "東京都台東区上野6-15-1 上野マルイ1F",
     "lat": 35.7091,
     "lng": 139.7746,
-    "hours": "11:00-21:00",
-    "openingDate": "2026-08-08",
+    "hours": "11:00-20:00",
+    "openingDate": "2026-07-17",
     "officialUrl": "https://www.gongcha.co.jp/",
     "sns": [
       "https://www.instagram.com/gongcha_japan/"
     ],
-    "source": "https://prtimes.jp/",
+    "source": "https://prtimes.jp/main/html/rd/p/000000422.000048503.html",
     "area": "上野駅前"
   },
   {
