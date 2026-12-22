@@ -102,6 +102,16 @@ export const SOURCES: Source[] = [
     detailLinkPattern: "news.google.com/rss/articles/",
   },
   {
+    id: "google-news-okachimachi-open",
+    name: "Googleニュース「御徒町 オープン」",
+    // 「上野 オープン」では拾えない御徒町駅周辺の新店報道を拾う
+    url: "https://news.google.com/rss/search?q=%E5%BE%A1%E5%BE%92%E7%94%BA+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3+when%3A14d&hl=ja&gl=JP&ceid=JP:ja",
+    type: "media",
+    categoryHints: ["new_opening"],
+    strictAreaFilter: true,
+    detailLinkPattern: "news.google.com/rss/articles/",
+  },
+  {
     id: "google-news-ameyoko",
     name: "Googleニュース「アメ横」",
     url: "https://news.google.com/rss/search?q=%E3%82%A2%E3%83%A1%E6%A8%AA&hl=ja&gl=JP&ceid=JP:ja",
@@ -118,6 +128,18 @@ export const SOURCES: Source[] = [
     categoryHints: ["local_news"],
     strictAreaFilter: true,
     detailLinkPattern: "news.google.com/rss/articles/",
+  },
+  {
+    id: "goguynet-taito-openclose",
+    name: "号外NET 台東区「開店・閉店」",
+    // 台東区の地域ブログの開店・閉店カテゴリ(RSS、1ページ約10件≒1か月強)。
+    // 浅草・蔵前等の区内他エリアも含むため、上野・御徒町周辺の店だけをLLM抽出で採る
+    url: "https://taito.goguynet.jp/category/cat_openclose/",
+    fetchUrl: "https://taito.goguynet.jp/category/cat_openclose/feed/",
+    type: "media",
+    categoryHints: ["new_opening", "closing"],
+    strictAreaFilter: true,
+    detailLinkPattern: "taito.goguynet.jp/20",
   },
   {
     id: "kaiten-heiten-tokyo",
