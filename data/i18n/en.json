@@ -5353,11 +5353,11 @@
       }
     },
     "696": {
-      "hash": "e9a3ad349c755991",
+      "hash": "bbdb49beb8366f98",
       "fields": {
         "title": "CUBAN SANDWICH and DELI AHINAMA Relocates to Shitaya 1-chome",
-        "summary": "CUBAN SANDWICH and DELI AHINAMA, in business since 2012, moved from its former Higashi-Ueno location and reopened in Shitaya 1-chome on Saturday, October 31, 2026.",
-        "body": "# [Ueno] CUBAN SANDWICH and DELI AHINAMA Reopens in a New Location on October 31!\n\n## Overview\n\nOn Saturday, October 31, 2026, CUBAN SANDWICH and DELI AHINAMA opened at its new location in Shitaya 1-chome, Taito-ku. After doing business in Higashi-Ueno until now, the shop is making a fresh start in Shitaya.\n\nThe shop's history goes back to 2012, making 2026 its 14th year. This is not a brand-new shop but a relocation from its former premises in Higashi-Ueno. The journey that began in 2012 now carries on at the new shop in Shitaya 1-chome.\n\nThe shop's name features two key terms: \"CUBAN SANDWICH\" and \"DELI.\" Even those seeing the name for the first time can tell right away that this is a Cuban sandwich shop and deli. If you're looking for a sandwich shop in the Ueno area, AHINAMA is a name worth remembering.\n\nThose who frequented the former shop should take note of the location. With the move, the address has changed from Higashi-Ueno to Shitaya 1-chome. If it has been a while since your last visit, take particular care not to head to the old Higashi-Ueno shop out of habit. For those who know the shop from its Higashi-Ueno days, this may also be a chance to discover AHINAMA in its new setting.\n\nFor those who have never visited, meanwhile, the move should be a good opportunity to get to know the shop. It may be making news as a new opening, but behind it lies experience built up since 2012. When you're heading toward Shitaya 1-chome, keep in mind this shop that has moved over from Higashi-Ueno.\n\nFor a shop that has been going since 2012, the move in the autumn of 2026 marks a milestone. Be sure to keep an eye on CUBAN SANDWICH and DELI AHINAMA as it takes a new step forward in Shitaya 1-chome.\n\n## Shop Information\n\n- Name: CUBAN SANDWICH and DELI AHINAMA\n- Address: Shitaya 1-chome, Taito-ku, Tokyo\n- Opening date: Saturday, October 31, 2026 *Relocated from the former shop in Higashi-Ueno",
+        "summary": "CUBAN SANDWICH and DELI AHINAMA, in business since 2012, moved from its former location in Higashi-Ueno and opened in Shitaya 1-chome on Saturday, October 31, 2026.",
+        "body": "# [Ueno] CUBAN SANDWICH and DELI AHINAMA Opens in Its New Location on October 31!\n\n## Overview\n\nOn Saturday, October 31, 2026, CUBAN SANDWICH and DELI AHINAMA opened at its new location in Shitaya 1-chome, Taito-ku. Previously based in Higashi-Ueno, the shop has made a fresh start in Shitaya.\n\nThe shop's history goes back to 2012, making 2026 its 14th year. This is not a brand-new business but a relocation from the former Higashi-Ueno shop. The journey that began in 2012 now continues at the new shop in Shitaya 1-chome.\n\nThe name features two key terms: \"CUBAN SANDWICH\" and \"DELI.\" Even if you are seeing it for the first time, it tells you straight away that this is a Cuban sandwich and deli shop. If you are looking for a sandwich shop in the Ueno area, AHINAMA is a name worth remembering.\n\nIf you used to visit the former shop, take note of the location. With the move, the address has changed from Higashi-Ueno to Shitaya 1-chome. If it has been a while since your last visit, be especially careful not to head to the old Higashi-Ueno shop out of habit. For those who knew the shop in its Higashi-Ueno days, this is also a chance to discover AHINAMA in a new setting.\n\nFor those who have never visited, meanwhile, the move should be a good opportunity to get to know the shop. It may be making news as a new opening, but behind it lies experience built up since 2012. When you are heading toward Shitaya 1-chome, keep in mind this shop that has moved over from Higashi-Ueno.\n\nIn the autumn of 2026, a shop that has been going since 2012 reached a milestone with its relocation. Keep an eye on CUBAN SANDWICH and DELI AHINAMA as it takes a new step forward in Shitaya 1-chome.\n\n## Shop Information\n\n- Name: CUBAN SANDWICH and DELI AHINAMA\n- Address: Room B, 1F, 1-13-13 Shitaya, Taito-ku, Tokyo\n- Opening date: Saturday, October 31, 2026 *Relocated from the former shop in Higashi-Ueno",
         "area": "Ueno"
       }
     },
@@ -5971,6 +5971,15 @@
         "category": "Lifestyle Goods",
         "area": "Okachimachi",
         "address": "Inside 2k540, 5-9-23 Ueno, Taito-ku, Tokyo"
+      }
+    },
+    "cuban-sandwich-ahinama": {
+      "hash": "8de17fc0145f817a",
+      "fields": {
+        "name": "CUBAN SANDWICH and DELI AHINAMA",
+        "category": "Food & Drink",
+        "area": "Negishi / Iriya",
+        "address": "Room B, 1F, 1-13-13 Shitaya, Taito-ku, Tokyo"
       }
     }
   }
