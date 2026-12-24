@@ -3,6 +3,7 @@
 import { AREAS, areaPath } from "@/lib/areas"
 import { compareArticles, getFutureEvents, getOngoingEvents, getPastEvents, news, spots, stores } from "@/lib/data"
 import { formatDotDate, formatEventSpan, todayStr } from "@/lib/date"
+import { guidePath, GUIDES } from "@/lib/guides"
 import { categoryLabel, localizeArticle, localizeSpot, localizeStore, type Locale, type Texts } from "@/lib/i18n"
 import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
 import { articlePath, isListedEvent } from "@/lib/types"
@@ -32,6 +33,7 @@ const SHORTCUTS: { href: string; label: Texts; keywords: string }[] = [
   { href: "/features/exhibition-schedule", label: { ja: "上野の展覧会スケジュール", en: "Exhibition schedule", "zh-cn": "上野展览日程" }, keywords: "美術展 展覧会 スケジュール 予定 schedule exhibition 日程" },
   { href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL, keywords: "年末年始 正月 初詣 元日 大晦日 new year hatsumode 新年" },
   ...AREAS.map((a) => ({ href: areaPath(a), label: a.title, keywords: `${a.keyword} ${a.label.en}` })),
+  ...GUIDES.map((g) => ({ href: guidePath(g), label: g.title, keywords: g.keywords })),
   { href: "/features/museums", label: { ja: "上野の美術館・博物館", en: "Ueno museums", "zh-cn": "上野美术馆・博物馆" }, keywords: "美術館 博物館 ミュージアム museum 美术馆 博物馆" },
   { href: "/exhibitions", label: { ja: "上野の展示・展覧会", en: "Ueno exhibitions", "zh-cn": "上野展览" }, keywords: "展示 展覧会 アート 美術 exhibition art 展览 艺术" },
   { href: "/features/gourmet-new-stores", label: { ja: "上野のグルメ・カフェ新店", en: "New restaurants & cafés", "zh-cn": "上野美食・咖啡新店" }, keywords: "ランチ グルメ カフェ ごはん 飲食 ディナー lunch food cafe restaurant 美食 咖啡 午餐" },

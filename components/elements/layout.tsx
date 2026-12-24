@@ -3,6 +3,7 @@ import { ComponentProps, FC, ReactNode } from "react"
 import { SearchBox } from "@/components/elements/search-box"
 import { getI18n, localePath, type Texts } from "@/lib/i18n"
 import { AREAS, areaPath } from "@/lib/areas"
+import { guidePath, GUIDES, GUIDES_LABEL, GUIDES_PATH } from "@/lib/guides"
 import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
 import { getSisterSites, SISTER_SITES_HEADING } from "@/lib/sister-sites"
 
@@ -55,6 +56,8 @@ const NAV_GROUPS: (NavItem & { short?: Texts; children: NavItem[] })[] = [
     children: [
       { href: "/spots", label: { ja: "施設・スポット", en: "All places", "zh-cn": "设施・景点" } },
       ...AREAS.map((a) => ({ href: areaPath(a), label: a.label })),
+      { href: GUIDES_PATH, label: GUIDES_LABEL },
+      ...GUIDES.map((g) => ({ href: guidePath(g), label: g.label })),
     ],
   },
   {

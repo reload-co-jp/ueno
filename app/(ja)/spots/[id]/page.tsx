@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Link } from "@/components/elements/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
+import { GuideLinks } from "@/components/elements/guide-links"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, CardGrid, SpotCard } from "@/components/elements/card"
@@ -16,12 +17,14 @@ import {
   getSpot,
   spots,
 } from "@/lib/data"
-import { formatDateRange, formatMonth, todayStr } from "@/lib/date"
+import { formatDate, formatDateRange, formatMonth, todayStr } from "@/lib/date"
 import { getVenueKey, SPOT_HUBS } from "@/lib/spot-venues"
-import { getI18n } from "@/lib/i18n"
+import { getGuidesBySpot } from "@/lib/guides"
+import { getI18n, type Texts } from "@/lib/i18n"
 import { absoluteUrl, eventListJsonLd, jsonLdString, pageMetadata, pageUrl } from "@/lib/seo"
 import { articlePath, isEventArticle, isListedEvent, type NewsArticle, type Spot } from "@/lib/types"
 import { EVENT_STATUS_LABELS } from "@/components/elements/card"
+import { VISITOR_INFO, VISITOR_INFO_CHECKED_AT, VISITOR_INFO_LABELS, type VisitorInfoField } from "@/lib/visitor-info"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 
 // 施設種別→Schema.orgの型。該当が無いものはTouristAttraction
@@ -34,6 +37,24 @@ const SCHEMA_TYPES: Record<string, string> = {
   百貨店: "DepartmentStore",
   図書館: "Library",
   寺院: "BuddhistTemple",
+}
+
+const VISITOR_FIELDS: VisitorInfoField[] = ["notice", "hours", "closed", "fee", "free", "access"]
+
+// 会場別ハブを持つ施設以外の見出し。利用案内がある施設は「◯◯ 料金」「◯◯ 休館日」の検索にも応える
+const spotHeading = (original: Spot, name: string): Texts => {
+  const base: Texts = {
+    ja: `${name}のイベント・展示情報`,
+    en: `${name}: Events & Exhibitions`,
+    "zh-cn": `${name}活动・展览资讯`,
+  }
+  if (!VISITOR_INFO[original.id]?.hours) return base
+  const isGarden = original.type === "動物園" || original.type === "庭園"
+  return {
+    ja: `${base.ja}｜料金・${isGarden ? "開園時間・休園日" : "開館時間・休館日"}`,
+    en: `${name}: Hours, Admission & Events`,
+    "zh-cn": `${base["zh-cn"]}｜门票・开放时间・${isGarden ? "休园日" : "休馆日"}`,
+  }
 }
 
 const getSpotContents = (spot: Spot) => {
@@ -109,15 +130,17 @@ export const generateMetadata = async ({
   const spot = i18n.spot(original)
   const { ongoing, future } = getSpotContents(original)
   const hub = SPOT_HUBS[original.id]
+  const info = VISITOR_INFO[original.id]
+  // 料金・時間を検索結果のスニペットに出す
+  const visitorSummary = (["fee", "hours"] as const)
+    .map((f) => info?.[f] && `${t(VISITOR_INFO_LABELS[f])}: ${t(info[f])}${t({ ja: "。", en: ". ", "zh-cn": "。" })}`)
+    .filter(Boolean)
+    .join("")
   const metadata = await pageMetadata({
     title: hub
       ? t(hub.heading)
-      : t({
-          ja: `${spot.name}のイベント・展示情報`,
-          en: `${spot.name}: Events & Exhibitions`,
-          "zh-cn": `${spot.name}活动・展览资讯`,
-        }),
-    description: t({
+      : t(spotHeading(original, spot.name)),
+    description: visitorSummary + t({
       ja: `上野の${spot.type}「${spot.name}」で開催中のイベント${ongoing.length}件・今後の開催予定${future.length}件、展示・関連ニュースをまとめて紹介。所在地: ${spot.address}`,
       en: `${ongoing.length} current and ${future.length} upcoming events, exhibitions and news at ${spot.name} (${spot.type}) in Ueno. Address: ${spot.address}`,
       "zh-cn": `汇总上野${spot.type}「${spot.name}」正在举办的${ongoing.length}场活动、即将举办的${future.length}场活动以及展览和相关新闻。地址：${spot.address}`,
@@ -152,6 +175,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     .slice(0, 4)
   const mapUrl = googleMapsUrl(spot.lat, spot.lng)
   const hub = SPOT_HUBS[original.id]
+  const visitorInfo = VISITOR_INFO[original.id]
   const venueGroups = getVenueGroups(original, todayStr())
   const pastByMonth = groupByEndMonth(pastEvents)
 
@@ -230,11 +254,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         <h1 style={{ fontSize: "1.25rem", margin: "0 0 .5rem" }}>
           {hub
             ? t(hub.heading)
-            : t({
-                ja: `${spot.name}のイベント・展示情報`,
-                en: `${spot.name}: Events & Exhibitions`,
-                "zh-cn": `${spot.name}活动・展览资讯`,
-              })}
+            : t(spotHeading(original, spot.name))}
         </h1>
         <p
           style={{
@@ -260,6 +280,17 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             lineHeight: 1.9,
           }}
         >
+          {visitorInfo &&
+            VISITOR_FIELDS.map((f) => {
+              const value = visitorInfo[f]
+              return (
+                value && (
+                  <li key={f}>
+                    {t(VISITOR_INFO_LABELS[f])}: {t(value)}
+                  </li>
+                )
+              )
+            })}
           <li>
             {t({ ja: "住所", en: "Address", "zh-cn": "地址" })}: {spot.address}
           </li>
@@ -284,6 +315,18 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             </a>
           </li>
         </ul>
+        {visitorInfo && (
+          <p style={{ fontSize: ".75rem", color: "var(--secondary)", margin: ".5rem 0 0" }}>
+            {t({
+              ja: `利用案内は${formatDate(VISITOR_INFO_CHECKED_AT, locale)}時点。最新情報は`,
+              en: `Visitor information as of ${formatDate(VISITOR_INFO_CHECKED_AT, locale)}. Latest details: `,
+              "zh-cn": `使用指南为${formatDate(VISITOR_INFO_CHECKED_AT, locale)}时的信息。最新信息请见`,
+            })}
+            <a href={visitorInfo.source} target="_blank" rel="noreferrer" style={linkStyle}>
+              {t({ ja: "公式の利用案内", en: "official visitor information", "zh-cn": "官方使用指南" })}
+            </a>
+          </p>
+        )}
         <PlaceMap lat={spot.lat} lng={spot.lng} name={spot.name} />
       </div>
 
@@ -450,6 +493,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           </CardGrid>
         </section>
       )}
+
+      <GuideLinks guides={getGuidesBySpot(original.id)} />
 
       <RelatedLinks />
     </div>
