@@ -2243,7 +2243,8 @@
     "imageUrl": null,
     "eventStartDate": "2026-06-30",
     "eventEndDate": "2027-01-11",
-    "eventLocation": "本館1階19世紀ホール"
+    "eventLocation": "本館1階19世紀ホール",
+    "duplicateOf": "490"
   },
   {
     "id": "141",
@@ -2496,7 +2497,8 @@
     "eventStartDate": "2026-11-03",
     "eventEndDate": "2027-02-28",
     "eventLocation": "したまちミュージアム",
-    "eventOfficialUrl": "https://www.taitogeibun.net/shitamachi/tenji/schedule/"
+    "eventOfficialUrl": "https://www.taitogeibun.net/shitamachi/tenji/schedule/",
+    "duplicateOf": "494"
   },
   {
     "id": "155",
