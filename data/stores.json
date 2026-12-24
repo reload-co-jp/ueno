@@ -596,5 +596,18 @@
     "officialUrl": "",
     "source": "https://taito.goguynet.jp/2026/12/22/ahinama/",
     "area": "根岸・入谷"
+  },
+  {
+    "id": "seoul-bros",
+    "name": "SEOUL BROS(ソウル ブロス)",
+    "category": "飲食",
+    "address": "東京都台東区東上野3-28-4 上野スカイハイツ102",
+    "lat": 35.71101,
+    "lng": 139.780594,
+    "hours": "11:00-23:00(L.O. 22:30) 年中無休 ※ランチ営業のみの場合あり",
+    "openingDate": "2026-11-07",
+    "officialUrl": "",
+    "source": "https://taito.goguynet.jp/2026/12/24/seoul/",
+    "area": "東上野"
   }
 ]
