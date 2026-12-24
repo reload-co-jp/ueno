@@ -1,6 +1,7 @@
 import { Link } from "@/components/elements/link"
 import { FC } from "react"
 import { getI18n, type Texts } from "@/lib/i18n"
+import { GUIDES_LABEL, GUIDES_PATH } from "@/lib/guides"
 import { isNewYearSeason, NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
 
 // 検索流入用ハブページ間の内部リンク。孤立ページを作らないよう各一覧・特集・記事ページ下部に置く
@@ -109,6 +110,11 @@ export const HUB_LINKS: { href: string; label: Texts }[] = [
   {
     href: "/areas/okachimachi",
     label: { ja: "御徒町の最新情報", en: "Okachimachi guide", "zh-cn": "御徒町最新资讯" },
+  },
+  { href: GUIDES_PATH, label: GUIDES_LABEL },
+  {
+    href: "/guides/hours-and-fees",
+    label: { ja: "上野の施設の料金・休館日", en: "Museum hours & fees", "zh-cn": "上野设施门票・休馆日" },
   },
   {
     href: "/spots",

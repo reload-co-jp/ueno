@@ -1082,3 +1082,28 @@ main h2 {
     width: 9.5rem;
   }
 }
+
+/* 施設の利用案内の表。狭い画面では1施設ずつ縦に積む */
+.data-table.stacked tbody th {
+  min-width: 10rem;
+}
+@media (max-width: 47.999rem) {
+  .data-table.stacked thead {
+    display: none;
+  }
+  .data-table.stacked tr {
+    display: block;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .data-table.stacked tbody th,
+  .data-table.stacked td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  .data-table.stacked td::before {
+    content: attr(data-label) ": ";
+    color: var(--secondary);
+  }
+}

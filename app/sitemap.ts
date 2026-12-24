@@ -5,6 +5,7 @@ import { news, spots, stores } from "@/lib/data"
 import { EVENT_FEATURE_KEYS, getEventFeature } from "@/lib/event-features"
 import { EXHIBITION_SCHEDULE_PATH } from "@/lib/exhibition-schedule"
 import { GENRES, genreEvents, genreSlug, PERIODS } from "@/lib/genres"
+import { guidePath, GUIDES, GUIDES_PATH } from "@/lib/guides"
 import { isArticleTranslated, LOCALES } from "@/lib/i18n"
 import { NEW_YEAR_PATH } from "@/lib/new-year"
 import { localeAlternates, pageUrl, SITE_URL } from "@/lib/seo"
@@ -30,6 +31,8 @@ const STATIC_PATHS = [
   EXHIBITION_SCHEDULE_PATH,
   NEW_YEAR_PATH,
   ...AREAS.map(areaPath),
+  GUIDES_PATH,
+  ...GUIDES.map(guidePath),
 ]
 
 const sitemap = (): MetadataRoute.Sitemap => {
