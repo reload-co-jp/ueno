@@ -3,6 +3,7 @@
 import {
   compareEventsBySchedule,
   getActiveEventsInRange,
+  getArticleSpotIds,
   getEventsOnDate,
   getOngoingEvents,
   getFutureEvents,
@@ -22,7 +23,7 @@ import type { Locale, Texts } from "@/lib/i18n"
 import type { NewsArticle } from "@/lib/types"
 
 export type EventFeatureKey =
-  "today" | "weekend" | "next-week" | "month" | "free" | "festival" | "market"
+  "today" | "weekend" | "next-week" | "month" | "free" | "festival" | "market" | "kids"
 
 export interface EventFeature {
   key: EventFeatureKey
@@ -46,6 +47,18 @@ const GENRE_KEYWORDS = {
 const matchesKeywords = (article: NewsArticle, keywords: string[]) => {
   const text = `${article.title} ${article.summary} ${article.eventLocation ?? ""}`
   return keywords.some((k) => text.includes(k))
+}
+
+// 子連れ向けの判定。施設名の「国際子ども図書館」は大人向け講演会等にも付くため除いて照合し、
+// 動物園・科学博物館の催しは対象年齢の記載が無くても子連れ向けとみなす
+const KIDS_KEYWORDS = ["子ども", "こども", "子供", "親子", "キッズ", "ファミリー", "小学生", "未就学", "赤ちゃん", "絵本", "動物園"]
+const KIDS_SPOT_IDS = ["ueno-zoo", "kahaku"]
+const isKidsEvent = (article: NewsArticle) => {
+  const text = `${article.title} ${article.summary} ${article.eventLocation ?? ""}`.replaceAll("国際子ども図書館", "")
+  return (
+    KIDS_KEYWORDS.some((k) => text.includes(k)) ||
+    (article.category === "event" && getArticleSpotIds(article).some((id) => KIDS_SPOT_IDS.includes(id)))
+  )
 }
 
 const sortBySchedule = (events: ReturnType<typeof getEventsOnDate>) => {
@@ -293,6 +306,38 @@ export const getEventFeature = (key: EventFeatureKey, locale: Locale = "ja"): Ev
         events,
       }
     }
+    case "kids": {
+      const events = active.filter((e) => e.category !== "facility_news" && isKidsEvent(e))
+      const n = events.length
+      const title = t({ ja: "上野の子連れ・親子イベント", en: "Family Events in Ueno", "zh-cn": "上野亲子活动" })
+      return {
+        key,
+        path: "/features/kids-events",
+        label: title,
+        title: t({
+          ja: "上野の子連れ・親子向けイベント｜開催中・開催予定",
+          en: "Family & Kids Events in Ueno | Current & Upcoming",
+          "zh-cn": "上野亲子活动资讯｜正在举办・即将举办",
+        }),
+        heading: title,
+        description: t({
+          ja: `上野で開催中・開催予定の子連れ・親子で楽しめるイベント${n}件を紹介。上野動物園・国立科学博物館の催しや子ども向けコンサートを開催日時・会場つきでまとめている。`,
+          en: `${n} current and upcoming events in Ueno for families with children, including Ueno Zoo, the National Museum of Nature and Science and kids' concerts, with dates and venues.`,
+          "zh-cn": `介绍上野正在举办及即将举办的${n}场适合亲子参与的活动。汇总上野动物园、国立科学博物馆的活动及儿童音乐会，附举办时间及会场。`,
+        }),
+        lead: t({
+          ja: "上野動物園や国立科学博物館の催し、子ども向けのコンサート・ワークショップなど、子連れで出かけやすい上野のイベントをまとめている。対象年齢や予約の要否は各ページで確認できる。",
+          en: "Events in Ueno that are easy to enjoy with children, from Ueno Zoo and the National Museum of Nature and Science to kids' concerts and workshops. Check each page for age limits and booking details.",
+          "zh-cn": "汇总上野动物园、国立科学博物馆的活动以及儿童音乐会、工作坊等适合带孩子参加的活动。适用年龄及是否需要预约请查看各页面。",
+        }),
+        emptyMessage: t({
+          ja: "現在開催予定の子連れ・親子向けイベントはない。",
+          en: "No family events are currently scheduled.",
+          "zh-cn": "目前没有亲子活动。",
+        }),
+        events,
+      }
+    }
   }
 }
 
@@ -304,4 +349,5 @@ export const EVENT_FEATURE_KEYS: EventFeatureKey[] = [
   "free",
   "festival",
   "market",
+  "kids",
 ]

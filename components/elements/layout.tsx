@@ -2,6 +2,8 @@ import { Link } from "@/components/elements/link"
 import { ComponentProps, FC, ReactNode } from "react"
 import { SearchBox } from "@/components/elements/search-box"
 import { getI18n, localePath, type Texts } from "@/lib/i18n"
+import { AREAS, areaPath } from "@/lib/areas"
+import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
 import { getSisterSites, SISTER_SITES_HEADING } from "@/lib/sister-sites"
 
 type NavItem = { href: string; label: Texts }
@@ -18,6 +20,8 @@ const NAV_GROUPS: (NavItem & { short?: Texts; children: NavItem[] })[] = [
       { href: "/features/next-week-events", label: { ja: "来週", en: "Next week", "zh-cn": "下周" } },
       { href: "/features/month-events", label: { ja: "今月", en: "This month", "zh-cn": "本月" } },
       { href: "/features/free-events", label: { ja: "無料イベント", en: "Free events", "zh-cn": "免费活动" } },
+      { href: "/features/kids-events", label: { ja: "子連れ・親子", en: "Family events", "zh-cn": "亲子活动" } },
+      { href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL },
     ],
   },
   {
@@ -41,13 +45,17 @@ const NAV_GROUPS: (NavItem & { short?: Texts; children: NavItem[] })[] = [
     short: { ja: "アート", en: "Art", "zh-cn": "艺术" },
     children: [
       { href: "/exhibitions", label: { ja: "展覧会", en: "Exhibitions", "zh-cn": "展览" } },
+      { href: "/features/exhibition-schedule", label: { ja: "展覧会スケジュール", en: "Exhibition schedule", "zh-cn": "展览日程" } },
       { href: "/features/museums", label: { ja: "美術館・博物館", en: "Museums", "zh-cn": "美术馆・博物馆" } },
     ],
   },
   {
     href: "/spots",
     label: { ja: "スポット", en: "Places", "zh-cn": "景点" },
-    children: [{ href: "/spots", label: { ja: "施設・スポット", en: "All places", "zh-cn": "设施・景点" } }],
+    children: [
+      { href: "/spots", label: { ja: "施設・スポット", en: "All places", "zh-cn": "设施・景点" } },
+      ...AREAS.map((a) => ({ href: areaPath(a), label: a.label })),
+    ],
   },
   {
     href: "/#news",

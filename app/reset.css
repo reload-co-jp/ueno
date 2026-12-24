@@ -1048,3 +1048,37 @@ main h2 {
 .share-buttons button:hover {
   background: var(--accent-soft);
 }
+
+/* 展覧会スケジュール・年末年始の開館日などの表。狭い画面では横スクロールさせる */
+.table-scroll {
+  overflow-x: auto;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.data-table th,
+.data-table td {
+  padding: 0.625rem 0.75rem 0.625rem 0;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+.data-table thead th {
+  color: var(--secondary);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.data-table.hours {
+  min-width: 40rem;
+}
+.data-table.hours th:first-child {
+  min-width: 9.5rem;
+}
+@media (max-width: 47.999rem) {
+  .data-table.hours th:first-child {
+    width: 9.5rem;
+  }
+}

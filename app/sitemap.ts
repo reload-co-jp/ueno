@@ -1,9 +1,12 @@
 import type { MetadataRoute } from "next"
+import { AREAS, areaPath } from "@/lib/areas"
 import { getEventArchives, getNewStoreArchives } from "@/lib/archives"
 import { news, spots, stores } from "@/lib/data"
 import { EVENT_FEATURE_KEYS, getEventFeature } from "@/lib/event-features"
+import { EXHIBITION_SCHEDULE_PATH } from "@/lib/exhibition-schedule"
 import { GENRES, genreEvents, genreSlug, PERIODS } from "@/lib/genres"
 import { isArticleTranslated, LOCALES } from "@/lib/i18n"
+import { NEW_YEAR_PATH } from "@/lib/new-year"
 import { localeAlternates, pageUrl, SITE_URL } from "@/lib/seo"
 import { articlePath } from "@/lib/types"
 
@@ -23,6 +26,10 @@ const STATIC_PATHS = [
   "/features/gourmet-new-stores",
   "/features/monthly-openings",
   "/features/ongoing-sales",
+  "/features/museums",
+  EXHIBITION_SCHEDULE_PATH,
+  NEW_YEAR_PATH,
+  ...AREAS.map(areaPath),
 ]
 
 const sitemap = (): MetadataRoute.Sitemap => {

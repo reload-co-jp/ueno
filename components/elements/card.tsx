@@ -112,9 +112,7 @@ export const StoreCard: FC<{ store: Store }> = async ({ store: original }) => {
         <span className="card-label">{store.category}</span>
         <h3 className="card-title">{store.name}</h3>
         <p className="card-meta">
-          {store.address}
-          {t({ ja: " ・ ", en: " · ", "zh-cn": " · " })}
-          {store.hours}
+          {[store.address, store.hours].filter(Boolean).join(t({ ja: " ・ ", en: " · ", "zh-cn": " · " }))}
         </p>
       </div>
     </Link>

@@ -1,8 +1,10 @@
 // ヘッダー検索のサジェスト用インデックス。静的exportのためビルド時にJSONとして書き出し、
 // クライアントは初回フォーカス時に1回だけ取得して前方一致ではなく部分一致で絞り込む
+import { AREAS, areaPath } from "@/lib/areas"
 import { compareArticles, getFutureEvents, getOngoingEvents, getPastEvents, news, spots, stores } from "@/lib/data"
 import { formatDotDate, formatEventSpan, todayStr } from "@/lib/date"
 import { categoryLabel, localizeArticle, localizeSpot, localizeStore, type Locale, type Texts } from "@/lib/i18n"
+import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
 import { articlePath, isListedEvent } from "@/lib/types"
 
 export interface SearchEntry {
@@ -26,6 +28,10 @@ const SHORTCUTS: { href: string; label: Texts; keywords: string }[] = [
   { href: "/features/next-week-events", label: { ja: "来週の上野イベント", en: "Next week in Ueno", "zh-cn": "下周上野活动" }, keywords: "来週 next week 下周" },
   { href: "/features/month-events", label: { ja: "今月の上野イベント", en: "This month in Ueno", "zh-cn": "本月上野活动" }, keywords: "今月 this month 本月" },
   { href: "/features/free-events", label: { ja: "上野の無料イベント", en: "Free events in Ueno", "zh-cn": "上野免费活动" }, keywords: "無料 タダ free 免费" },
+  { href: "/features/kids-events", label: { ja: "上野の子連れイベント", en: "Family events in Ueno", "zh-cn": "上野亲子活动" }, keywords: "子連れ 子ども こども 親子 キッズ kids family 亲子 儿童" },
+  { href: "/features/exhibition-schedule", label: { ja: "上野の展覧会スケジュール", en: "Exhibition schedule", "zh-cn": "上野展览日程" }, keywords: "美術展 展覧会 スケジュール 予定 schedule exhibition 日程" },
+  { href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL, keywords: "年末年始 正月 初詣 元日 大晦日 new year hatsumode 新年" },
+  ...AREAS.map((a) => ({ href: areaPath(a), label: a.title, keywords: `${a.keyword} ${a.label.en}` })),
   { href: "/features/museums", label: { ja: "上野の美術館・博物館", en: "Ueno museums", "zh-cn": "上野美术馆・博物馆" }, keywords: "美術館 博物館 ミュージアム museum 美术馆 博物馆" },
   { href: "/exhibitions", label: { ja: "上野の展示・展覧会", en: "Ueno exhibitions", "zh-cn": "上野展览" }, keywords: "展示 展覧会 アート 美術 exhibition art 展览 艺术" },
   { href: "/features/gourmet-new-stores", label: { ja: "上野のグルメ・カフェ新店", en: "New restaurants & cafés", "zh-cn": "上野美食・咖啡新店" }, keywords: "ランチ グルメ カフェ ごはん 飲食 ディナー lunch food cafe restaurant 美食 咖啡 午餐" },

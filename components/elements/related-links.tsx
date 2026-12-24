@@ -1,9 +1,11 @@
 import { Link } from "@/components/elements/link"
 import { FC } from "react"
 import { getI18n, type Texts } from "@/lib/i18n"
+import { isNewYearSeason, NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
 
 // 検索流入用ハブページ間の内部リンク。孤立ページを作らないよう各一覧・特集・記事ページ下部に置く
 export const HUB_LINKS: { href: string; label: Texts }[] = [
+  ...(isNewYearSeason() ? [{ href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL }] : []),
   {
     href: "/events",
     label: {
@@ -57,12 +59,20 @@ export const HUB_LINKS: { href: string; label: Texts }[] = [
     },
   },
   {
+    href: "/features/kids-events",
+    label: { ja: "上野の子連れイベント", en: "Family events in Ueno", "zh-cn": "上野亲子活动" },
+  },
+  {
     href: "/exhibitions",
     label: {
       ja: "上野の展示・展覧会",
       en: "Ueno exhibitions",
       "zh-cn": "上野展览",
     },
+  },
+  {
+    href: "/features/exhibition-schedule",
+    label: { ja: "上野の展覧会スケジュール", en: "Exhibition schedule", "zh-cn": "上野展览日程" },
   },
   {
     href: "/features/museums",
@@ -91,6 +101,14 @@ export const HUB_LINKS: { href: string; label: Texts }[] = [
       en: "New restaurants & cafés",
       "zh-cn": "上野美食・咖啡新店",
     },
+  },
+  {
+    href: "/areas/ameyoko",
+    label: { ja: "アメ横の最新情報", en: "Ameyoko guide", "zh-cn": "阿美横最新资讯" },
+  },
+  {
+    href: "/areas/okachimachi",
+    label: { ja: "御徒町の最新情報", en: "Okachimachi guide", "zh-cn": "御徒町最新资讯" },
   },
   {
     href: "/spots",
