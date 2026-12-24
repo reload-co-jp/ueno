@@ -1013,3 +1013,38 @@ main h2 {
   object-fit: contain;
   background: var(--green-soft);
 }
+
+/* ---- シェアボタン ---- */
+.share-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+}
+
+.share-heading {
+  font-weight: 700;
+  margin-right: 0.25rem;
+}
+
+.share-buttons a,
+.share-buttons button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  font-size: inherit;
+  line-height: inherit;
+  color: var(--accent);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.share-buttons a:hover,
+.share-buttons button:hover {
+  background: var(--accent-soft);
+}

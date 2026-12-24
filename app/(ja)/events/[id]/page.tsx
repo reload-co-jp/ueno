@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { ArticleBody } from "@/components/elements/article-body"
+import { ArticleShare } from "@/components/elements/article-share"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, CardGrid, EVENT_STATUS_LABELS, EventStatusBadge } from "@/components/elements/card"
 import { RelatedLinks } from "@/components/elements/related-links"
@@ -259,6 +260,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           "zh-cn": "刊登内容以信息确认日为准。日程可能变更或取消，最新信息请以官方网站为准。",
         })}
       </p>
+
+      <ArticleShare article={original} />
 
       {(relatedStores.length > 0 || relatedSpots.length > 0) && (
         <div style={{ borderTop: "1px solid var(--border)", paddingTop: "1rem" }}>
