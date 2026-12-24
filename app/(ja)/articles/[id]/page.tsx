@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 import { FC } from "react"
 import { AdSlot, InArticleAd } from "@/components/elements/ad-slot"
 import { ArticleBody } from "@/components/elements/article-body"
+import { ArticleShare } from "@/components/elements/article-share"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, CardGrid, EVENT_STATUS_LABELS, EventStatusBadge } from "@/components/elements/card"
 import { RelatedLinks } from "@/components/elements/related-links"
@@ -272,6 +273,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       <InArticleAd />
 
       <ArticleBody body={article.body} />
+
+      <ArticleShare article={original} />
 
       <AdSlot />
 
