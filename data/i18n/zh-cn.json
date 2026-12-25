@@ -6294,6 +6294,6459 @@
         "address": "东京都台东区池之端1-1-1 MK池之端大厦 2F",
         "hours": "11:00-15:00・17:00-23:00"
       }
+    },
+    "gong-cha-ueno-matsuzakaya": {
+      "hash": "1c194aac3de941fb",
+      "fields": {
+        "name": "贡茶 上野松坂屋店",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-29-5 松坂屋上野店 本馆 1F"
+      }
+    },
+    "shionoya": {
+      "hash": "8c6e040df772e4c6",
+      "fields": {
+        "name": "しおのや",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-30-11 诚大厦 1F"
+      }
+    },
+    "neo-sakaba-tefutefu-ueno": {
+      "hash": "c4c347ae908589c7",
+      "fields": {
+        "name": "NEO酒场 てふてふ 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-6 ナガフジ大厦 5F"
+      }
+    },
+    "hanmonten": {
+      "hash": "cf507b87b4b5ff12",
+      "fields": {
+        "name": "板门店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-5"
+      }
+    },
+    "go-go-curry-okachimachi": {
+      "hash": "568009880aa9775e",
+      "fields": {
+        "name": "Go! Go! Curry 御徒町店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-2-7 宫入大厦 1F"
+      }
+    },
+    "sangensei": {
+      "hash": "a052901b7fe1e3e8",
+      "fields": {
+        "name": "三源晟",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-11-4 三源大厦 1F"
+      }
+    },
+    "ichiran-ueno-okachimachi": {
+      "hash": "49aae661812395d9",
+      "fields": {
+        "name": "一兰 上野御徒町店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-5 上野c-road大厦 1-2F"
+      }
+    },
+    "curry-house-coco-ichibanya-okachimachi-showa-dori": {
+      "hash": "dfbcfb1a8034e8eb",
+      "fields": {
+        "name": "CoCo壹番屋 御徒町昭和通店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-15-17 东和大厦 1F"
+      }
+    },
+    "tsukiji-kassen-ichiba-ueno": {
+      "hash": "e7ae6177ddacdbd0",
+      "fields": {
+        "name": "筑地 活鲜市场 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-18 1-2F"
+      }
+    },
+    "yoshi-sushi-ueno": {
+      "hash": "b5a8b819ea425aa7",
+      "fields": {
+        "name": "よし寿司 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-8 近藤大厦 1-4F"
+      }
+    },
+    "saryo-ginza-seigetsudo-matsuzakaya-ueno": {
+      "hash": "4354a69ab4ef5636",
+      "fields": {
+        "name": "茶寮 银座 清月堂 松坂屋上野店",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-29-5 本馆 中2F"
+      }
+    },
+    "seika": {
+      "hash": "390e58adbc347fc5",
+      "fields": {
+        "name": "清华",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-5-10 コルソエテルノ 101"
+      }
+    },
+    "torikizoku-ueno-hirokoji": {
+      "hash": "fb4e180113fd3a12",
+      "fields": {
+        "name": "鸟贵族 上野广小路店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-1-9 GAOH黑门 5F"
+      }
+    },
+    "kaisen-donya-isobee": {
+      "hash": "a97b12a6004fb4f9",
+      "fields": {
+        "name": "海鲜问屋 矶べゑ",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-9 HP上野大厦 1-2F"
+      }
+    },
+    "fureai-sakaba-hoteichan-ueno-no-4": {
+      "hash": "eed3adb5b78748a2",
+      "fields": {
+        "name": "ふれあい酒场 ほていちゃん 上野4号店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-2 渡边上野大厦 2F"
+      }
+    },
+    "masan-gyoza-sakaba-ueno": {
+      "hash": "3abafa64a7132a7b",
+      "fields": {
+        "name": "马さん饺子酒场 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-2 荣大厦 2F"
+      }
+    },
+    "hanamizuki": {
+      "hash": "523dee57619a3b47",
+      "fields": {
+        "name": "はなみずき",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-5-10 コルソ・エテルノ 1F-102号"
+      }
+    },
+    "doutor-coffee-shop-okachimachi-showa-dori": {
+      "hash": "dd781543c4f4abfc",
+      "fields": {
+        "name": "罗多伦咖啡 御徒町昭和通店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-6-1 上野舶来堂大厦 1-2F"
+      }
+    },
+    "haomeiwei": {
+      "hash": "2cfa00b98495e768",
+      "fields": {
+        "name": "好美味",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-11-1 1F"
+      }
+    },
+    "tokyo-abura-gumi-sohonten-ueno-gumi": {
+      "hash": "6317b0c27f87e78a",
+      "fields": {
+        "name": "东京油组总本店 上野组",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-14-7 TSU大厦 1F"
+      }
+    },
+    "tempura-miya-honten": {
+      "hash": "09d0f1c71b5feb2e",
+      "fields": {
+        "name": "天妇罗宫 本店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-10 1-3F"
+      }
+    },
+    "uogashi-nihon-ichi-okachimachi": {
+      "hash": "10c2f4ca93c07f89",
+      "fields": {
+        "name": "鱼がし日本一 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-8-7 ヒューリック仲御徒町大厦 1F"
+      }
+    },
+    "la-onglet": {
+      "hash": "3efcd09f11109314",
+      "fields": {
+        "name": "La Onglet",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-29-6 テンル大厦 1F 101号室"
+      }
+    },
+    "hokkaido-ramen-misokuma-okachimachi-ekimae": {
+      "hash": "8fe3638850ddffa6",
+      "fields": {
+        "name": "北海道拉面 みそ熊 御徒町站前店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野4-1-1 IZUMI大厦 1-2F"
+      }
+    },
+    "mcdonalds-ueno-okachimachi": {
+      "hash": "7505f87e16e9812f",
+      "fields": {
+        "name": "麦当劳 上野御徒町店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-6 上野4丁目B&V大厦 2-3F"
+      }
+    },
+    "private-room-izakaya-shunzo-ueno-ekimae": {
+      "hash": "3d09397c257a516e",
+      "fields": {
+        "name": "包间居酒屋 旬藏 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-2 渡边上野大厦 3F"
+      }
+    },
+    "yoshimi-shokudo": {
+      "hash": "2fdf9682008454e2",
+      "fields": {
+        "name": "よしみ食堂",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-18-6 GB大厦 1F"
+      }
+    },
+    "caffe-veloce-ueno-3-chome": {
+      "hash": "4e8b741e576cc497",
+      "fields": {
+        "name": "Caffe Veloce 上野三丁目店",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-17-7 G-SQUARE上野 1-2F"
+      }
+    },
+    "izakaya-ikkyu-ueno-okachimachi": {
+      "hash": "e2940e63485361c1",
+      "fields": {
+        "name": "居酒屋一休 上野御徒町店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-1-9 GAOH黑门 6F"
+      }
+    },
+    "fumisaku": {
+      "hash": "1a0558888ba49495",
+      "fields": {
+        "name": "ふみ作",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-10"
+      }
+    },
+    "yakiniku-gyu-star": {
+      "hash": "ad2c9255328a9029",
+      "fields": {
+        "name": "烧肉 牛スター",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-6 东上野アンユ大厦"
+      }
+    },
+    "yoshoku-gin-salon-matsuzakaya-ueno": {
+      "hash": "63bd92a0b5876c03",
+      "fields": {
+        "name": "洋食 银サロン 松坂屋上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-29-5 上野松坂屋百货店本馆 5F"
+      }
+    },
+    "pastaya": {
+      "hash": "d44fc81d0a71897f",
+      "fields": {
+        "name": "ぱすたや",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-2-5 美浓里大厦 1F"
+      }
+    },
+    "hakata-furyu-ueno": {
+      "hash": "81e070fa08000532",
+      "fields": {
+        "name": "博多风龙 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-14-9 上村大厦 1F-B1F"
+      }
+    },
+    "matsuya-ueno-asakusaguchi": {
+      "hash": "d26fb564e457cded",
+      "fields": {
+        "name": "松屋 上野浅草口店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-1"
+      }
+    },
+    "toryukaku": {
+      "hash": "b4f6432639cbb86a",
+      "fields": {
+        "name": "登龙阁",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-10-10 东京阁大厦 B1F・1F"
+      }
+    },
+    "cafe-asan": {
+      "hash": "ed8168918e51e6d3",
+      "fields": {
+        "name": "カフェアサン",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-9-9 2k540内 カフェアサン"
+      }
+    },
+    "ginza-naruto-matsuzakaya-ueno": {
+      "hash": "7d290e8a002cc671",
+      "fields": {
+        "name": "银座鸣门 松坂屋上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-28-4 东馆 2F"
+      }
+    },
+    "alsace-lorraine-matsuzakaya-ueno": {
+      "hash": "15dab50b425c19f2",
+      "fields": {
+        "name": "アルサスローレン 松坂屋上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-29-5 本馆 B1F"
+      }
+    },
+    "kissa-tricolore-matsuzakaya-ueno": {
+      "hash": "961efa1359cdc9a7",
+      "fields": {
+        "name": "咖啡馆トリコロール 松坂屋上野店",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-29-5 本馆 4F"
+      }
+    },
+    "okonomi-dining-cattleya-matsuzakaya-ueno": {
+      "hash": "a63b12cc713eb0b7",
+      "fields": {
+        "name": "お好みダイニング カトレヤ 松坂屋上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-29-5 本馆 7F"
+      }
+    },
+    "tenkaippin-ueno-ameyoko": {
+      "hash": "7dce76d59bd3b4ff",
+      "fields": {
+        "name": "天下一品 上野アメ横店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-2-5 横尾大厦 1F-2F"
+      }
+    },
+    "tenya-okachimachi": {
+      "hash": "42f9ad6735755ddf",
+      "fields": {
+        "name": "天丼てんや 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-1"
+      }
+    },
+    "curry-specialty-shop-crown-ace": {
+      "hash": "56850abd3195722d",
+      "fields": {
+        "name": "咖喱专门店 クラウンエース",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-12-11 1-2F"
+      }
+    },
+    "toshogu-shop-no-1": {
+      "hash": "debfbbb9a945e3a6",
+      "fields": {
+        "name": "东照宫 第一卖店",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园9-86"
+      }
+    },
+    "menya-kokoro-ueno": {
+      "hash": "d664524289335d6b",
+      "fields": {
+        "name": "面屋 こころ 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-16-9 金子三喜大厦 1F"
+      }
+    },
+    "tsukishima-monja-moheji-ueno-annex": {
+      "hash": "f293cc8e837c571f",
+      "fields": {
+        "name": "月岛文字烧 もへじ 上野分店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-10 1・2F"
+      }
+    },
+    "kingyo": {
+      "hash": "18c0d47e71d4c258",
+      "fields": {
+        "name": "金鱼",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-7"
+      }
+    },
+    "nekomaru-cafe": {
+      "hash": "80c8099ff6bed090",
+      "fields": {
+        "name": "猫まる咖啡馆",
+        "category": "咖啡店",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-2 东叡堂大厦 8F"
+      }
+    },
+    "kichisen": {
+      "hash": "b4be87b07350e61f",
+      "fields": {
+        "name": "吉仙",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-8-5 T&T御徒町大厦 B1F"
+      }
+    },
+    "korean-food-chicken-masijoa": {
+      "hash": "a84f582626800e4e",
+      "fields": {
+        "name": "韩国料理・炸鸡店 マシジョア",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-1-8 关口大厦 1-3F"
+      }
+    },
+    "murayakuba": {
+      "hash": "ca9a371a58f7302f",
+      "fields": {
+        "name": "村役场",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-19-7 三喜イシガミ大厦 B1F"
+      }
+    },
+    "nonbei": {
+      "hash": "df228cc535b24f49",
+      "fields": {
+        "name": "のんべい",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-9"
+      }
+    },
+    "okinaan": {
+      "hash": "b2d60ffd40b58ff7",
+      "fields": {
+        "name": "翁庵",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-39-8"
+      }
+    },
+    "tenryu-ueno": {
+      "hash": "0fdf57259b730f9e",
+      "fields": {
+        "name": "天龙 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-2-4 かやの大厦 1F-3F"
+      }
+    },
+    "jiayan": {
+      "hash": "24e0acc05a11aa5d",
+      "fields": {
+        "name": "家宴",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-20-6"
+      }
+    },
+    "vege-herb-saga": {
+      "hash": "f6ac077c174e1315",
+      "fields": {
+        "name": "ヴェジハーブサーガ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-22-1 东铃大厦 B1F"
+      }
+    },
+    "kissashitsu-renoir": {
+      "hash": "aa44963abbedcac3",
+      "fields": {
+        "name": "吃茶室 ルノアール",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-10-7 タツミ大厦 B1F"
+      }
+    },
+    "oedo-soba-ueno-platform-9-10": {
+      "hash": "34230ef6fc26dbd2",
+      "fields": {
+        "name": "大江户荞麦 上野9・10号站台店",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1"
+      }
+    },
+    "ristorante-padre-mastaci-hige-oyaji-no-mise": {
+      "hash": "ac2dba2950f003b7",
+      "fields": {
+        "name": "リストランテパドレマスターチ(胡子老爹的店)",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-6-11 コーデン上野大厦 1F"
+      }
+    },
+    "everyones-cafe": {
+      "hash": "c6f28e1375aed79f",
+      "fields": {
+        "name": "EVERYONE's CAFE",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园8-4"
+      }
+    },
+    "enishi-stand": {
+      "hash": "e669e2b07fdb69af",
+      "fields": {
+        "name": "エニシスタンド",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-27-12 御徒町吉池大厦 805"
+      }
+    },
+    "torikizoku-ueno-showa-dori": {
+      "hash": "7e8f1d2870ea5171",
+      "fields": {
+        "name": "鸟贵族 上野昭和通店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-16-15 フォーライフ上野站前大厦 3F"
+      }
+    },
+    "galant": {
+      "hash": "4b2f5241a0c14fda",
+      "fields": {
+        "name": "ギャラン",
+        "category": "咖啡店",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-14-4 山城屋富坂大厦 2F"
+      }
+    },
+    "otonba-ueno": {
+      "hash": "1cd85bb61ba0f5cb",
+      "fields": {
+        "name": "おとんば 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-13"
+      }
+    },
+    "kisoji-ueno": {
+      "hash": "46792957e3ead285",
+      "fields": {
+        "name": "木曾路 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-7-13 ヒューリック・损保日本上野共同大厦 B1F"
+      }
+    },
+    "cafe-niki": {
+      "hash": "690380a4285cab3e",
+      "fields": {
+        "name": "咖啡馆 ニキ",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-6-1 B1F"
+      }
+    },
+    "chinese-restaurant-fukunishiki": {
+      "hash": "5a85fc93ed3e3b51",
+      "fields": {
+        "name": "中华料理 福锦",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-5-3 市川大厦 1F"
+      }
+    },
+    "doutor-coffee-shop-ueno-okachimachi-chuo-dori": {
+      "hash": "eafa7767a8243a6b",
+      "fields": {
+        "name": "罗多伦咖啡 上野御徒町中央通店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-6 三井长田大厦 1F"
+      }
+    },
+    "tokuchan-okachimachi": {
+      "hash": "ec634a1745373272",
+      "fields": {
+        "name": "德ちゃん 御徒町",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-5"
+      }
+    },
+    "oedo-keisei-ueno-ekimae-banya-yoichi": {
+      "hash": "17f989a0e0e68ee3",
+      "fields": {
+        "name": "大江户 京成上野站前店・番屋余市",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-10 1-2F"
+      }
+    },
+    "gyu-kaku-ueno": {
+      "hash": "ec4495cbd5131725",
+      "fields": {
+        "name": "牛角 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-5 小埜大厦 2F"
+      }
+    },
+    "niku-no-ohyama": {
+      "hash": "65cba9ce3e424d92",
+      "fields": {
+        "name": "肉の大山",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-2 渡边大厦"
+      }
+    },
+    "taruya": {
+      "hash": "8ed2188ab4dab51f",
+      "fields": {
+        "name": "たるや",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-22-3 津多屋大厦 1F"
+      }
+    },
+    "asian-restaurant-bar-haruka": {
+      "hash": "47d68854eaa75223",
+      "fields": {
+        "name": "亚洲餐厅&酒吧 ハルカ",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-54 上野之森樱花露台 1F 105区"
+      }
+    },
+    "hidakaya-inaricho": {
+      "hash": "dad5f82da0f7c4ec",
+      "fields": {
+        "name": "日高屋 稻荷町店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-1-3"
+      }
+    },
+    "miura-misakiko": {
+      "hash": "616804ff41715211",
+      "fields": {
+        "name": "三浦三崎港",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-12-14 三井セプタン大厦 1F-2F"
+      }
+    },
+    "on-yasai-ueno-ekimae": {
+      "hash": "3cc7a2a78357484a",
+      "fields": {
+        "name": "温野菜 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-5 カプセルエイト大厦 2F"
+      }
+    },
+    "ikenohata-matsushima": {
+      "hash": "f73d7de9bcae22e6",
+      "fields": {
+        "name": "池之端 松岛",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端2-7-5 松岛大厦"
+      }
+    },
+    "santaro-ueno-asakusaguchi": {
+      "hash": "8084b4f9fe5e4238",
+      "fields": {
+        "name": "さんたろう 上野浅草口店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-3-9 アルベルゴ上野 1F"
+      }
+    },
+    "kamo-to-negi": {
+      "hash": "35e84da90981d21f",
+      "fields": {
+        "name": "鸭to葱",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-4-15"
+      }
+    },
+    "tokusen": {
+      "hash": "59a01d6bc63eeafd",
+      "fields": {
+        "name": "德仙",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-7-6 德仙大厦 1F"
+      }
+    },
+    "shinfuji": {
+      "hash": "fee97f37ab1f3210",
+      "fields": {
+        "name": "新ふじ",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端2-8-4 宝居"
+      }
+    },
+    "torisake-tonya-hayakawa": {
+      "hash": "0bbe811d2ab71214",
+      "fields": {
+        "name": "鸡酒问屋 はや川",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-15-10 东观第一大厦"
+      }
+    },
+    "totenko-ueno": {
+      "hash": "5ba4926dbe6ac7a3",
+      "fields": {
+        "name": "东天红 上野店",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端1-4-1 东天红上野店 3・4・5・6・8F"
+      }
+    },
+    "kissa-charmant": {
+      "hash": "517948b192572c21",
+      "fields": {
+        "name": "纯吃茶 シャルマン",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-16-15"
+      }
+    },
+    "warayakiya-ueno-hirokoji": {
+      "hash": "83a55c16af67d0dd",
+      "fields": {
+        "name": "わらやき屋 上野广小路店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-19-10 上野广小路会馆别栋"
+      }
+    },
+    "ueno-no-mori-smoke-dining-gaga": {
+      "hash": "fbcc8ae966a09d26",
+      "fields": {
+        "name": "上野之森 烟熏餐厅 GAGA",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-14-27 上野之森第一大厦 1F"
+      }
+    },
+    "torigashima-gobanchi-umaka-uenotei": {
+      "hash": "a3dbff55fd05f758",
+      "fields": {
+        "name": "鸟ヶ岛 五番地 うまか 上野邸",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-5 アクティオーレ上野大厦 9-10F"
+      }
+    },
+    "taishu-sakaba-isami": {
+      "hash": "862d79cb8865f469",
+      "fields": {
+        "name": "大众酒场 勇",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-12-15"
+      }
+    },
+    "sadogashima-e-watare": {
+      "hash": "ec4d578c99e5a6f6",
+      "fields": {
+        "name": "佐渡岛へ渡れ",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-12-1 セントラル21大厦 7F"
+      }
+    },
+    "hokuhan": {
+      "hash": "4546849cfb37d2d3",
+      "fields": {
+        "name": "北畔",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-10"
+      }
+    },
+    "friendly-dining-bar": {
+      "hash": "89630b2fabd6ad16",
+      "fields": {
+        "name": "Friendly Dining Bar",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-8 三浦大厦 1F"
+      }
+    },
+    "indo-asian-himalaya-restaurant-bar": {
+      "hash": "7f96d96d1fc6f058",
+      "fields": {
+        "name": "印度亚洲喜马拉雅餐厅&酒吧",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-20-9 长泽大厦 1F"
+      }
+    },
+    "guruatsu": {
+      "hash": "a6fa325065ed6180",
+      "fields": {
+        "name": "Guruatsu",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-21-6 宫泽大厦 101"
+      }
+    },
+    "tay-ho-quan": {
+      "hash": "42a524f9e91d48e3",
+      "fields": {
+        "name": "Tay Ho Quan",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-12-15 YK大厦 2F"
+      }
+    },
+    "yakiniku-gochi": {
+      "hash": "56d0b887f22a6a0b",
+      "fields": {
+        "name": "烧肉 ごち",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-10 リベラ上野 1F"
+      }
+    },
+    "towa-beer-sake-and-soba": {
+      "hash": "eba1a289b80c16f8",
+      "fields": {
+        "name": "TOWA -啤酒、日本酒与荞麦面-",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-11-12 2F"
+      }
+    },
+    "izu-no-aji-sodara": {
+      "hash": "ac9f41639e458fa2",
+      "fields": {
+        "name": "伊豆之味 そうだら",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-6-4 DUKE大厦 2F"
+      }
+    },
+    "ippudo-ueno-hirokoji": {
+      "hash": "87fc92410b2480e4",
+      "fields": {
+        "name": "一风堂 上野广小路店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-17-5 福扇大厦 1F"
+      }
+    },
+    "tori-ginger": {
+      "hash": "02482b4176dd0b21",
+      "fields": {
+        "name": "とりジンジャー",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-5-5 台东マンション 102号"
+      }
+    },
+    "sengyokuya": {
+      "hash": "df81b101b4a91063",
+      "fields": {
+        "name": "仙玉家",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-27-1"
+      }
+    },
+    "chugoku-yamucha-roran": {
+      "hash": "03310dccb4386612",
+      "fields": {
+        "name": "中国饮茶 楼兰",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-16-2 林大厦 2-3F"
+      }
+    },
+    "shoya-ueno-ekimae": {
+      "hash": "89cf856eba0845ab",
+      "fields": {
+        "name": "庄や 上野站前店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-14-6 山田大厦 B1F"
+      }
+    },
+    "kissa-madonna": {
+      "hash": "22cef47195591632",
+      "fields": {
+        "name": "咖啡馆 マドンナー",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-16-4 文原大厦 1F"
+      }
+    },
+    "fuji-soba-shinobazu": {
+      "hash": "08c28ce0f24f394b",
+      "fields": {
+        "name": "富士荞麦 しのばず店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-13-12 东洋大厦 1F"
+      }
+    },
+    "koikina-daimatsu-okachimachi": {
+      "hash": "ad759f28e4540598",
+      "fields": {
+        "name": "小粋な 大松 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-14-4 原泽大厦 1F"
+      }
+    },
+    "wendys-first-kitchen-ueno-asakusaguchi": {
+      "hash": "a65563c2eedc556d",
+      "fields": {
+        "name": "Wendy's First Kitchen 上野浅草口店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-2 东叡堂大厦 1-3F"
+      }
+    },
+    "araki": {
+      "hash": "8aa836e31903aa76",
+      "fields": {
+        "name": "あら木",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-12-4 荒木大厦 1F"
+      }
+    },
+    "kissashitsu-renoir-okachimachi-kasuga-dori": {
+      "hash": "0b8794086d66eb21",
+      "fields": {
+        "name": "吃茶室ルノアール 御徒町春日通店",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-1-1 小西本店大厦 2F"
+      }
+    },
+    "yakiniku-iwasaki": {
+      "hash": "19e6774ba68e5b13",
+      "fields": {
+        "name": "烧肉 岩崎",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-8-2 ケイワン大厦 1-2F"
+      }
+    },
+    "burger-king-okachimachi": {
+      "hash": "7b9a528af9c9b054",
+      "fields": {
+        "name": "汉堡王 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-1-14 上野6丁目MM大厦 1F"
+      }
+    },
+    "vege-kitchen-bar": {
+      "hash": "948c9ea1fbbb92f0",
+      "fields": {
+        "name": "VEGE KITCHEN & BAR",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-44-8"
+      }
+    },
+    "yakiniku-tamura-hirokoji": {
+      "hash": "d01685d9bbda3f13",
+      "fields": {
+        "name": "烧肉たむら 广小路店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-5-1 YS大厦 1F"
+      }
+    },
+    "shisha-hane-ueno": {
+      "hash": "c001bee2df81547d",
+      "fields": {
+        "name": "水烟 羽 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-11-1 KII大厦 3F"
+      }
+    },
+    "bunraku": {
+      "hash": "4e20cdf0b2036ee3",
+      "fields": {
+        "name": "文乐",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-12-1 1-2F"
+      }
+    },
+    "kushikatsu-tanaka-ueno-6-chome": {
+      "hash": "bb34300c5b2b6f68",
+      "fields": {
+        "name": "串炸田中 上野6丁目店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-3 仲徒三四町会会馆 1-2F"
+      }
+    },
+    "yoshiike-chain-aji-no-fue-okachimachi-honten": {
+      "hash": "2c76512c1530cee5",
+      "fields": {
+        "name": "吉池连锁 味の笛 御徒町本店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-5 JR御徒町站高架下 1-2F"
+      }
+    },
+    "noboritei-ueno-hirokoji": {
+      "hash": "d4b11a5ab901f129",
+      "fields": {
+        "name": "登亭上野广小路店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-10 リベラ上野大厦 2F"
+      }
+    },
+    "yakiniku-tamura-no-2": {
+      "hash": "a19ded57396d1d62",
+      "fields": {
+        "name": "烤肉たむら2号店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-2-6 1-2F"
+      }
+    },
+    "isomaru-suisan-ueno-6-chome": {
+      "hash": "e30bc4253382354b",
+      "fields": {
+        "name": "矶丸水产上野6丁目店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-13 东京堂大厦 1F"
+      }
+    },
+    "hobo-ueno-osushimachi": {
+      "hash": "0a749c0fbc6a090f",
+      "fields": {
+        "name": "ほぼ上野オスシマチ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-21-7 福寿大厦 1F"
+      }
+    },
+    "ezogiku": {
+      "hash": "a5119d5d2df79f74",
+      "fields": {
+        "name": "えぞ菊",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-4"
+      }
+    },
+    "aje-okachimachi": {
+      "hash": "7a90a0db1c3d2986",
+      "fields": {
+        "name": "アジェ御徒町",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-15"
+      }
+    },
+    "ikkizuna": {
+      "hash": "381132fd8d630b6e",
+      "fields": {
+        "name": "一绊",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-4-18 アジューウッド 1-2F"
+      }
+    },
+    "doutor-coffee-shop-ueno-asakusa-dori": {
+      "hash": "00a06b93a392abe5",
+      "fields": {
+        "name": "罗多伦咖啡 上野浅草通店",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-2-3 上野パーク大厦 1-2F"
+      }
+    },
+    "kikubari": {
+      "hash": "85da04616cb7a624",
+      "fields": {
+        "name": "喜くばり",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-10 1-3F"
+      }
+    },
+    "oka": {
+      "hash": "30d4fc5a0db291d3",
+      "fields": {
+        "name": "丘",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-5-3 尾中大厦 B1F-B2F"
+      }
+    },
+    "sumibi-yakiniku-tankiyo-yushima-tenjinshita": {
+      "hash": "8ce0b81b551444da",
+      "fields": {
+        "name": "炭火烤肉たん清汤岛天神下店",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-13-6 新潟县人会馆 B1"
+      }
+    },
+    "hoho": {
+      "hash": "9b929351b469194d",
+      "fields": {
+        "name": "hoho",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-9 三州屋大厦 2F"
+      }
+    },
+    "ichikakuya-okachimachi-ekimae": {
+      "hash": "0a3854fc4f5177f7",
+      "fields": {
+        "name": "壱角家 御徒町站前店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-2-1 ミヤマ大厦 1-2F"
+      }
+    },
+    "kadikoy-doner-kebab-street-food": {
+      "hash": "a0811a94cafbe780",
+      "fields": {
+        "name": "KADIKOY Doner Kebab Street Food",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-10-4 佐佐木大厦 1F"
+      }
+    },
+    "izuei-shinobazu-tei": {
+      "hash": "681b3d2fb15937d4",
+      "fields": {
+        "name": "伊豆荣 不忍亭",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野2-11-19 伊豆荣 不忍亭 1-4F"
+      }
+    },
+    "yakiniku-gyusei": {
+      "hash": "afbbd2da5e731c8a",
+      "fields": {
+        "name": "烤肉 牛势",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-12-9 金荣会馆大厦 2F"
+      }
+    },
+    "karutaya": {
+      "hash": "e229dd0e8c72b75b",
+      "fields": {
+        "name": "かるた家",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-13 1F"
+      }
+    },
+    "okachimachi-komachi-shokudo": {
+      "hash": "fe70e6fe3bb8293f",
+      "fields": {
+        "name": "御徒町 小町食堂",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-15-1 Logran御徒町大厦"
+      }
+    },
+    "kushikatsu-dengana-ueno": {
+      "hash": "49fcde089c0e6632",
+      "fields": {
+        "name": "炸串 でんがな 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-6 ナガフジ大厦 1F"
+      }
+    },
+    "ueno-kuromon-torie": {
+      "hash": "58f4fee1f77f505a",
+      "fields": {
+        "name": "上野黑门 鸟惠",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-18-1 大熊大厦 1F"
+      }
+    },
+    "tianfu-li-mixian": {
+      "hash": "70f963300e4e3893",
+      "fields": {
+        "name": "天府李米线",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-6 B&V大厦 1F"
+      }
+    },
+    "yokohama-iekei-ramen-samurai-ueno": {
+      "hash": "c442e414c237a365",
+      "fields": {
+        "name": "横滨家系拉面侍 上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-18-1 群山大厦 1F"
+      }
+    },
+    "ootoya-okachimachi-south-exit": {
+      "hash": "7784683bd07d75fe",
+      "fields": {
+        "name": "大户屋 御徒町南口店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-21-8 上野广小路会馆大厦 2F"
+      }
+    },
+    "edomae-eitaro-sushi": {
+      "hash": "71c745be79cdb996",
+      "fields": {
+        "name": "江户前 英多郎寿司",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端2-1-45 パシフィックパレス 101"
+      }
+    },
+    "garmisch": {
+      "hash": "50283c8aea16689e",
+      "fields": {
+        "name": "ガルミッシュ",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-25-2 平冈大厦 2F"
+      }
+    },
+    "nikumeshi-okamoto-okachimachi": {
+      "hash": "dd5dcf5b50a13488",
+      "fields": {
+        "name": "肉めし 冈もと 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野4-1-2 1-2F"
+      }
+    },
+    "chinese-izakaya-fukibo": {
+      "hash": "0bcbc41160f000b5",
+      "fields": {
+        "name": "中华居酒屋 富贵坊",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-20-13 吉川大厦 1F"
+      }
+    },
+    "bock": {
+      "hash": "52fff5c8f2d5a6e3",
+      "fields": {
+        "name": "Bock",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-40-6 PK大厦 1F"
+      }
+    },
+    "katchan": {
+      "hash": "958367f359a351e3",
+      "fields": {
+        "name": "かっちゃん",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-12-13 1-2F"
+      }
+    },
+    "korean-home-cooking-furuya": {
+      "hash": "7cc40b44878f6b9d",
+      "fields": {
+        "name": "韩国家庭料理 古家",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-2 渡边上野大厦 B1F"
+      }
+    },
+    "little-saigon-kitchen": {
+      "hash": "19e2d4b59c1e7a58",
+      "fields": {
+        "name": "LITTLE SAIGON KITCHEN",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-19-8 向井大厦 1F"
+      }
+    },
+    "toriyaki-kawanakajima": {
+      "hash": "360ea716ef9934d5",
+      "fields": {
+        "name": "鸟烧 川中岛",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-6-4 1-2F"
+      }
+    },
+    "ueno-guriguri": {
+      "hash": "8a24519aa17de4e2",
+      "fields": {
+        "name": "上野ぐりぐり",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-2-3 コロンビア大厦 B1F"
+      }
+    },
+    "beniton-ueno-users-road": {
+      "hash": "4e341099b1c79d57",
+      "fields": {
+        "name": "红とん 上野ユーズロード店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-16-7 DB上野2 1F"
+      }
+    },
+    "gyujutsu-kuroobi": {
+      "hash": "45e73c8faf66d3f7",
+      "fields": {
+        "name": "牛术黑带",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-11"
+      }
+    },
+    "ootoya-gohandokoro-ueno-park": {
+      "hash": "be85a69ac95464d1",
+      "fields": {
+        "name": "大户屋 ごはん处 上野公园店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-12-1 セントラル21大厦 3F"
+      }
+    },
+    "thai-restaurant-mae-an": {
+      "hash": "147b3ee4d3db9fb6",
+      "fields": {
+        "name": "泰国菜 メーアン",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-13 丸永商店 2F"
+      }
+    },
+    "marugoto-hokkaido-hananomai-ueno-3153": {
+      "hash": "4c25dcb7c9c99ca8",
+      "fields": {
+        "name": "まるごと北海道 花の舞 UENO 3153店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-57 UENO3153大厦 B1F"
+      }
+    },
+    "azuki": {
+      "hash": "629687e953d4ce7e",
+      "fields": {
+        "name": "小豆",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-15-7 寿大厦 B1F"
+      }
+    },
+    "ore-no-ikiru-michi-ueno": {
+      "hash": "62e68320653460fc",
+      "fields": {
+        "name": "俺の生きる道 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-23-3 Jロード大厦 1F"
+      }
+    },
+    "kameya": {
+      "hash": "9fa94c3480695d4c",
+      "fields": {
+        "name": "かめや",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-41-4 1F"
+      }
+    },
+    "soba-sakaba-kadoya-ueno-kuromoncho": {
+      "hash": "31020647db2d4d6d",
+      "fields": {
+        "name": "荞麦酒场 角ヤ 上野黑门町",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-7-3 川波大厦 1F"
+      }
+    },
+    "meat-sai-beer": {
+      "hash": "9348b3c7a5536cfd",
+      "fields": {
+        "name": "ミート菜ビール",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-2 坂前大厦"
+      }
+    },
+    "sutamina-taro-next-ueno-ameyoko": {
+      "hash": "bdc2f01f92faa05a",
+      "fields": {
+        "name": "すたみな太郎NEXT 上野アメ横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-2-6 上野西田大厦 4F"
+      }
+    },
+    "saint-marc-cafe-ueno-hirokoji": {
+      "hash": "0e817d49148a18af",
+      "fields": {
+        "name": "サンマルクカフェ 上野广小路店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-8 1-2F"
+      }
+    },
+    "tokyo-nikushoku-bar": {
+      "hash": "71227e8b25bf0c94",
+      "fields": {
+        "name": "TOKYO肉食バル",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-16-22 上野东神大厦 1F"
+      }
+    },
+    "start-line-66": {
+      "hash": "bc254cac3554551a",
+      "fields": {
+        "name": "スタートライン66",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-16 2F"
+      }
+    },
+    "saizeriya-ueno-hirokoji": {
+      "hash": "9f2a10fd98bb3e55",
+      "fields": {
+        "name": "萨莉亚 上野广小路店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-7-12 铃本大厦 2F"
+      }
+    },
+    "curry-kitchen-lahore": {
+      "hash": "04f008a3157489c0",
+      "fields": {
+        "name": "咖喱&厨房 ラホール",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-6-3 关根大厦 1F"
+      }
+    },
+    "sobadokoro-metroan-ueno": {
+      "hash": "3dfe8fd6242a19fa",
+      "fields": {
+        "name": "荞麦处 めとろ庵 上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-19-1 ライトハウス大厦 1F・2F"
+      }
+    },
+    "shuraku-narizo": {
+      "hash": "a9f7a725cce43507",
+      "fields": {
+        "name": "酒乐 なりぞう",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-40-5"
+      }
+    },
+    "mori-no-chaya": {
+      "hash": "c9630298e0e8f5b3",
+      "fields": {
+        "name": "森の茶屋",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-19 1-2F"
+      }
+    },
+    "doutor-coffee-ueno-showa-dori": {
+      "hash": "5f6b1270358bcaec",
+      "fields": {
+        "name": "罗多伦咖啡 上野昭和通店",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-18-6 常磐大厦 1F"
+      }
+    },
+    "ueno-ichigoro": {
+      "hash": "e6713af651354f1e",
+      "fields": {
+        "name": "上野 いち五郎",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-14 1-2F"
+      }
+    },
+    "this-brewing": {
+      "hash": "ff5ef13dbb306509",
+      "fields": {
+        "name": "THIS BREWING",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-3-7 ナガホリ第一大厦 1・2F"
+      }
+    },
+    "menya-musashi-bukotsu-soden": {
+      "hash": "b39e849b1d466e5b",
+      "fields": {
+        "name": "面屋武藏 武骨相传",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-11-15 1-2F"
+      }
+    },
+    "okachimachi-wine-shokudo-papan": {
+      "hash": "c11ee47b38b5865e",
+      "fields": {
+        "name": "御徒町葡萄酒食堂 パパン",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-18-2 フルカワ大厦 1F"
+      }
+    },
+    "torikizoku-ueno-chuo-dori": {
+      "hash": "e4cf585cc9a3fc7e",
+      "fields": {
+        "name": "鸟贵族 上野中央通店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-8-6 プラザU 3F一部分"
+      }
+    },
+    "sargam": {
+      "hash": "1ec65bee60a4fef3",
+      "fields": {
+        "name": "サルガム",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端2-1-45 パシフィックパレス 1F店铺"
+      }
+    },
+    "dohtonbori-okachimachi": {
+      "hash": "e722eb0eafe140f9",
+      "fields": {
+        "name": "道とん堀 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-3"
+      }
+    },
+    "kushiage-juraku": {
+      "hash": "7fc63963b0ae17f7",
+      "fields": {
+        "name": "炸串 じゅらく",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-11-7 JR高架下・第1五条町桥12号之2"
+      }
+    },
+    "yakiniku-toraji-ueno": {
+      "hash": "052981c104f66c39",
+      "fields": {
+        "name": "烤肉トラジ 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-14-31 レイクサイド大厦 5F"
+      }
+    },
+    "kaiten-sushi-edokko-ueno-ekimae": {
+      "hash": "bcf1e2f69f66e1e6",
+      "fields": {
+        "name": "回转寿司 江户ッ子 上野站前店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-12-12 JR高架下"
+      }
+    },
+    "tohoku-izakaya-ou-no-utage": {
+      "hash": "e8f93d727f0e813f",
+      "fields": {
+        "name": "东北居酒屋~奥羽之宴~",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-1-9 鹿岛大厦 1F"
+      }
+    },
+    "umaido": {
+      "hash": "660d9daf5f2ee72c",
+      "fields": {
+        "name": "う舞堂",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-25-2 铃木大厦 1F"
+      }
+    },
+    "kakurega-koshitsu-unzen": {
+      "hash": "898441beadcbb28e",
+      "fields": {
+        "name": "隐秘包间~云仙~",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端1-1-2 ウスダムコーヅ池之端ハイツ101"
+      }
+    },
+    "shaxian-xiaochi": {
+      "hash": "8c1c37bde05b3f5c",
+      "fields": {
+        "name": "沙县小吃",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-17-5 フロンティア上野中央通大厦 1F"
+      }
+    },
+    "andhra-kitchen": {
+      "hash": "18879fc52ca03e66",
+      "fields": {
+        "name": "アンドラキッチン",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-20-2 水野大厦 B1F"
+      }
+    },
+    "kaburaya-higashi-ueno": {
+      "hash": "021b931334716f95",
+      "fields": {
+        "name": "かぶら屋 东上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-19-15 オーエス大厦 1F"
+      }
+    },
+    "miyakejima": {
+      "hash": "2f2d3e12aab7969e",
+      "fields": {
+        "name": "みやけじま",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-9-6 山田大厦 1F"
+      }
+    },
+    "old-saigon": {
+      "hash": "d20576d0a07403a8",
+      "fields": {
+        "name": "オールドサイゴン",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-19-6 丸政大厦 3F"
+      }
+    },
+    "torafugu-tei-ueno-ekimae": {
+      "hash": "ff4f87168740b0dc",
+      "fields": {
+        "name": "とらふぐ亭 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-13 1-2F"
+      }
+    },
+    "usagiya": {
+      "hash": "daee97a6468f2356",
+      "fields": {
+        "name": "うさぎや",
+        "category": "甜品・面包",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-10-10 1F"
+      }
+    },
+    "la-saetta": {
+      "hash": "31b88176d00fe1b5",
+      "fields": {
+        "name": "ラ・サエッタ",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-3-5 ピドル川田 1F"
+      }
+    },
+    "kani-doraku-ueno": {
+      "hash": "a3fba477b824ec3a",
+      "fields": {
+        "name": "蟹道乐 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-6 永藤大厦 8F"
+      }
+    },
+    "motsuyaki-daitoryo-honten": {
+      "hash": "604782849661c6bc",
+      "fields": {
+        "name": "烤内脏 大统领 本店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-14 1-2F"
+      }
+    },
+    "arenmoku": {
+      "hash": "bdafa4a91a4a73bd",
+      "fields": {
+        "name": "アレンモク",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-1-4 1-3F"
+      }
+    },
+    "aidaya": {
+      "hash": "a44e411dc838bc63",
+      "fields": {
+        "name": "あいだや",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-1-6 御徒町グリーンハイツ101-B"
+      }
+    },
+    "kyushu-hakata-motsu-ryori-yokatai": {
+      "hash": "93070e97116f00a2",
+      "fields": {
+        "name": "九州・博多内脏料理 よかたい",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-5-2 ダイアパレス御徒町第三 104号室"
+      }
+    },
+    "hoshino-coffee-ueno": {
+      "hash": "aa8ba378d96aaa31",
+      "fields": {
+        "name": "星乃咖啡 上野店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-12-1 セントラル21大厦 2F"
+      }
+    },
+    "toriyoshi": {
+      "hash": "8944f421cad8cd33",
+      "fields": {
+        "name": "鸟よし",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-4 1-2F"
+      }
+    },
+    "torigen-ueno": {
+      "hash": "2a175304b8d10d4c",
+      "fields": {
+        "name": "鸟元上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-3-9 アルベルゴ上野 1F"
+      }
+    },
+    "kumabokko-ramen": {
+      "hash": "fcc498ff33575545",
+      "fields": {
+        "name": "熊ぼっこ拉面",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-1-11 富樫大厦 1F"
+      }
+    },
+    "kushiage-juraku-ueno-ameyoko": {
+      "hash": "6ca32085bc2cc86d",
+      "fields": {
+        "name": "炸串 じゅらく 上野アメ横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-5 JR高架下 1-2F"
+      }
+    },
+    "ittetsu": {
+      "hash": "b18b0b481afb54f0",
+      "fields": {
+        "name": "壹铁",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-22-3 ジイド大厦 B1F"
+      }
+    },
+    "tan-yaki-kimura": {
+      "hash": "3daebdeb1b7f8405",
+      "fields": {
+        "name": "烤牛舌 木村",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-1-6 御徒町グリーンハイツ105"
+      }
+    },
+    "chuanfu-mapo": {
+      "hash": "5b4da87152596814",
+      "fields": {
+        "name": "川府麻婆",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-24-1 龙凤大厦 101"
+      }
+    },
+    "torinoichi": {
+      "hash": "8f63a35d1e229740",
+      "fields": {
+        "name": "鸟乃壹",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-8 1F-2F"
+      }
+    },
+    "okonomiyaki-gankura": {
+      "hash": "84f3aacc20068698",
+      "fields": {
+        "name": "御好烧 ガンクラ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-4-11"
+      }
+    },
+    "nagomiya": {
+      "hash": "f9d2f48ffb8fb523",
+      "fields": {
+        "name": "菜鱼味や",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-19-1 松冈大厦 B1F"
+      }
+    },
+    "kannichi-plaza": {
+      "hash": "2c0d2f94df65cc00",
+      "fields": {
+        "name": "韩日プラザ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-29-5 さたけ第一大厦 B1F"
+      }
+    },
+    "bar-rs": {
+      "hash": "8fd078fdc47bf981",
+      "fields": {
+        "name": "BAR RS",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-3-7 ウィステリア7大厦 3F A号店铺"
+      }
+    },
+    "yakitori-sake-izakaya-kuradori-okachimachi": {
+      "hash": "4ba59252ad313aea",
+      "fields": {
+        "name": "烤鸡串与日本酒居酒屋 藏どり 御徒町店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-4-14 JR高架下 1F"
+      }
+    },
+    "yokohama-iekei-ramen-kiya-ueno": {
+      "hash": "e3a8e9cf9421e62b",
+      "fields": {
+        "name": "横滨家系拉面 希家 上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-39-7 千贺第八大厦 1F"
+      }
+    },
+    "daichan-okachimachi": {
+      "hash": "3dee240337e956de",
+      "fields": {
+        "name": "大ちゃん 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-25-7 御徒町辻大厦 B1F-3F"
+      }
+    },
+    "zehn-coffee": {
+      "hash": "7bfaaf190117fdcf",
+      "fields": {
+        "name": "Zehn Coffee",
+        "category": "咖啡店",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-14-2 笹川大厦 1・2F"
+      }
+    },
+    "meshiya-yushimatsu": {
+      "hash": "c3d872558b29f7eb",
+      "fields": {
+        "name": "めしや ゆし松",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-2-10 诚月大厦 1F"
+      }
+    },
+    "sanji": {
+      "hash": "ddcc00114c230b03",
+      "fields": {
+        "name": "さんじ",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-25-12 池田大厦"
+      }
+    },
+    "kushikatsu-tanaka-apa-hotel-ueno-okachimachi-ekimae-minami": {
+      "hash": "a5851b0b66c17881",
+      "fields": {
+        "name": "串炸田中 APA酒店上野御徒町站前南店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-9-8 APA酒店内"
+      }
+    },
+    "golden-gate": {
+      "hash": "78754be3a21173a1",
+      "fields": {
+        "name": "GOLDEN GATE",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-20-2 水野大厦 2F"
+      }
+    },
+    "on-yasai-ueno-hirokoji": {
+      "hash": "f401a364b4f331a3",
+      "fields": {
+        "name": "温野菜 上野广小路店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-1-9 VORT上野广小路 2F"
+      }
+    },
+    "hokkaido-ramen-himuro-ueno": {
+      "hash": "b4dff0a12a80658f",
+      "fields": {
+        "name": "北海道拉面 ひむろ 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-2"
+      }
+    },
+    "harukoya": {
+      "hash": "77e118e84095a266",
+      "fields": {
+        "name": "春子屋",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-18-13 パークリーガル上野 1・2F"
+      }
+    },
+    "di-punto-ueno-okachimachi": {
+      "hash": "f6f7f5ea50303948",
+      "fields": {
+        "name": "Di PUNTO 上野御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-21-7 福寿大厦 B1F"
+      }
+    },
+    "sankyu": {
+      "hash": "7e793bcbce259c99",
+      "fields": {
+        "name": "三休",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-2-9 原大厦 1F"
+      }
+    },
+    "ganso-kushihacchin-okachimachi-minamiguchi": {
+      "hash": "e460f527466c3796",
+      "fields": {
+        "name": "元祖 串八珍 御徒町南口店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-19-3 アンユ大厦 1F"
+      }
+    },
+    "fire-chicken-ueno-iriya": {
+      "hash": "956dab30286366ff",
+      "fields": {
+        "name": "ファイヤーチキン 上野入谷店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野2-8-7 VEQ BLD 1F"
+      }
+    },
+    "yakiton-sakaba-ueno-torahachi": {
+      "hash": "17406a3bf786a0d0",
+      "fields": {
+        "name": "烤猪串酒场 上野とら八",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-2-2 1-2F"
+      }
+    },
+    "ikkenme-sakaba-ueno-ekimae": {
+      "hash": "556be566c4bc79f7",
+      "fields": {
+        "name": "一軒め酒场 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-17 1・2F"
+      }
+    },
+    "wald": {
+      "hash": "2e862f1c52a20e00",
+      "fields": {
+        "name": "ヴァルト(Wald)",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-10-7 Lc大厦 1F"
+      }
+    },
+    "korokorodo": {
+      "hash": "6b2ab677a66d62d6",
+      "fields": {
+        "name": "コロコロ堂",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-9-3 日向大厦 1F"
+      }
+    },
+    "hub-ueno": {
+      "hash": "82abb101faa202d1",
+      "fields": {
+        "name": "HUB 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-8 POKKE B1F"
+      }
+    },
+    "minatoya-shokuhin": {
+      "hash": "99dc4ca5807f68ea",
+      "fields": {
+        "name": "みなとや食品",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-1-9 みなとや大厦 1F"
+      }
+    },
+    "keiho": {
+      "hash": "d8dbedde321bbf01",
+      "fields": {
+        "name": "庆丰",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-11 1F"
+      }
+    },
+    "kihachi": {
+      "hash": "a489bf63912b6a4d",
+      "fields": {
+        "name": "嬉八",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-18-8 女井大厦 B1F"
+      }
+    },
+    "gonogo-ueno-6-chome": {
+      "hash": "abd28fa227865fda",
+      "fields": {
+        "name": "五の五 上野6丁目店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-1 群雪大厦 1・2・3・4F"
+      }
+    },
+    "jizakana-yatai-hamachan": {
+      "hash": "0c75844bae7c6c02",
+      "fields": {
+        "name": "地鱼屋台 滨ちゃん",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-13 1-2F"
+      }
+    },
+    "yakiniku-fuji": {
+      "hash": "206ff9303204da24",
+      "fields": {
+        "name": "烤肉フジ",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-8-1 上野逸品馆大厦 2F"
+      }
+    },
+    "isshin": {
+      "hash": "9e4688c883aef885",
+      "fields": {
+        "name": "一心",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-3-9 1F・2F"
+      }
+    },
+    "ganko-ueno-honten": {
+      "hash": "b852eb98d2751083",
+      "fields": {
+        "name": "がんこ 上野本店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-6 ナガフジ大厦 6F"
+      }
+    },
+    "taishu-sakaba-chiba-chan-ueno-ameyoko": {
+      "hash": "6f1f2e950215a8e2",
+      "fields": {
+        "name": "大众酒场ちばチャン 上野アメ横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-8 POKKE 3F"
+      }
+    },
+    "piao-xiang-ju": {
+      "hash": "4354fe9161e235f6",
+      "fields": {
+        "name": "飘香居",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-12-15 YK大厦 1F"
+      }
+    },
+    "shoriki": {
+      "hash": "cb3bf78ce647a0df",
+      "fields": {
+        "name": "しょうりき",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-11-1 桂升东上野大厦 1F"
+      }
+    },
+    "sumibi-yakitori-toritama": {
+      "hash": "dd787d28cde1cae0",
+      "fields": {
+        "name": "炭火烤鸡串 とりたま",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-14-3 吉井大厦 1F"
+      }
+    },
+    "izakaya-kushiro": {
+      "hash": "6a698c7b69412b97",
+      "fields": {
+        "name": "居酒屋 钏路",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-27-7"
+      }
+    },
+    "tgi-fridays-ueno-chuo-dori": {
+      "hash": "8ed603cee0f9345e",
+      "fields": {
+        "name": "TGI FRIDAYS 上野中央通店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-6 ナガフジ大厦本馆 2F"
+      }
+    },
+    "sankaku": {
+      "hash": "02724dbd82ab2fdc",
+      "fields": {
+        "name": "三角",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-18-4 ホウライ大厦 B1F・1F"
+      }
+    },
+    "sawaraya": {
+      "hash": "5de019a78abcec81",
+      "fields": {
+        "name": "佐原屋",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-5"
+      }
+    },
+    "kissashitsu-renoir-keisei-ueno-ekimae": {
+      "hash": "365dadb356f09b87",
+      "fields": {
+        "name": "吃茶室ルノアール 京成上野站前店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-14-31 レイクサイド大厦 2F"
+      }
+    },
+    "kinzan": {
+      "hash": "f253ee23da71c735",
+      "fields": {
+        "name": "锦山",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-18-1 マガサン御徒町III 2F"
+      }
+    },
+    "yansando-ueno-ekimae": {
+      "hash": "e0d664791d09e09f",
+      "fields": {
+        "name": "阳山道 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-16 センチュリオン酒店上野站前 1F"
+      }
+    },
+    "unagi-no-naruse-higashi-ueno": {
+      "hash": "61911e77977726be",
+      "fields": {
+        "name": "鳗鱼的成濑 东上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-16-3 东宝大厦 1F"
+      }
+    },
+    "hakata-mae-robata-issho": {
+      "hash": "a3c0a968214c3e78",
+      "fields": {
+        "name": "博多前炉端烧 一承",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-4 FUNDES上野 8F"
+      }
+    },
+    "kamo-to-negi-ueno": {
+      "hash": "ddc1a4686cb0f21d",
+      "fields": {
+        "name": "鸭to葱",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-3-5 大口大厦 1-3F"
+      }
+    },
+    "seikoen": {
+      "hash": "0680f81a63aef67f",
+      "fields": {
+        "name": "盛兴园",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-22-9 1F"
+      }
+    },
+    "teppan-sozai": {
+      "hash": "396780ca070660e5",
+      "fields": {
+        "name": "铁板素材",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-2-7 レイコーレナ 1F"
+      }
+    },
+    "tengu-dai-hall-ueno-ekimae": {
+      "hash": "d997d40c1ee03c62",
+      "fields": {
+        "name": "てんぐ大ホール 上野站前店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-4 FUNDES上野 4F"
+      }
+    },
+    "miyara-seimen": {
+      "hash": "eb816a8379fcbbb0",
+      "fields": {
+        "name": "みやら制面",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-2-8 1F"
+      }
+    },
+    "cirombo-marina-ueno": {
+      "hash": "330b112f571caa6c",
+      "fields": {
+        "name": "チロンボ・マリーナ 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-4 FUNDES上野 3F"
+      }
+    },
+    "ganso-kushihacchin-shin-okachimachi": {
+      "hash": "cb7865aa512daa44",
+      "fields": {
+        "name": "元祖 串八珍 新御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-27-7 第二藤本大厦 1F店铺"
+      }
+    },
+    "taishu-sakaba-banpaiya-kita-kanto-furusato-hen": {
+      "hash": "c4763b1c26363b02",
+      "fields": {
+        "name": "大众酒场 晚杯屋 北关东ふるさと编",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-4 FUNDES上野 5F"
+      }
+    },
+    "yoronotaki-no-417-ueno": {
+      "hash": "9ab7c29f74c4842c",
+      "fields": {
+        "name": "养老乃泷417号店(上野店)",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-4-4 宝德大厦 1F"
+      }
+    },
+    "ueno-ika-center": {
+      "hash": "4007099ee828ecdb",
+      "fields": {
+        "name": "上野イカセンター",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-4 FUNDES上野 7F"
+      }
+    },
+    "tosashimizu-world-tokyo-ueno": {
+      "hash": "cc7dad6bb23c0e51",
+      "fields": {
+        "name": "土佐清水ワールド 东京上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-4 FUNDES上野 2F"
+      }
+    },
+    "tachigui-sushi-misaki-ueno-3153": {
+      "hash": "68b5aeea654c17a2",
+      "fields": {
+        "name": "立食寿司みさき 上野3153店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-57 UENO3153大厦 1F"
+      }
+    },
+    "shelves-coffee": {
+      "hash": "fdfe4a9d1f098d0d",
+      "fields": {
+        "name": "Shelves Coffee",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-9-3 徒大厦 1F"
+      }
+    },
+    "kazumiya": {
+      "hash": "e3473a1f57ef54ce",
+      "fields": {
+        "name": "かず味家",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-11-9 イマスサニー大厦 1F"
+      }
+    },
+    "showa-sakaba": {
+      "hash": "11e33c816fb91f6a",
+      "fields": {
+        "name": "笑和酒场",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-27-7 永山大厦 1-2F"
+      }
+    },
+    "ichikakuya-ueno": {
+      "hash": "4687e5d4c4921e5d",
+      "fields": {
+        "name": "壹角家 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-3-1 寿屋上野站前大厦 1・2・4F"
+      }
+    },
+    "nadai-unatoto-ueno": {
+      "hash": "34da214a9b0472f3",
+      "fields": {
+        "name": "名代宇奈とと 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-11-15"
+      }
+    },
+    "densetsu-no-sutadonya-okachimachi": {
+      "hash": "cef1b0868a08bce3",
+      "fields": {
+        "name": "传说的すた丼屋 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-20-7 GYOTOC ONE 1F"
+      }
+    },
+    "santsubo": {
+      "hash": "ce417fe5e1370850",
+      "fields": {
+        "name": "さんつぼ",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-11-5 吉田建物 1F"
+      }
+    },
+    "re-nepaka": {
+      "hash": "307f2096d23ecc6e",
+      "fields": {
+        "name": "Re NEPAKA",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-25-1 白须大厦 1F"
+      }
+    },
+    "torijin": {
+      "hash": "9f6c3675589654ca",
+      "fields": {
+        "name": "鸟阵",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-7-2"
+      }
+    },
+    "tachinomi-hook": {
+      "hash": "28957810ade0f7f4",
+      "fields": {
+        "name": "立饮 hook",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-42-2 1-2F"
+      }
+    },
+    "tempura-shinjuku-tsunahachi": {
+      "hash": "0c38a9b231458260",
+      "fields": {
+        "name": "天妇罗 新宿つな八",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-24-6 PARCO_ya 6F 609区"
+      }
+    },
+    "kurofunetei": {
+      "hash": "fadcd4d8b31b998d",
+      "fields": {
+        "name": "洋食 黑船亭",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-13-13 キクヤ大厦 4F"
+      }
+    },
+    "hidakaya-okachimachi-minamiguchi": {
+      "hash": "9f60987ef8182e91",
+      "fields": {
+        "name": "日高屋 御徒町南口店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-20-8 小岛大厦 1F"
+      }
+    },
+    "oshokujidokoro-warabi": {
+      "hash": "7817a21a6e871197",
+      "fields": {
+        "name": "御食事处 藁美",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-14-2 ダイヤモンドレジデンス 1F"
+      }
+    },
+    "ueno-seolleongtang": {
+      "hash": "698e6376c23f5030",
+      "fields": {
+        "name": "上野雪浓汤",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-4-2 エクセル上野2号馆 1F"
+      }
+    },
+    "sankairo-okachimachi": {
+      "hash": "71455503cd82d58c",
+      "fields": {
+        "name": "山海楼 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-28-2 メゾンドK 1F"
+      }
+    },
+    "ueno-renkon": {
+      "hash": "239078c715d21c17",
+      "fields": {
+        "name": "上野 れんこん",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-1 B1F・1-3F"
+      }
+    },
+    "kinpoen": {
+      "hash": "65db3dfa78e63e17",
+      "fields": {
+        "name": "金凤苑",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-4"
+      }
+    },
+    "izakaya-taishu-sakaba-fukubutaya": {
+      "hash": "29bafa2844826b5c",
+      "fields": {
+        "name": "居酒屋 大众酒场 ふくぶたや",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-15-8 韩桥大厦 1F"
+      }
+    },
+    "yayoiken-higashi-ueno": {
+      "hash": "c2e64785c523368d",
+      "fields": {
+        "name": "弥生轩 东上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-37-9 かみち大厦 1F"
+      }
+    },
+    "kiei-family": {
+      "hash": "fc77791039ba34b1",
+      "fields": {
+        "name": "起英ファミリー",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-2-5 黑门町大厦 102"
+      }
+    },
+    "torimichi-sakaba": {
+      "hash": "ca137ce43364dcba",
+      "fields": {
+        "name": "鸟道酒场",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-5 ジャングル大厦 B1F-2F"
+      }
+    },
+    "akachochin": {
+      "hash": "74f16de6bea72526",
+      "fields": {
+        "name": "赤提灯",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-10-4 池之端会馆 1F"
+      }
+    },
+    "fuji-soba-ueno": {
+      "hash": "4bf488505be74d95",
+      "fields": {
+        "name": "富士そば 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-1 昭荣大厦 1・2F"
+      }
+    },
+    "himawari": {
+      "hash": "df1ed4bd67d88a85",
+      "fields": {
+        "name": "ひまわり",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-7-12 1F"
+      }
+    },
+    "tachinomi-kadokura": {
+      "hash": "2cf334dceaa7fd33",
+      "fields": {
+        "name": "立饮 カドクラ",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-1 フォーラム味大厦 1F"
+      }
+    },
+    "masankan": {
+      "hash": "491b4b557cedd4e3",
+      "fields": {
+        "name": "马山馆",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-6"
+      }
+    },
+    "okachimachi-wine-bar-hachijuro": {
+      "hash": "9e96dd3f35e76116",
+      "fields": {
+        "name": "御徒町葡萄酒吧 八十郎",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-22-3 ジイド大厦 1F"
+      }
+    },
+    "osaka-ohsho-inaricho-ekimae": {
+      "hash": "bd583a02ba599a9d",
+      "fields": {
+        "name": "大阪王将 稻荷町站前店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野6-2-5 1F・2F"
+      }
+    },
+    "gindaco-highball-sakaba-ueno-okachimachi": {
+      "hash": "92b33c3cb8312483",
+      "fields": {
+        "name": "银だこ Highball酒场 上野御徒町店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-6-4 OGSII 2F"
+      }
+    },
+    "gyukatsu-teru": {
+      "hash": "c60f27c6ba475e5f",
+      "fields": {
+        "name": "炸牛排 辉",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-28-4 1F 101号室"
+      }
+    },
+    "torikizoku-okachimachi": {
+      "hash": "c41ffc176dc498ff",
+      "fields": {
+        "name": "鸟贵族 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-19-6 丸政大厦 2F"
+      }
+    },
+    "yakiniku-tamura-shin-honten": {
+      "hash": "5373d37532589bb5",
+      "fields": {
+        "name": "烤肉たむら 新本店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-2-7"
+      }
+    },
+    "tsukishima-monja-moheji-ueno": {
+      "hash": "7b52df8754946439",
+      "fields": {
+        "name": "月岛文字烧 もへじ 上野",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-2"
+      }
+    },
+    "kakurenbo": {
+      "hash": "632ed6aa12d16e3e",
+      "fields": {
+        "name": "かくれんぼ",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野1-8-2 宏和大厦 1F"
+      }
+    },
+    "jack-ueno": {
+      "hash": "aa73092c37128754",
+      "fields": {
+        "name": "JACK上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-2 小出大厦 3F"
+      }
+    },
+    "shitamachi-bar-ju-tatan": {
+      "hash": "6940a36d2ac307c2",
+      "fields": {
+        "name": "下町バル ジュ・タタン",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-11-5 平贺大厦 1F"
+      }
+    },
+    "the-texas": {
+      "hash": "2c07608b2ace66ee",
+      "fields": {
+        "name": "ザ・テキサス",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷3-10-11 NY大厦 1F 101号"
+      }
+    },
+    "shoryu": {
+      "hash": "653aa6976bb3dcf5",
+      "fields": {
+        "name": "昇龙",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-14"
+      }
+    },
+    "irorian-ueno": {
+      "hash": "f51be22ab0cde41a",
+      "fields": {
+        "name": "いろり庵 上野店",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR上野站内 上野检票口内 1F"
+      }
+    },
+    "takenoya": {
+      "hash": "39fe579e999f24e0",
+      "fields": {
+        "name": "竹乃家",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-12-8 B1F・1F"
+      }
+    },
+    "hakata-ramen-nagahamaya-ueno": {
+      "hash": "850d31a8fdef9c67",
+      "fields": {
+        "name": "博多拉面长滨や上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-1 昭荣大厦 1F"
+      }
+    },
+    "tsuruya-yoshinobu-tokyo-national-museum-heiseikan": {
+      "hash": "64d66d7b56acebfc",
+      "fields": {
+        "name": "鹤屋吉信 东京国立博物馆平成馆",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园13-9 东京国立博物馆"
+      }
+    },
+    "yotsueda": {
+      "hash": "a659087a968814d1",
+      "fields": {
+        "name": "よつえだ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-29-15 上野永谷广场大厦 101"
+      }
+    },
+    "chinese-restaurant-ryujo": {
+      "hash": "7f95653dc8ef3426",
+      "fields": {
+        "name": "中国料理 龙城",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-39-5 第一地所大厦 1-2F"
+      }
+    },
+    "koi-pho": {
+      "hash": "721f5d8762539a42",
+      "fields": {
+        "name": "KOI フォー",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-10-1"
+      }
+    },
+    "shugetsuan": {
+      "hash": "94ace749f0840b79",
+      "fields": {
+        "name": "秋月庵",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-4-19"
+      }
+    },
+    "2100k-mao-ya-tang-du-ueno": {
+      "hash": "4db36144d0ec230e",
+      "fields": {
+        "name": "2100K冒鸭烫肚 上野店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-3-13 タイガー6大厦 3・4F"
+      }
+    },
+    "ameyoko-okonomiyaki-takoyaki": {
+      "hash": "29027dbebc1837f8",
+      "fields": {
+        "name": "阿美横 大阪烧章鱼烧",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-8 阿美横中心大厦 1F 42-B"
+      }
+    },
+    "ueno-ameyoko-rich-tori-paitan-ramen-tori-oji": {
+      "hash": "6ffd4456ce1ead78",
+      "fields": {
+        "name": "上野阿美横 浓厚鸡白汤拉面 鸡王子",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-7 阿美横广场A9号"
+      }
+    },
+    "ueno-ikenohata-izuei-honten": {
+      "hash": "eced10ffe9ce5f63",
+      "fields": {
+        "name": "上野池之端 伊豆荣本店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-12-22 伊豆荣本店"
+      }
+    },
+    "kushikin": {
+      "hash": "121968c4c98d0045",
+      "fields": {
+        "name": "串金",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-17-5 上野东金屋酒店 1F"
+      }
+    },
+    "teppanyaki-kosukegawa": {
+      "hash": "03553c9b4d89e6e9",
+      "fields": {
+        "name": "铁板烧 小助川",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-9-8 成吉思汗大厦 1F"
+      }
+    },
+    "yakiniku-kokokara-ameyoko": {
+      "hash": "7d49204e85977913",
+      "fields": {
+        "name": "烤肉ここから 阿美横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-6-7 1F"
+      }
+    },
+    "isshin-tansuke-ueno-okachimachi-ameyoko": {
+      "hash": "2c9a065265e57300",
+      "fields": {
+        "name": "一心たん助 上野御徒町阿美横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-3 コムロ大厦 4-5F"
+      }
+    },
+    "yakiniku-no-fujiyoshi": {
+      "hash": "bf0c0bccafd92bac",
+      "fields": {
+        "name": "烤肉乃富士吉",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-7 1-3F"
+      }
+    },
+    "uncle-joe": {
+      "hash": "d8de3ee5a7daacf6",
+      "fields": {
+        "name": "UNCLE JOE",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-7 阿美横广场B栋56号"
+      }
+    },
+    "seoul": {
+      "hash": "0a83c1aa00243b8e",
+      "fields": {
+        "name": "首尔",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-2 文原大厦 1F"
+      }
+    },
+    "restaurant-juraku": {
+      "hash": "e2941c8de8464353",
+      "fields": {
+        "name": "餐厅・聚乐",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-11-11"
+      }
+    },
+    "fureai-sakaba-hoteichan": {
+      "hash": "52fc68f39a6db613",
+      "fields": {
+        "name": "ふれあい酒场 ほていちゃん",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-13 1-2F"
+      }
+    },
+    "bistro-sakaba-gokan": {
+      "hash": "387a85f6d4458469",
+      "fields": {
+        "name": "ビストロ酒场 GOKAN",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-3-20 タイカ大厦 1-2F"
+      }
+    },
+    "yakiniku-keijoen": {
+      "hash": "e9c5d82aca94ecca",
+      "fields": {
+        "name": "烤肉 京城苑",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-7 1F・2F・3F"
+      }
+    },
+    "yokohama-ramen-asagaya-ueno": {
+      "hash": "2f7353e662529787",
+      "fields": {
+        "name": "横滨拉面 あさが家 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-12-9 サンプラザ上野大厦 1F"
+      }
+    },
+    "kanimura": {
+      "hash": "37dcb89e0331c37f",
+      "fields": {
+        "name": "かに村",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-28-6 第一大岛大厦 1F"
+      }
+    },
+    "yokohama-fried-chicken-cutlet-700cc": {
+      "hash": "ba8f7da68e7c80f0",
+      "fields": {
+        "name": "横滨炸鸡排 700cc",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-8 阿美横中心大厦 1F 40号室"
+      }
+    },
+    "ittogai-yakiniku-bouya-horumonkan": {
+      "hash": "95dd41a58c0ffb2b",
+      "fields": {
+        "name": "一头买烤肉房屋ホルモン馆",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-9 AS第1上野六丁目大厦 1F"
+      }
+    },
+    "izakaya-clover": {
+      "hash": "075d2194fa544aef",
+      "fields": {
+        "name": "居酒屋クローバー",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷2-24-11 ハイマート入谷102号"
+      }
+    },
+    "yakiniku-motoyama-honten": {
+      "hash": "c095c60d519266d4",
+      "fields": {
+        "name": "烤肉もとやま 本店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-22-8 笹本大厦 B1F"
+      }
+    },
+    "otorisama": {
+      "hash": "52ac596e81995e5d",
+      "fields": {
+        "name": "おとりさま",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端1-1-1 池之端大厦 1F"
+      }
+    },
+    "kissho-yaki-shoronpo": {
+      "hash": "8db65ef6b87cd82a",
+      "fields": {
+        "name": "吉祥生煎小笼包",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-8 阿美横中心大厦 1F 43号"
+      }
+    },
+    "aidaya-2": {
+      "hash": "92f35bd501f41217",
+      "fields": {
+        "name": "あいだや2",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-7-19 NKT大厦 1F"
+      }
+    },
+    "kaenzan-xinjiang-weidao-ueno": {
+      "hash": "e0d710f9ccf07455",
+      "fields": {
+        "name": "火焰山新疆・味道 上野店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-57 UENO3153大厦 301"
+      }
+    },
+    "laviet": {
+      "hash": "6b66cbd2b7a13275",
+      "fields": {
+        "name": "LaViêt",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-10-7 东大厦101 1-2F"
+      }
+    },
+    "sekai-no-yamachan-ueno-ameyoko": {
+      "hash": "33b2a38f43bb1cca",
+      "fields": {
+        "name": "世界的山将 上野阿美横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-3-7 TC第3大厦 1-5F"
+      }
+    },
+    "okinawa-dining-ryuka-ueno": {
+      "hash": "8eb478563e315b14",
+      "fields": {
+        "name": "冲绳餐厅 琉歌 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-8-10 SEIKA大厦 1-3F"
+      }
+    },
+    "numazuko-kaisho-zero-ueno": {
+      "hash": "b211f89b3d9856c9",
+      "fields": {
+        "name": "沼津港 海将zero 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-13 金井大厦 1F・B1F"
+      }
+    },
+    "matcha-lab-ueno-marui": {
+      "hash": "44a77cabba92a45c",
+      "fields": {
+        "name": "抹茶ラボ上野丸井店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 上野丸井 1F 135区"
+      }
+    },
+    "hotel-okura-restaurant-yurinoki": {
+      "hash": "e7d227562eb67dca",
+      "fields": {
+        "name": "大仓酒店餐厅 ゆりの木",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园13-9 东京国立博物馆东洋馆 1F"
+      }
+    },
+    "hotel-okura-garden-terrace": {
+      "hash": "097430d2b86a54c6",
+      "fields": {
+        "name": "大仓酒店 Garden Terrace",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园13-9 东京国立博物馆内 法隆寺宝物馆 1F"
+      }
+    },
+    "ueno-burger-halal": {
+      "hash": "b0f5a803674f4dfd",
+      "fields": {
+        "name": "上野汉堡 清真",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-8-3 新大石屋大厦 1F"
+      }
+    },
+    "tachinomi-takioka": {
+      "hash": "2696731c7af1a215",
+      "fields": {
+        "name": "立饮 たきおか",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-17 1F"
+      }
+    },
+    "takioka": {
+      "hash": "9d74add479b3a9ce",
+      "fields": {
+        "name": "たきおか",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-14 金田大厦 1F"
+      }
+    },
+    "minari": {
+      "hash": "1409be94db08d223",
+      "fields": {
+        "name": "ミナリ",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-5 东上野フォーライフ大厦 1F"
+      }
+    },
+    "parks-ueno": {
+      "hash": "66705968223205b6",
+      "fields": {
+        "name": "パークス上野店",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园7-47 东部公园绿地事务所内"
+      }
+    },
+    "taishu-sakaba-edoichi": {
+      "hash": "ec3f11328de97576",
+      "fields": {
+        "name": "大众酒场 江户一",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-5 高架下"
+      }
+    },
+    "yansando-ueno-honten": {
+      "hash": "3b4956e124be86fc",
+      "fields": {
+        "name": "阳山道 上野本店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-5-3 4F"
+      }
+    },
+    "motsuyaki-daitoryo-branch": {
+      "hash": "34071eb746467db5",
+      "fields": {
+        "name": "烤杂碎 大统领 支店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-2 小松屋大厦 1-2F"
+      }
+    },
+    "cise": {
+      "hash": "88ca83440c1ba603",
+      "fields": {
+        "name": "Cise",
+        "category": "咖啡店",
+        "area": "池之端",
+        "address": "东京都台东区池之端3-4-19 池之端店铺大厦 1F"
+      }
+    },
+    "buranshuru": {
+      "hash": "ea323fc9ab2330d3",
+      "fields": {
+        "name": "ブランシュール",
+        "category": "咖啡店",
+        "area": "池之端",
+        "address": "东京都台东区池之端4-10-12"
+      }
+    },
+    "cafe-rotisserie-la-cocorico": {
+      "hash": "2397d2fcf9476135",
+      "fields": {
+        "name": "cafe & Rotisserie LA CoCoRiCo",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-7-1 上野燦路都星辰酒店 1F"
+      }
+    },
+    "icchorai": {
+      "hash": "a266759f391d455c",
+      "fields": {
+        "name": "いっちょらい",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-8-3 莺谷K・1大厦 2F"
+      }
+    },
+    "yoshoku-bar-0141": {
+      "hash": "23480ee92e9fac14",
+      "fields": {
+        "name": "洋食バル 0141",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-7-5 中户川大厦 1F"
+      }
+    },
+    "asahikawa-miso-ramen-bankara": {
+      "hash": "b29eb5b764663764",
+      "fields": {
+        "name": "旭川味噌拉面 ばんから",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-2-1 荣屋大厦 1-3F"
+      }
+    },
+    "kamonka-ueno-bamboo-garden": {
+      "hash": "75d99966eef651a2",
+      "fields": {
+        "name": "过门香 上野Bamboo Garden店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-52 上野东宝大厦 1F"
+      }
+    },
+    "chinese-restaurant-suiho": {
+      "hash": "5be722af7fb992e3",
+      "fields": {
+        "name": "中国料亭 翠凤",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-18-7 上野站前大厦 B1F"
+      }
+    },
+    "sake-no-wa-kota": {
+      "hash": "40a1ca96adbe3443",
+      "fields": {
+        "name": "酒之和 幸多",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-25-6 タブレット根岸 1F"
+      }
+    },
+    "korean-izakaya-kaori-sakaba": {
+      "hash": "99529078f755f85c",
+      "fields": {
+        "name": "韩式居酒屋 香リ酒场",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-14-11 安井大厦 1F"
+      }
+    },
+    "hitoma-coffee-sake": {
+      "hash": "da1da19900d2a69b",
+      "fields": {
+        "name": "hitoma 咖啡与酒",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-34-4 ロタ东上野大厦 1F"
+      }
+    },
+    "talguji": {
+      "hash": "a1c61ac6a427c19e",
+      "fields": {
+        "name": "牛车(タルグジ)",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-1-4 稻荷町大厦 2F"
+      }
+    },
+    "ash-burger": {
+      "hash": "f901d612ed9bacfc",
+      "fields": {
+        "name": "アッシュバーガー",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-2-8 1F"
+      }
+    },
+    "freshness-burger-higashi-ueno": {
+      "hash": "cd8afee8ff872bcd",
+      "fields": {
+        "name": "Freshness Burger 东上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-11-13 NASIC东上野 1F"
+      }
+    },
+    "doutor-coffee-shop-okachimachi-minamiguchi": {
+      "hash": "b13fb8a646119205",
+      "fields": {
+        "name": "罗多伦咖啡 御徒町南口店",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-6"
+      }
+    },
+    "malaya": {
+      "hash": "466eb41b75f04620",
+      "fields": {
+        "name": "麻辣屋",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-6-13 ラフィキ大厦 1F"
+      }
+    },
+    "khanapina": {
+      "hash": "8e1430e97d5a7b76",
+      "fields": {
+        "name": "KHANAPINA",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-19-3 コタリ大厦 1F"
+      }
+    },
+    "shangri-la": {
+      "hash": "eb53df98a7be9b1a",
+      "fields": {
+        "name": "シャングリラ",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-5-1 小仓大厦 2F"
+      }
+    },
+    "ecute-ueno-rf1": {
+      "hash": "183d2aafdc89e221",
+      "fields": {
+        "name": "ecute上野 RF1",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 D-05区"
+      }
+    },
+    "coffee-bar-gg-kuramae-ecute-ueno": {
+      "hash": "133e29db32e9f28e",
+      "fields": {
+        "name": "COFFEE & BAR gg KURAMAE ecute上野店",
+        "category": "咖啡店",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 C-04区"
+      }
+    },
+    "soba-udon-motocho": {
+      "hash": "4e084f144d88ad16",
+      "fields": {
+        "name": "荞麦面 乌冬面 元长",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-10-7 东大厦"
+      }
+    },
+    "korean-home-cooking-myeongga": {
+      "hash": "cef52b66c919501c",
+      "fields": {
+        "name": "韩国家庭料理 名家",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-19-9 第2松冈大厦 1F・2F"
+      }
+    },
+    "kassen-ichiba-ueno-no-2": {
+      "hash": "ee49afa8ecfdef64",
+      "fields": {
+        "name": "活鲜市场 上野二号店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-9 上野オリエンタル大厦 1F"
+      }
+    },
+    "jawaru": {
+      "hash": "b5a07db23282fccb",
+      "fields": {
+        "name": "ジャーワールー",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-1-11"
+      }
+    },
+    "seafood-robatayaki-goenmon": {
+      "hash": "c419bdd23a6e847a",
+      "fields": {
+        "name": "海鲜炉端烧 ご縁もん",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-2-4 フクヤ大厦 1-4F"
+      }
+    },
+    "all-you-can-eat-sendai-beef-tongue-yakiniku-isshin-tansuke-ueno-honten": {
+      "hash": "e1ed14b8b42cd08d",
+      "fields": {
+        "name": "仙台牛舌自助 烧肉 一心たん助 上野本店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-9 三州屋大厦 3F"
+      }
+    },
+    "winehall-glamour-ueno": {
+      "hash": "e088f8b468580c51",
+      "fields": {
+        "name": "WINEHALL GLAMOUR 上野",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-16-9 第一金子大厦 1-3F"
+      }
+    },
+    "cafe-de-perche": {
+      "hash": "73f2778bc7b2de69",
+      "fields": {
+        "name": "Cafe de Perche",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-44-6 スカイノブレ御徒町102"
+      }
+    },
+    "sushi-yuko": {
+      "hash": "54d7cf364a320fd2",
+      "fields": {
+        "name": "鮨 友幸",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-2-3 今井大厦 1F"
+      }
+    },
+    "ms-cafe": {
+      "hash": "0410fe89c7e766a7",
+      "fields": {
+        "name": "M’s cafe",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-1-23 サンフェニックス 1F"
+      }
+    },
+    "qinai-de-malatang": {
+      "hash": "548d034ba35f3ad4",
+      "fields": {
+        "name": "亲爱的麻辣烫",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-5 菊季大厦 1-3F"
+      }
+    },
+    "kaburaya-uguisudani": {
+      "hash": "33fd01a7d15b0b8b",
+      "fields": {
+        "name": "かぶら屋 莺谷店",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-3-21"
+      }
+    },
+    "keien": {
+      "hash": "3477009d916fdd9b",
+      "fields": {
+        "name": "惠园",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-7-5 东欧大厦 1F"
+      }
+    },
+    "kotetsu": {
+      "hash": "f55d88c28aea89c2",
+      "fields": {
+        "name": "kotetsu",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-8-23 サットンプレイス酒店102号室"
+      }
+    },
+    "sake-shochu-dining-nihei": {
+      "hash": "9a6977158129765d",
+      "fields": {
+        "name": "日本酒・烧酒餐厅 二瓶",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-18-1 マガザン御徒町III 1F"
+      }
+    },
+    "shujin-kurogane": {
+      "hash": "a202f679efdb17c6",
+      "fields": {
+        "name": "酒阵くろがね",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-14 UENO GATE大厦 1F-A"
+      }
+    },
+    "steak-dining-taka": {
+      "hash": "c5d3b41b52fa9d4a",
+      "fields": {
+        "name": "STEAK DINING 鹰",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-5-3 SN大厦 1F B号"
+      }
+    },
+    "manten-sakaba-ueno": {
+      "hash": "ef88fea4e8d7a549",
+      "fields": {
+        "name": "满天酒场 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-5 新上野酒店 1F"
+      }
+    },
+    "fwaffle": {
+      "hash": "97fe1b34c38822e2",
+      "fields": {
+        "name": "fwaffle!",
+        "category": "甜品・面包",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-34-4 ロタ东上野大厦 1F"
+      }
+    },
+    "kirakuen-iriya": {
+      "hash": "8685c01e3f1090b2",
+      "fields": {
+        "name": "熙乐苑 入谷店",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-33-4 1F"
+      }
+    },
+    "oden-to-sakana-masuda-ueno": {
+      "hash": "90d0c5f539a20fa4",
+      "fields": {
+        "name": "おでんtoさかな ますだ 上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-12-1 KT大厦 1F"
+      }
+    },
+    "tenkai-ueno-ekimae": {
+      "hash": "4608ea0497b51984",
+      "fields": {
+        "name": "天海 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-14 Ueno Gate 2F"
+      }
+    },
+    "kotoko-chaten": {
+      "hash": "60a66f73a5dfdf83",
+      "fields": {
+        "name": "ことこ茶店",
+        "category": "咖啡店",
+        "area": "池之端",
+        "address": "东京都台东区池之端4-16-29 タカミ千叶大厦 104"
+      }
+    },
+    "trattoria-italia-ueno": {
+      "hash": "671cfdf157bae74f",
+      "fields": {
+        "name": "トラットリア・イタリア 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-6 ナガフジ大厦 4F"
+      }
+    },
+    "marugame-seimen-ueno-chuo-dori": {
+      "hash": "ab799e1545900e27",
+      "fields": {
+        "name": "丸龟制面 上野中央通店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-6 ナガフジ大厦 1F"
+      }
+    },
+    "soba-shin": {
+      "hash": "c6381724f1998fdc",
+      "fields": {
+        "name": "そばshin",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-12-4 VERTEX UENO 1F"
+      }
+    },
+    "chidori-sakaba-ueno": {
+      "hash": "66cb09f8ac0899a6",
+      "fields": {
+        "name": "千鸟酒场 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-14 Ueno Gate 1F-B"
+      }
+    },
+    "cafe-laurier": {
+      "hash": "33b39865f06c0447",
+      "fields": {
+        "name": "cafe’ ローリエ",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区北上野1-13-1 上野ローリエハイツ 1F"
+      }
+    },
+    "fugu-ryori-uonao": {
+      "hash": "84e14d0c0ba47db0",
+      "fields": {
+        "name": "河豚料理 鱼直",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷2-3-2 コンフォート入谷 101"
+      }
+    },
+    "ameyoko-tempura-miya": {
+      "hash": "2e583c1ffccf3952",
+      "fields": {
+        "name": "阿美横天妇罗 宫",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-8 三浦大厦 B1F"
+      }
+    },
+    "fruit-ame-to-shiawase-na-boku": {
+      "hash": "7c14036cce3273b3",
+      "fields": {
+        "name": "ふるーつ飴と幸せな僕",
+        "category": "甜品・面包",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 上野丸井 1F 137区"
+      }
+    },
+    "saurya-asian-dining-bar": {
+      "hash": "95de8a4a8b92af77",
+      "fields": {
+        "name": "SAURYA Asian Dining & Bar",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-11 2F"
+      }
+    },
+    "haruchika-gaba-soba-lab": {
+      "hash": "93eedd4c7ade1531",
+      "fields": {
+        "name": "春近 GABA SOBA Lab",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端1-1-7 PROS大厦 1F"
+      }
+    },
+    "shokudo-oboro": {
+      "hash": "f1909b48eebd19e4",
+      "fields": {
+        "name": "食堂おぼろ",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-14-6"
+      }
+    },
+    "tensan": {
+      "hash": "5d524bac3789698f",
+      "fields": {
+        "name": "天三",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-8-1 和泉泽大厦 1F"
+      }
+    },
+    "chinese-restaurant-fukumannen": {
+      "hash": "9edc632ff0430fef",
+      "fields": {
+        "name": "中国料理 福万年",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-7-1 福林大厦 1-2F"
+      }
+    },
+    "yomenya-goemon-ueno-hirokoji": {
+      "hash": "bdf43ff94548829d",
+      "fields": {
+        "name": "洋面屋五右卫门 上野广小路店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-6 ウィズ大厦 2F"
+      }
+    },
+    "kyushu-necchuya-ueno-live": {
+      "hash": "1f1e0ae4b6257abc",
+      "fields": {
+        "name": "九州热中屋 上野LIVE",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-7-7 上野HS大厦 B1F"
+      }
+    },
+    "isomaru-suisan-nakacho-dori": {
+      "hash": "7248f47417ec01c9",
+      "fields": {
+        "name": "矶丸水产 仲町通店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-12-3 DKY9大厦 1F"
+      }
+    },
+    "ms-yakiimo": {
+      "hash": "7ba0214d86efc896",
+      "fields": {
+        "name": "Ms.YAKIIMO",
+        "category": "甜品・面包",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-54 上野之森樱花露台 1F 103"
+      }
+    },
+    "iruka": {
+      "hash": "8e8f9cd8eb2d48bd",
+      "fields": {
+        "name": "イルカ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-41-2 1F"
+      }
+    },
+    "a-ya": {
+      "hash": "1abeeaa3c4530c1f",
+      "fields": {
+        "name": "阿娅",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-14 UENO GATE 4F"
+      }
+    },
+    "enenya": {
+      "hash": "549100193c119eab",
+      "fields": {
+        "name": "炎园家",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-22 伊藤大厦 1F"
+      }
+    },
+    "kototoi-chaya": {
+      "hash": "488ef54c5791fb67",
+      "fields": {
+        "name": "言问茶屋",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷1-12-12 言问茶屋酒店"
+      }
+    },
+    "cafe-bevandaria": {
+      "hash": "ad74e8ea194f6e5c",
+      "fields": {
+        "name": "CAFE BEVANDARIA",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-13-1 A"
+      }
+    },
+    "yakiniku-tokyoen": {
+      "hash": "d77d662988ab1d6b",
+      "fields": {
+        "name": "烤肉 东京苑",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-7"
+      }
+    },
+    "keika-ramen-okachimachi": {
+      "hash": "81d9d290015eece8",
+      "fields": {
+        "name": "桂花拉面 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-14 拉面横丁内"
+      }
+    },
+    "ueno-gyoko": {
+      "hash": "4f0d339b92b9e6e6",
+      "fields": {
+        "name": "上野渔港",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-16 KK大厦 B1,1F,2F"
+      }
+    },
+    "rakukame": {
+      "hash": "eb32c05b091c6286",
+      "fields": {
+        "name": "乐龟",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-31-7"
+      }
+    },
+    "yakiniku-no-fujiyoshi-annex": {
+      "hash": "51875dae62f18088",
+      "fields": {
+        "name": "烤肉乃富士吉 别馆",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-18-1 群山大厦 4F"
+      }
+    },
+    "jugemu-tantanmen-ueno": {
+      "hash": "871af71520f88f9c",
+      "fields": {
+        "name": "寿限无担担面 上野店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-1-6 御徒町Green Heights 107"
+      }
+    },
+    "sumibi-kushiyaki-chubo-hinaya": {
+      "hash": "a80a571762b03e6c",
+      "fields": {
+        "name": "炭火串烧厨房 ひな家",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-19-6 江口大厦 B1F"
+      }
+    },
+    "wired-cafe-atre-ueno": {
+      "hash": "5b0ceff4a8f2b1f3",
+      "fields": {
+        "name": "WIRED CAFE atré上野店",
+        "category": "咖啡店",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 atré上野"
+      }
+    },
+    "steak-sadaya": {
+      "hash": "fb6145e289c8504a",
+      "fields": {
+        "name": "牛排定谷",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸4-3-2"
+      }
+    },
+    "koshitsu-nomidokoro-hana": {
+      "hash": "5e8e9ffefa98f25a",
+      "fields": {
+        "name": "包间·饮处 ~华~ Hana",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-5 第2ウエノベース 2F"
+      }
+    },
+    "nihonshu-bar-kagura-ueno": {
+      "hash": "457a264a072c3395",
+      "fields": {
+        "name": "日本酒吧かぐら 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-7 2·3F"
+      }
+    },
+    "wagyu-sukiyaki-kiwami-ueno": {
+      "hash": "d84ea3a6cd91cad4",
+      "fields": {
+        "name": "WAGYU SUKIYAKI 极 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-7 1F"
+      }
+    },
+    "savor-the-matcha": {
+      "hash": "f01bd01ea502b634",
+      "fields": {
+        "name": "Savor the Matcha",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园16-25 UENO PARK STUDIO 1F"
+      }
+    },
+    "tutu-shokudo": {
+      "hash": "b7bcf97639e38510",
+      "fields": {
+        "name": "土土食堂",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷1-13-13 3F E"
+      }
+    },
+    "chachatei": {
+      "hash": "597ffbef0ee185b9",
+      "fields": {
+        "name": "茶茶亭",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-1-19 春日大厦 1F"
+      }
+    },
+    "mutsukari": {
+      "hash": "04f346af9681d5e7",
+      "fields": {
+        "name": "六雁",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-8-9 Oak大厦 5F"
+      }
+    },
+    "tokyo-monja-club-odashi-ueno": {
+      "hash": "9da8f8f96628efe1",
+      "fields": {
+        "name": "东京文字烧俱乐部 おだし上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-8-9 Oak大厦 4F"
+      }
+    },
+    "wang-dian-shan": {
+      "hash": "1f194790feb45e76",
+      "fields": {
+        "name": "望滇山",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-14 Ueno Gate 5F"
+      }
+    },
+    "kikuchi": {
+      "hash": "385215c2dd66dfa4",
+      "fields": {
+        "name": "きくち",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-12-2 龟田大厦 1F 101"
+      }
+    },
+    "yasukichi": {
+      "hash": "36948bcdfc7e20d0",
+      "fields": {
+        "name": "ヤスキチ",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-4-10 上野松田大厦 1-2F"
+      }
+    },
+    "matsui-saketen-bar-section": {
+      "hash": "558cb79e07b36f4d",
+      "fields": {
+        "name": "松井酒店 BAR SECTION",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-6-7"
+      }
+    },
+    "wa-cafe-yusoshi-chano-ma": {
+      "hash": "2bffa5d626ed84be",
+      "fields": {
+        "name": "和风咖啡馆 yusoshi chano-ma",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 丸井City上野 9F"
+      }
+    },
+    "sushi-sakaba-fuji": {
+      "hash": "9307e786172578e5",
+      "fields": {
+        "name": "鮨酒场富士",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-1 南大门上野站前大厦 B1F"
+      }
+    },
+    "kyu-iwasaki-tei-gardens-shop": {
+      "hash": "908f590942b5734c",
+      "fields": {
+        "name": "旧岩崎邸庭园小卖店",
+        "category": "咖啡店",
+        "area": "池之端",
+        "address": "东京都台东区池之端1-3-45"
+      }
+    },
+    "bifuripa-beef-republic": {
+      "hash": "53af1970167183fd",
+      "fields": {
+        "name": "ビフリパ BEEF REPUBLIC",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-6 ウィズ大厦 B1F"
+      }
+    },
+    "akakara-ueno-ekimae": {
+      "hash": "27bdb986253dc7ce",
+      "fields": {
+        "name": "赤から 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-13 东京堂大厦 B1F"
+      }
+    },
+    "koronagi-ueno": {
+      "hash": "2107893224b0f300",
+      "fields": {
+        "name": "呼炉凪来 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-2-4 FUNDES上野 6F"
+      }
+    },
+    "xi-yang-men-ueno": {
+      "hash": "6119d2764b3d2437",
+      "fields": {
+        "name": "喜羊门 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-12-1 上野Central 21大厦 5F"
+      }
+    },
+    "baskin-robbins-ueno-marui": {
+      "hash": "f032a6a501203c77",
+      "fields": {
+        "name": "芭斯罗缤冰淇淋 上野丸井店",
+        "category": "甜品・面包",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 上野丸井 B1F"
+      }
+    },
+    "sakaba-tanabota-2nd": {
+      "hash": "611e7312cfcfdc3c",
+      "fields": {
+        "name": "酒场たなぼた2nd",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-8-4 1F"
+      }
+    },
+    "chuanshu-maocai": {
+      "hash": "4fb84a31102eab61",
+      "fields": {
+        "name": "川蜀冒菜",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-21-10 长者大厦 2F"
+      }
+    },
+    "genki-sushi-x-uobei-ueno": {
+      "hash": "ee54eafa280de79b",
+      "fields": {
+        "name": "元气寿司×鱼米 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-13-14 Ueno Gate 3F"
+      }
+    },
+    "ts-tantan-ecute-ueno": {
+      "hash": "d7f1a26ee582ecf5",
+      "fields": {
+        "name": "T’s たんたん ecute上野店",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 B-01"
+      }
+    },
+    "tokyo-tonkotsu-base-ecute-ueno": {
+      "hash": "7433d02761f1cb48",
+      "fields": {
+        "name": "TOKYO豚骨BASE ecute上野店",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 C-03区"
+      }
+    },
+    "oniyanma-ecute-ueno": {
+      "hash": "5f0c94568bd29641",
+      "fields": {
+        "name": "おにやんま ecute上野店",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR上野站 ecute上野 C区02"
+      }
+    },
+    "taishu-sakaba-riki-x-riki": {
+      "hash": "26719f0e7337dd7b",
+      "fields": {
+        "name": "大众酒场 力×力",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-5"
+      }
+    },
+    "tokiwa-shokudo": {
+      "hash": "e751970dcbf63a0f",
+      "fields": {
+        "name": "ときわ食堂",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-1-2"
+      }
+    },
+    "kfc-okachimachi-minamiguchi": {
+      "hash": "1219ba8c2811dae4",
+      "fields": {
+        "name": "肯德基 御徒町南口店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-3"
+      }
+    },
+    "kikime": {
+      "hash": "d9db713ba3c1e5e3",
+      "fields": {
+        "name": "KIKIME",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-2-7"
+      }
+    },
+    "tonkatsu-shinjuku-saboten": {
+      "hash": "c421178d996eaba8",
+      "fields": {
+        "name": "炸猪排 新宿さぼてん",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-26-3 1-2F"
+      }
+    },
+    "matsuzaki-coffee": {
+      "hash": "2a381c0486af3d4b",
+      "fields": {
+        "name": "松崎咖啡",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-2-1 エクセレント大厦 1F"
+      }
+    },
+    "terrace": {
+      "hash": "68e91cd9b2a339c9",
+      "fields": {
+        "name": "テラス",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-17"
+      }
+    },
+    "horumon-stadium-uguisudani": {
+      "hash": "0b68a721f1a67956",
+      "fields": {
+        "name": "ほるもんスタジアム 莺谷店",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-5-13 深泽大厦 1F"
+      }
+    },
+    "39-sakaba": {
+      "hash": "b1c2337f58f86ac7",
+      "fields": {
+        "name": "39酒场",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-1-3 仙家大厦 B2F"
+      }
+    },
+    "mcdonalds-inaricho-ekimae": {
+      "hash": "11ef3add864247f9",
+      "fields": {
+        "name": "麦当劳 稻荷町站前店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-33-11 1-2F"
+      }
+    },
+    "restaurant-kagomiya": {
+      "hash": "d11e48ce4daae7b3",
+      "fields": {
+        "name": "香味屋西餐厅",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-18-18"
+      }
+    },
+    "shokudo-bond-sushi-shokudo": {
+      "hash": "64bd6417cde8ff62",
+      "fields": {
+        "name": "食堂ボンド sushi shokudo",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-17-8 中银第二东上野マンシオン 1F 3号室"
+      }
+    },
+    "hakata-kushiyaki-kameya": {
+      "hash": "415836590820e4b4",
+      "fields": {
+        "name": "博多串烧 かめや",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-2-3 今井大厦 1F"
+      }
+    },
+    "sumibiyaki-torinao": {
+      "hash": "4ffcf9d856361153",
+      "fields": {
+        "name": "炭火烧 鸡奈绪",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-5-5"
+      }
+    },
+    "ueno-green-salon": {
+      "hash": "4b07ba08f455faed",
+      "fields": {
+        "name": "上野Green Salon",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园7-47"
+      }
+    },
+    "junmaishu-senmon-suisui": {
+      "hash": "eb07e853e6aba5eb",
+      "fields": {
+        "name": "纯米酒专门 粹醉",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-35-9 アドレ上野 1F"
+      }
+    },
+    "thai-village": {
+      "hash": "0ba9fb679a399e2d",
+      "fields": {
+        "name": "タイヴィレッジ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-1-6 御徒町グリーンハイツ B1F B102号室"
+      }
+    },
+    "hanryu-men": {
+      "hash": "b637382a4a3f244d",
+      "fields": {
+        "name": "韩流面",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-4-5 エクセル上野3号馆 1F右侧"
+      }
+    },
+    "torisanwa": {
+      "hash": "af060194a8eee725",
+      "fields": {
+        "name": "鸡三和",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 F03"
+      }
+    },
+    "quignon-ueno": {
+      "hash": "722988ddb56462bf",
+      "fields": {
+        "name": "Quignon 上野店",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野内 F09a"
+      }
+    },
+    "tonkatsu-maisen-ecute-ueno": {
+      "hash": "51390fd641e959c6",
+      "fields": {
+        "name": "炸猪排 まい泉 ecute上野店",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 F08"
+      }
+    },
+    "the-standard-bakers-ecute-ueno": {
+      "hash": "5f03427eaeef3414",
+      "fields": {
+        "name": "THE STANDARD BAKERS ecute上野店",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR上野站内 ecute上野 F09e"
+      }
+    },
+    "tsukada-nojo-obento-deli-ecute-ueno": {
+      "hash": "8052de67ac98e3b6",
+      "fields": {
+        "name": "塚田农场OBENTO&DELI ecute上野店",
+        "category": "餐饮",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR东日本上野站内 3F ecute上野 F07"
+      }
+    },
+    "zopf-ecute-ueno": {
+      "hash": "5e016b2a3e236ed7",
+      "fields": {
+        "name": "Zopf ecute上野店",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 F09c"
+      }
+    },
+    "tonkatsu-yamabe-ueno": {
+      "hash": "227268041b7e61ca",
+      "fields": {
+        "name": "炸猪排山家 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-1 吉田大厦 1-2F"
+      }
+    },
+    "shinanoji-uguisudani": {
+      "hash": "63408532bddc124b",
+      "fields": {
+        "name": "信浓路 莺谷店",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-7-4 1F"
+      }
+    },
+    "shusai-dining-kuruton": {
+      "hash": "9a80bbad26097903",
+      "fields": {
+        "name": "酒菜Dining くるとん",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-21-7 福井大厦 1F"
+      }
+    },
+    "gyoza-yatai": {
+      "hash": "3ecd6fd885492d8f",
+      "fields": {
+        "name": "饺子屋台",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-4-19 第一佐藤大厦"
+      }
+    },
+    "kokuichimen": {
+      "hash": "c3b22966e6b16ae0",
+      "fields": {
+        "name": "国壹面",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-1 河田大厦 1-2F"
+      }
+    },
+    "asian-dining-manmaru-honten": {
+      "hash": "3b421a2b83ae080c",
+      "fields": {
+        "name": "亚洲餐厅 まんまる(满まる)本店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-16-7 D・B上野II大厦 5F"
+      }
+    },
+    "qianzhuang-guizhou-beef-lamb-rice-noodles-ueno": {
+      "hash": "e334851a0aa2489b",
+      "fields": {
+        "name": "黔庄贵州牛羊粉 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-1-10 第2中村大厦 1-2F"
+      }
+    },
+    "toriaezu-yamakyu": {
+      "hash": "c5390aac7c71c979",
+      "fields": {
+        "name": "とりあえず 山久",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-29-15 上野永谷Town Plaza 104"
+      }
+    },
+    "sumibi-yakiniku-enoaru-machi-ueno": {
+      "hash": "cf3caaf181ec45cf",
+      "fields": {
+        "name": "炭火烤肉 絵のある街 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-13-9 新都乃田大厦 5F"
+      }
+    },
+    "monja-iroha": {
+      "hash": "40bc79c8ec87afe4",
+      "fields": {
+        "name": "文字烧 彩羽",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-3-21 1F"
+      }
+    },
+    "yakiniku-reimen-tecchan-ueno": {
+      "hash": "0ee11fd7761f013c",
+      "fields": {
+        "name": "烤肉 冷面 てっちゃん 上野",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-2-3 コロンビア大厦 1F"
+      }
+    },
+    "allways-cafecito-roasters": {
+      "hash": "ed54af8e13c3fe2f",
+      "fields": {
+        "name": "Allways Cafecito Roasters",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-4-3 メゾン クラ 1F"
+      }
+    },
+    "mcdonalds-naka-okachimachi": {
+      "hash": "c8249ddb1709b776",
+      "fields": {
+        "name": "麦当劳 仲御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-33-1 クロスポイント御徒町 1F"
+      }
+    },
+    "torikizoku-uguisudani": {
+      "hash": "d916a65debced4d4",
+      "fields": {
+        "name": "鸟贵族 莺谷店",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-1-16 银星大厦 2F"
+      }
+    },
+    "isokawa-ramen": {
+      "hash": "0a675c7d0f873ec1",
+      "fields": {
+        "name": "矶川拉面",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-1-10 1-2F"
+      }
+    },
+    "ikedaya": {
+      "hash": "762025df985fdc82",
+      "fields": {
+        "name": "池田屋",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-19-7 吉池酒店 B1F"
+      }
+    },
+    "goo-food-hall": {
+      "hash": "426cf80654e55b6a",
+      "fields": {
+        "name": "GOO FOOD HALL",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 上野丸井 9F"
+      }
+    },
+    "nakaya": {
+      "hash": "31d5e374d809593e",
+      "fields": {
+        "name": "なかや",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸5-13-18"
+      }
+    },
+    "ueno-shokudoraku": {
+      "hash": "5a02328b2dfb11d1",
+      "fields": {
+        "name": "上野 食道乐",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-12-12 1-2F"
+      }
+    },
+    "kissa-van-dyck": {
+      "hash": "a21126faa6e62a2e",
+      "fields": {
+        "name": "咖啡馆 ヴァンダイク",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-21-22 南部大厦 2F"
+      }
+    },
+    "toko-gyozaken": {
+      "hash": "15db89a22402793f",
+      "fields": {
+        "name": "东兴饺子轩",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-5-10 ダイアパレス御徒町第3 1F 101号室"
+      }
+    },
+    "ramen-nagayama": {
+      "hash": "9c064a8d7b9de5c5",
+      "fields": {
+        "name": "拉面 长山",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-3-21"
+      }
+    },
+    "kaisen-hamayaki-kemuri": {
+      "hash": "f331b361a802538f",
+      "fields": {
+        "name": "海鲜滨烧 烟",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-8 阿美横中心大厦 1F 53号"
+      }
+    },
+    "torimonogatari-ueno": {
+      "hash": "ea84177bbcbbe4a3",
+      "fields": {
+        "name": "鸟物语 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-11 三真大厦 4F"
+      }
+    },
+    "toromasa-ueno": {
+      "hash": "8dd29fa99a85a03d",
+      "fields": {
+        "name": "トロ政 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-14-9 志んせい大厦 1-4F"
+      }
+    },
+    "izakaya-kushiro-annex": {
+      "hash": "cc9064a9c866c3be",
+      "fields": {
+        "name": "居酒屋 钏路 别馆",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-21 グランカスタマ上野店新馆 1F"
+      }
+    },
+    "hokkaido-maruha-sakaba-okachimachi-minamiguchi": {
+      "hash": "2acdeabeb8ec8a25",
+      "fields": {
+        "name": "北海道 マルハ酒场 御徒町 南口店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-3 JR御徒町站高架下"
+      }
+    },
+    "kinkakaku": {
+      "hash": "3c5e1ea553300504",
+      "fields": {
+        "name": "金华阁",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野2-21-2 宝木大厦 1F"
+      }
+    },
+    "izakaya-kansuke": {
+      "hash": "8bdafc92080d63ea",
+      "fields": {
+        "name": "居酒屋 勘助",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野2-11-9 桂升上野大厦 1F"
+      }
+    },
+    "ikkenme-sakaba-okachimachi-ameyoko": {
+      "hash": "35297fb30837c658",
+      "fields": {
+        "name": "一轩目酒场 御徒町阿美横店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野4-1-11 1-2F"
+      }
+    },
+    "hasegawa-kotaro": {
+      "hash": "debf3a65054bd883",
+      "fields": {
+        "name": "长谷川 幸太郎",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-2-11 色川庄 1F"
+      }
+    },
+    "ramen-hayashida-ueno-okachimachi": {
+      "hash": "9e8b8ce902c88882",
+      "fields": {
+        "name": "拉面 はやし田 上野御徒町店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-2 ツルヤ大厦 1-3F"
+      }
+    },
+    "tokyo-butchers": {
+      "hash": "7bd73c81abf53e1c",
+      "fields": {
+        "name": "东京ブッチャーズ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-9"
+      }
+    },
+    "egg-baby-cafe": {
+      "hash": "c81f3811c02da016",
+      "fields": {
+        "name": "egg baby cafe",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-9"
+      }
+    },
+    "yakitori-torisho-honten": {
+      "hash": "bf8ceaa2aff9a24b",
+      "fields": {
+        "name": "烤鸡串 鸟笑 总店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-18-3 上野アンユ大厦 1F"
+      }
+    },
+    "torippies-fastfood-shop": {
+      "hash": "09a888c31febf69f",
+      "fields": {
+        "name": "Torippie's-FastFood Shop-",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-25-1 新井大厦 1F"
+      }
+    },
+    "shitamachi-yakisoba-ginchan": {
+      "hash": "b9e98af1c15a4ccf",
+      "fields": {
+        "name": "下町炒面 银ちゃん",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-28-7 1F"
+      }
+    },
+    "nihonbashi-beniton-okachimachi-minamiguchi": {
+      "hash": "1469d19488f21c22",
+      "fields": {
+        "name": "日本桥 红とん 御徒町南口店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-3"
+      }
+    },
+    "coffee-ya": {
+      "hash": "f678b043bc26bdeb",
+      "fields": {
+        "name": "咖啡家",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-10-2 第5政木大厦 1F"
+      }
+    },
+    "marui": {
+      "hash": "d2c51d574bffa763",
+      "fields": {
+        "name": "满るい",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷2-3-4"
+      }
+    },
+    "kura-sushi-okachimachi": {
+      "hash": "95140af181f9f896",
+      "fields": {
+        "name": "藏寿司 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-33-1 クロスポイント 2F"
+      }
+    },
+    "manpuku": {
+      "hash": "19ec88810c275a66",
+      "fields": {
+        "name": "万福",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-1-5"
+      }
+    },
+    "yofukashi-shokudo-suzuki": {
+      "hash": "597086e8344bcbd1",
+      "fields": {
+        "name": "夜ふかし食堂 すず㐂。",
+        "category": "餐饮",
+        "area": "池之端",
+        "address": "东京都台东区池之端2-5-28 1F"
+      }
+    },
+    "hiyoshiya": {
+      "hash": "e1cc42960179e4f3",
+      "fields": {
+        "name": "日吉屋",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-28-6 五番大厦 1-2F"
+      }
+    },
+    "matsuya-ueno": {
+      "hash": "5c18ee828a383738",
+      "fields": {
+        "name": "松屋 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-5 石井大厦 1-2F"
+      }
+    },
+    "minobo": {
+      "hash": "7000a2f0d3a09603",
+      "fields": {
+        "name": "みの房",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-3-9 1F"
+      }
+    },
+    "tempura-miya-ekimae": {
+      "hash": "328c529c86432ba6",
+      "fields": {
+        "name": "天妇罗宫 站前店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-14-7 冈埜荣泉大厦 1F"
+      }
+    },
+    "venom": {
+      "hash": "859126bf4bf3e927",
+      "fields": {
+        "name": "ベノム",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野1-7-7 プチモンド上野 1F"
+      }
+    },
+    "hidakaya-ueno": {
+      "hash": "dfdf1e246235b0fe",
+      "fields": {
+        "name": "日高屋 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-4 五味大厦 1F"
+      }
+    },
+    "osore-iriya-no-yappari-yakiton": {
+      "hash": "b84728d8a8573d21",
+      "fields": {
+        "name": "おそれ入谷のやっぱりやきとん",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷2-3-4 1・2F"
+      }
+    },
+    "my-curry-shokudo-ueno": {
+      "hash": "801a520f32a94e32",
+      "fields": {
+        "name": "マイカリー食堂 上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-4-7 VORT上野 1F"
+      }
+    },
+    "sumi": {
+      "hash": "b717dcbe9088847e",
+      "fields": {
+        "name": "澄",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-25-2 澄大厦 1F"
+      }
+    },
+    "hanabusa-sushi-okachimachi": {
+      "hash": "065a773cb417b707",
+      "fields": {
+        "name": "英鮨 御徒町店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-2-11"
+      }
+    },
+    "jibundoki-umeko-no-ie-ueno-ekimae": {
+      "hash": "2d625a7faec3d62a",
+      "fields": {
+        "name": "じぶんどき ウメ子の家 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-10-5 世界大厦 3・4・5F"
+      }
+    },
+    "sunao-asian-dining-indian-nepali-restaurant": {
+      "hash": "a72c1642a452b33d",
+      "fields": {
+        "name": "SUNAO ASIAN DINING（印度・尼泊尔餐厅）",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-28-4 上野スカイハイツ 102"
+      }
+    },
+    "izakaya-hatcho": {
+      "hash": "d411af4cc22e5666",
+      "fields": {
+        "name": "居酒屋 八丁",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-15-16 石冢大厦 1F"
+      }
+    },
+    "panga": {
+      "hash": "846d5b2c3d78551c",
+      "fields": {
+        "name": "班家（ぱんが）",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-27-9 德山大厦 1-2F"
+      }
+    },
+    "warakuan": {
+      "hash": "02a118f94d533873",
+      "fields": {
+        "name": "和乐庵",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-32-7 第二宫地大厦 1F"
+      }
+    },
+    "osaka-ohsho-okachimachi-ekimae": {
+      "hash": "2b24024df79e82df",
+      "fields": {
+        "name": "大阪王将 御徒町站前店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-26-8 ロイヤル大厦 1-3F"
+      }
+    },
+    "shabuki-okachimachi": {
+      "hash": "c5f9e0e3175ff32a",
+      "fields": {
+        "name": "しゃぶ辉 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-27-12 御徒町吉池本店大厦 8F"
+      }
+    },
+    "bibibi-shokudo": {
+      "hash": "93f8031fb83800d2",
+      "fields": {
+        "name": "びびび食堂",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-10-1 松冈大厦 1・2F"
+      }
+    },
+    "kappo-kigi": {
+      "hash": "7248f0f0e29cb369",
+      "fields": {
+        "name": "割烹 树树",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-12-16 小岛大厦 1F"
+      }
+    },
+    "hideaway-cafe-1-point": {
+      "hash": "53573bb7f3ca71ba",
+      "fields": {
+        "name": "隐居咖啡馆 1-Point",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷1-6-13 101"
+      }
+    },
+    "togakushi-seifun": {
+      "hash": "90022b7cac06e4a4",
+      "fields": {
+        "name": "户隐制粉",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-15"
+      }
+    },
+    "maguro-ichiba-ueno-ameyoko": {
+      "hash": "fc02cb7efa43909e",
+      "fields": {
+        "name": "金枪鱼市场 上野阿美横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-1 JR高架下"
+      }
+    },
+    "nonki": {
+      "hash": "2bce7b02040dfc7d",
+      "fields": {
+        "name": "吞喜",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-11-1"
+      }
+    },
+    "national-museum-of-nature-and-science-kujira-cafe": {
+      "hash": "4b09149c8407d999",
+      "fields": {
+        "name": "科学博物馆 鲸鱼咖啡馆",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园7-20 国立科学博物馆 B1F"
+      }
+    },
+    "shizuoka-bar-marumaru": {
+      "hash": "10da205b96c47cd9",
+      "fields": {
+        "name": "静冈 バール 丸丸",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-8-6 朝日大厦11号馆 1F"
+      }
+    },
+    "otooto-ueno-bamboo-garden": {
+      "hash": "f8ec54b4d462247d",
+      "fields": {
+        "name": "音音 上野Bamboo Garden店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-52 上野东宝大厦 2F"
+      }
+    },
+    "gong-cha-ecute-ueno": {
+      "hash": "ba6d7e0a764f42e1",
+      "fields": {
+        "name": "贡茶 ecute上野店",
+        "category": "咖啡店",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR东日本上野站 3F"
+      }
+    },
+    "gyukatsu-motomura-ueno-no-mori-sakura-terrace": {
+      "hash": "774b5a68e356a54b",
+      "fields": {
+        "name": "牛かつもと村 上野之森樱花露台",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-54"
+      }
+    },
+    "delifrance-keisei-ueno": {
+      "hash": "53e3292ed2ce7c89",
+      "fields": {
+        "name": "Délifrance 京成上野店",
+        "category": "甜品・面包",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-60 京成上野站内"
+      }
+    },
+    "yang-guo-fu-malatang-ueno-ekimae": {
+      "hash": "397856a7c138603b",
+      "fields": {
+        "name": "杨国福麻辣烫 上野站前店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-7-13 THE PARK 1-5F"
+      }
+    },
+    "okinawa-dining-nagomi": {
+      "hash": "5bf9d85a49ccc4c6",
+      "fields": {
+        "name": "冲绳餐厅 和海 NAGOMI",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-20-8 第3津田屋大厦 1F"
+      }
+    },
+    "jidoriya-goku-ueno": {
+      "hash": "b003d22531fa614a",
+      "fields": {
+        "name": "地鸡屋 ごくう 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-4-8 三得利会馆大厦 1F"
+      }
+    },
+    "tokori-ueno-bamboo-garden": {
+      "hash": "c92c2146f9590f4c",
+      "fields": {
+        "name": "土古里 上野Bamboo Garden店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-52 上野东宝大厦 3F"
+      }
+    },
+    "se-coffee": {
+      "hash": "8324a5dadbf3e6fd",
+      "fields": {
+        "name": "SE coffee",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-20-2 BROOKHOUSE 101"
+      }
+    },
+    "thai-restaurant-im-aroi": {
+      "hash": "90dacd1f74fa47f6",
+      "fields": {
+        "name": "泰国餐厅 イムアロイ",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-3-9 第一カンカン大厦 2F"
+      }
+    },
+    "venus-south-indian-dining": {
+      "hash": "15e7d9cc7234ae28",
+      "fields": {
+        "name": "VENU’S SOUTH INDIAN DINING",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-8-9 マガザン御徒町II 1-2F"
+      }
+    },
+    "ramen-tenjinshita-daiki": {
+      "hash": "066e8a87a363b22a",
+      "fields": {
+        "name": "拉面・天神下 大喜",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野2-30-9 VIEW KITAUENO 1B"
+      }
+    },
+    "longtangkou": {
+      "hash": "1838d25551c65738",
+      "fields": {
+        "name": "弄堂口",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-16-4 1F A"
+      }
+    },
+    "saikyo-yakiniku-kasumi": {
+      "hash": "89c94dcfae1b14f2",
+      "fields": {
+        "name": "最强烤肉 カスミ",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-8-4 川岛大厦 1F"
+      }
+    },
+    "haeundae": {
+      "hash": "5c7ec21ab697d17e",
+      "fields": {
+        "name": "海云台",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-15-4"
+      }
+    },
+    "aburasoba-manrikiya": {
+      "hash": "71670252746a0257",
+      "fields": {
+        "name": "油拌面 万人力",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-24-2"
+      }
+    },
+    "brochette-namioka": {
+      "hash": "916f32f21beb1281",
+      "fields": {
+        "name": "brochette Namioka",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野2-28-9"
+      }
+    },
+    "tonkatsu-kitsunefuku": {
+      "hash": "976f183dd330e1fc",
+      "fields": {
+        "name": "炸猪排 狐福",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-4-3 The Parkhouse上野 102室"
+      }
+    },
+    "heisei-fukujun": {
+      "hash": "04b96472cf440c30",
+      "fields": {
+        "name": "平成福顺",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-10-7 阿美横广场 A栋11号"
+      }
+    },
+    "shubo-latin": {
+      "hash": "3b74cf7e4ea56172",
+      "fields": {
+        "name": "酒房 ラテン",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-11-2 紫光大厦 B1F"
+      }
+    },
+    "coffee-bonnard": {
+      "hash": "74f22a81a907f3e4",
+      "fields": {
+        "name": "咖啡处 ボナール",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-18-11 山光堂大厦 1F・2F"
+      }
+    },
+    "starbucks-coffee-ueno-onshi-park": {
+      "hash": "d643ff56063f6097",
+      "fields": {
+        "name": "星巴克咖啡 上野恩赐公园店",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园8-22"
+      }
+    },
+    "kimagure-sakaba": {
+      "hash": "41a145c79703cadf",
+      "fields": {
+        "name": "随性酒场",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-10-7 ラコルタ上野 1F"
+      }
+    },
+    "sanjiu-chufang-okachimachi": {
+      "hash": "cde64efc032005dc",
+      "fields": {
+        "name": "三九厨房 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-27-17 1F"
+      }
+    },
+    "good-spoon-cheese-sweets-cheese-brunch-ecute-ueno": {
+      "hash": "d5f9d1b3bfaa406b",
+      "fields": {
+        "name": "good spoon Cheese Sweets&Cheese Brunch ecute上野店",
+        "category": "咖啡店",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 2F 2-3区"
+      }
+    },
+    "torihama": {
+      "hash": "fcaf5d924d242f8b",
+      "fields": {
+        "name": "とり滨",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-17-3 マエゲン大厦 1F"
+      }
+    },
+    "tsukishima-monja-don-ueno": {
+      "hash": "eb8f76c7b686b3b4",
+      "fields": {
+        "name": "月岛文字烧 どんっ 上野店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-4-19 1F"
+      }
+    },
+    "matsuyama-sushi": {
+      "hash": "9e8d8e0211471480",
+      "fields": {
+        "name": "松山寿司",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-20-2"
+      }
+    },
+    "sugiura-bakery": {
+      "hash": "6f7d252f918eca94",
+      "fields": {
+        "name": "スギウラ面包店",
+        "category": "甜品・面包",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-1-9"
+      }
+    },
+    "xiao-zai-yang": {
+      "hash": "cdc440d22ce3637a",
+      "fields": {
+        "name": "小仔羊",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-5-9 三州屋大厦 B1F"
+      }
+    },
+    "beniton-ueno-okachimachi": {
+      "hash": "77fdfa608ad7328c",
+      "fields": {
+        "name": "红とん 上野御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-2-5 1F"
+      }
+    },
+    "longfu-new-chinese": {
+      "hash": "08a629e9385a6ba7",
+      "fields": {
+        "name": "龙福新中华",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷2-5-11 MHK第一大厦 1F"
+      }
+    },
+    "kyo-no-gohobi": {
+      "hash": "6112cd701a17a718",
+      "fields": {
+        "name": "今日のご褒美",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-7-2 中や大厦 101室"
+      }
+    },
+    "yu-xiao-yu-fresh-soup-wok-stir-fry": {
+      "hash": "203a74574d72fe33",
+      "fields": {
+        "name": "渝小渝·鲜汤·强火炒菜",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-5 Dreamsミトミ大厦 9F"
+      }
+    },
+    "yakiniku-tamura-nakacho-dori": {
+      "hash": "5cfcf19a8ed6b325",
+      "fields": {
+        "name": "烤肉たむら 仲町通店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-8-4 日荣大厦 1F A室"
+      }
+    },
+    "the-world-end-irish-pub": {
+      "hash": "c098c9271ab637a6",
+      "fields": {
+        "name": "The World End-Irish Pub-",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-14-7 TSU大厦 2F"
+      }
+    },
+    "yakiniku-house-chingu-friend": {
+      "hash": "59cc71464b35c6ab",
+      "fields": {
+        "name": "烤肉House チング(友达)Friend",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野6-10-6 1F"
+      }
+    },
+    "horaikaku": {
+      "hash": "3b6f38077a591d23",
+      "fields": {
+        "name": "蓬莱阁",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-14-29 4F"
+      }
+    },
+    "rebon": {
+      "hash": "5d92d4d9258bdc1d",
+      "fields": {
+        "name": "rebon",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷2-17-11 快哉汤"
+      }
+    },
+    "teuchi-udon-ieyasu": {
+      "hash": "7ebee387dba3bc46",
+      "fields": {
+        "name": "手打乌冬 家康",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-23-2 川田大厦 1F"
+      }
+    },
+    "yanagi-chaya-ueno": {
+      "hash": "61934b2c1e1bea73",
+      "fields": {
+        "name": "やなぎ茶屋 上野",
+        "category": "咖啡店",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 检票口外 2F 2-2区"
+      }
+    },
+    "chinese-restaurant-kaho": {
+      "hash": "46042c73d8a62c61",
+      "fields": {
+        "name": "中华料理 华宝",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-18-24 池田大厦 1F"
+      }
+    },
+    "feng-wei": {
+      "hash": "9739bb2f0af704c5",
+      "fields": {
+        "name": "锋味",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-8 阿美横中心大厦 1F 46-A"
+      }
+    },
+    "dining-bar-saru": {
+      "hash": "8fda965c834bd922",
+      "fields": {
+        "name": "餐吧 SARU",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-9-2 すずめ大厦 1F"
+      }
+    },
+    "rin": {
+      "hash": "06d0ae8a3426f60b",
+      "fields": {
+        "name": "りん",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸4-2-2 パラシオ竹内 1F"
+      }
+    },
+    "horaien": {
+      "hash": "088b8445597036b2",
+      "fields": {
+        "name": "凤来苑",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷2-11-6 1-2F"
+      }
+    },
+    "hanakagura-panda-yaki": {
+      "hash": "c7212bbae35a4c6b",
+      "fields": {
+        "name": "花神乐熊猫烧",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR上野站检票口内 ecute上野 3F おやつパークE-04a"
+      }
+    },
+    "sushi-hyakumangoku": {
+      "hash": "a46b3055b34ab1de",
+      "fields": {
+        "name": "鮨 百万石",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-11-5 江波户大厦 1F"
+      }
+    },
+    "tonpei": {
+      "hash": "eeca1645a4c3fa20",
+      "fields": {
+        "name": "とん平",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-2-20"
+      }
+    },
+    "hotei": {
+      "hash": "b9a6cb1ec115a33b",
+      "fields": {
+        "name": "ほてい",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷1-8-20 スギヤマ大厦"
+      }
+    },
+    "menko-ushio-ueno-seimenjo": {
+      "hash": "29474a01f29537fe",
+      "fields": {
+        "name": "面巧潮 上野制面所",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-22-2 クレアツィオーネ上野 1F"
+      }
+    },
+    "chao-min-xuan": {
+      "hash": "df4abc9c870973a6",
+      "fields": {
+        "name": "潮闽轩",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-3-2 ピナクルプロパティーズ上野站前大厦 8F"
+      }
+    },
+    "sumibi-yakiniku-kuishinbo": {
+      "hash": "865af6e80987fff9",
+      "fields": {
+        "name": "炭火烤肉 食いしんぼう",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-19-1 梁川大厦 1-2F"
+      }
+    },
+    "washoku-arie": {
+      "hash": "f449869530b6f73f",
+      "fields": {
+        "name": "和食 ありえ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-5-6 1F"
+      }
+    },
+    "yakiniku-saicha": {
+      "hash": "d2e647130da322e2",
+      "fields": {
+        "name": "烧肉 菜茶",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-2-8 1F"
+      }
+    },
+    "niki-taco": {
+      "hash": "f4c62f86b1c348cc",
+      "fields": {
+        "name": "niki taco",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-18-7 ラヴィエント东上野 1F"
+      }
+    },
+    "izakaya-sakaeya": {
+      "hash": "36df19b800d18703",
+      "fields": {
+        "name": "居酒屋 さかえや",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷1-13-10 下谷岩濑大厦 1F"
+      }
+    },
+    "toranoko": {
+      "hash": "f33ce171b4d1bb40",
+      "fields": {
+        "name": "虎之子",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-20-9 古塚大厦 1-2F"
+      }
+    },
+    "bar-chianti-pop": {
+      "hash": "7877838611868535",
+      "fields": {
+        "name": "BAR CHIANTI POP",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-2 桥本大厦 2F"
+      }
+    },
+    "mihashi": {
+      "hash": "56b2ce91e47ddaf1",
+      "fields": {
+        "name": "みはし",
+        "category": "甜品・面包",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-7 1-5F"
+      }
+    },
+    "iro-coffee": {
+      "hash": "1c05f7b146b5d592",
+      "fields": {
+        "name": "iRO coffee",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-11-4 三源大厦 1F"
+      }
+    },
+    "coffee-kan-tosei-hotel-cocone-ueno-okachimachi": {
+      "hash": "7868f380426a979c",
+      "fields": {
+        "name": "珈琲馆 Tosei Hotel Cocone上野御徒町店",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野3-23-9 Tosei酒店 1F"
+      }
+    },
+    "kankeri": {
+      "hash": "bfebf7e73f46d49d",
+      "fields": {
+        "name": "かんけり",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-10-7 Mitsubayashi Court Ueno I"
+      }
+    },
+    "tokyo-sandwich-club": {
+      "hash": "d4a85dd3673995e3",
+      "fields": {
+        "name": "TOKYO SANDWICH CLUB",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野6-18-19 フラットサクライ 101室"
+      }
+    },
+    "yoshoku-kitchen-r": {
+      "hash": "2b8f6434ae76708a",
+      "fields": {
+        "name": "洋食 キッチンR",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野1-14-5 メゾンドール入谷 1F"
+      }
+    },
+    "sobayoshi": {
+      "hash": "75f979cf3754ac85",
+      "fields": {
+        "name": "荞麦义",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野2-2-4 グリーンコーポYK 1F"
+      }
+    },
+    "kyobashi-sembikiya-atre-ueno": {
+      "hash": "2940c6966c9a26c3",
+      "fields": {
+        "name": "京桥千疋屋 atré上野店",
+        "category": "咖啡店",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 atré上野WEST 1F"
+      }
+    },
+    "yanaka-coffee-ueno-marui": {
+      "hash": "f33daeaae57d118a",
+      "fields": {
+        "name": "やなか珈琲 上野丸井店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 丸井上野店 1F 146区"
+      }
+    },
+    "sao-dou-hua-ueno": {
+      "hash": "e88ae3cb86541b17",
+      "fields": {
+        "name": "骚豆花 上野店",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 2F"
+      }
+    },
+    "steak-rice-center-beef-okachimachi": {
+      "hash": "f9c2386468ad9071",
+      "fields": {
+        "name": "牛排饭专门店 Center Beef 御徒町",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野6-4-4 TK-1-70"
+      }
+    },
+    "fresh-pasta-ecco-ecco-iriya": {
+      "hash": "f18deda8bd85e4fb",
+      "fields": {
+        "name": "生意面店 エッコ・エッコ 入谷店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野2-32-8 吉川大厦 1F"
+      }
+    },
+    "komedas-coffee-ueno-hirokoji": {
+      "hash": "46bd5f28e2191974",
+      "fields": {
+        "name": "客美多咖啡 上野广小路店",
+        "category": "咖啡店",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-6-12 上野东洋大厦 2F"
+      }
+    },
+    "shengxingshun-iron-pot-stew": {
+      "hash": "e87bbe99d5e36f1d",
+      "fields": {
+        "name": "盛兴顺铁锅炖",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-5 C-road大厦 7F"
+      }
+    },
+    "yuyuan-tangshui-yexi-jiuguan": {
+      "hash": "8db2bbf97b809fdc",
+      "fields": {
+        "name": "芋圆糖水・夜喜酒馆",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-8 三浦大厦 2F"
+      }
+    },
+    "la-petit-coffee": {
+      "hash": "0ba41e4732cca8c3",
+      "fields": {
+        "name": "La petit coffee",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-1-1"
+      }
+    },
+    "halima-kebab-biryani": {
+      "hash": "9174686422b5871c",
+      "fields": {
+        "name": "HALIMA KEBAB BIRYANI",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-36-7 上野M大厦 1F"
+      }
+    },
+    "vento": {
+      "hash": "ee24dc310f48c64c",
+      "fields": {
+        "name": "Vento",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-1-13 小林大厦 1F"
+      }
+    },
+    "toritoto-okachimachi-main-store": {
+      "hash": "b169231160ff2568",
+      "fields": {
+        "name": "鸟とと 御徒町总本店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-1-6"
+      }
+    },
+    "cuban-sandwich-deli-ahinama": {
+      "hash": "1121067ae67ea16d",
+      "fields": {
+        "name": "Cuban Sandwich & Deli AHINAMA",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-23-5 新井大厦 1F北室"
+      }
+    },
+    "osaka-kushikatsu-hanzuma": {
+      "hash": "b691c416eb04e3f0",
+      "fields": {
+        "name": "大阪炸串 半妻",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-13-9 原田大厦 1F"
+      }
+    },
+    "nabaya": {
+      "hash": "d51f9198a881114d",
+      "fields": {
+        "name": "なばや",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都台东区上野1-6-2 原田大厦 1F"
+      }
+    },
+    "ryu-gin": {
+      "hash": "a90af2865948ae35",
+      "fields": {
+        "name": "龙―吟",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-6-5 根岸大厦 1F"
+      }
+    },
+    "bijo-hanten": {
+      "hash": "7582fbc5104ed4bc",
+      "fields": {
+        "name": "美叙饭店",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-5-13 桝菊水大厦"
+      }
+    },
+    "ichi-ni-san": {
+      "hash": "b40a24fceb10bde1",
+      "fields": {
+        "name": "Ichi Ni San",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-2-3 富士大厦 1F"
+      }
+    },
+    "saint-marc-cafe-okachimachi-minamiguchi": {
+      "hash": "dce786f665e6c7f8",
+      "fields": {
+        "name": "Saint Marc Cafe 御徒町南口店",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-27-3"
+      }
+    },
+    "ueno-500bar": {
+      "hash": "c6957083b86ead29",
+      "fields": {
+        "name": "上野500Bar",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-9-15 ミハシ大厦 B1F"
+      }
+    },
+    "yoshoku-goedon": {
+      "hash": "b9499789eb626a6f",
+      "fields": {
+        "name": "洋食ごえどん",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-7-18 エルアルカサル莺谷 103"
+      }
+    },
+    "godaime-wagyu-tokyo-ueno-ekimae": {
+      "hash": "d56fb5dbe40636a2",
+      "fields": {
+        "name": "五代目和牛东京 上野站前店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-16-7 D・B上野II 5F"
+      }
+    },
+    "nagahama-yatai-yamachan-ueno": {
+      "hash": "d2da19cc75c78215",
+      "fields": {
+        "name": "长滨屋台 やまちゃん 上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野1-4-2 林大厦 1F"
+      }
+    },
+    "malatang-okachimachi": {
+      "hash": "6c042cbe6fdbe987",
+      "fields": {
+        "name": "麻辣堂 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-25-5 ラシクラスINFINA御徒町 1F"
+      }
+    },
+    "okomesan": {
+      "hash": "5e3bdc6c2eccdc51",
+      "fields": {
+        "name": "おこめさん",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-24-1 河野大厦 1F"
+      }
+    },
+    "wako-sakaba": {
+      "hash": "d18491631968457b",
+      "fields": {
+        "name": "わこう酒场",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-5-1 YS大厦 201"
+      }
+    },
+    "ganso-waraya": {
+      "hash": "9c01436b939fc79b",
+      "fields": {
+        "name": "元祖わら屋",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-19-6 丸政大厦 4F"
+      }
+    },
+    "hi-mala-malatang-specialty-shop": {
+      "hash": "fbf75d4a06877bd4",
+      "fields": {
+        "name": "Hiマーラー麻辣烫专门店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-11-2 イシワ大厦 1-2F"
+      }
+    },
+    "kai-ryori-bonzu": {
+      "hash": "5992fa85110ce046",
+      "fields": {
+        "name": "贝料理 梵厨",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-20-11 谷古宇大厦 1F"
+      }
+    },
+    "teppan-izakaya-belon-belon-boo-bar-bond": {
+      "hash": "65d6b0c1e9c6089a",
+      "fields": {
+        "name": "铁板居酒屋Belon Belon Boo与Barボンド。",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-7-7 公德堂大厦 1F 102号"
+      }
+    },
+    "izakaya-kanoya": {
+      "hash": "cf3c38c2dc7163e1",
+      "fields": {
+        "name": "居酒屋かのや",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-14 KT大厦 1-2F"
+      }
+    },
+    "yoajung-ecute-ueno": {
+      "hash": "ff9d0d076c3c454b",
+      "fields": {
+        "name": "YOAJUNG ecute上野店",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 ecute上野 JR站内 3F(おやつパークE-04a)"
+      }
+    },
+    "fukurai-pao-ueno-ameyoko": {
+      "hash": "6c6b07bffe4e82d1",
+      "fields": {
+        "name": "福来PAO 上野阿美横店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-8 阿美横中心大厦 1F"
+      }
+    },
+    "godiva-atre-ueno": {
+      "hash": "8bcb0ca0e53a9c17",
+      "fields": {
+        "name": "歌帝梵 atre上野店",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR atre上野 1F 3125"
+      }
+    },
+    "mendokoro-haru": {
+      "hash": "ecbf24927b27530f",
+      "fields": {
+        "name": "面处 晴",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷1-11-7 リベール入谷 1F"
+      }
+    },
+    "hanabusa-sushi-ueno": {
+      "hash": "9ff5c8114f014481",
+      "fields": {
+        "name": "英鮨 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-3-9 第一カンカン大厦 1F"
+      }
+    },
+    "kissa-soil": {
+      "hash": "37cf3be8fc76cced",
+      "fields": {
+        "name": "喫茶ソイル",
+        "category": "咖啡店",
+        "area": "池之端",
+        "address": "东京都台东区池之端4-17-7 三段坂的和馆"
+      }
+    },
+    "torisei": {
+      "hash": "4e92a566ce9fcdf3",
+      "fields": {
+        "name": "鸟清",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-17-3"
+      }
+    },
+    "shuka-gyoza-sakaba": {
+      "hash": "464c7ef8fe854da9",
+      "fields": {
+        "name": "朱家饺子酒场",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-16-2 宫角大厦 1F"
+      }
+    },
+    "hangang": {
+      "hash": "07540f5f70b28028",
+      "fields": {
+        "name": "汉江",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-1-15 小林大厦 1F"
+      }
+    },
+    "garden-cafe": {
+      "hash": "647650f19ab74792",
+      "fields": {
+        "name": "GARDEN CAFE",
+        "category": "咖啡店",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园13-9 东京国立博物馆"
+      }
+    },
+    "the-restaurant-tokyo-national-museum": {
+      "hash": "f08617e8c6d28edb",
+      "fields": {
+        "name": "THE RESTAURANT 东京国立博物馆",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园13-9 东京国立博物馆"
+      }
+    },
+    "ginza-lion-ueno-park-saigo-kaikan": {
+      "hash": "7da413c4256ec5e5",
+      "fields": {
+        "name": "银座狮王 上野公园西乡会馆店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-57 上野公园西乡会馆 B1F"
+      }
+    },
+    "bar-groove": {
+      "hash": "d9431137234f613e",
+      "fields": {
+        "name": "BAR groove",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-8-2 两角大厦 B1F"
+      }
+    },
+    "yuchan": {
+      "hash": "b204ae4a5b3e3010",
+      "fields": {
+        "name": "ゆうちゃん",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-13-6 メゾンサイトウエイト 101・102号室"
+      }
+    },
+    "fwaffle-higashi-ueno": {
+      "hash": "18b5b98f6bd8b39e",
+      "fields": {
+        "name": "fwaffle!",
+        "category": "甜品・面包",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-2-7"
+      }
+    },
+    "li-dashu-nanchang-banfen-micun-banfan-xu-dachuan-zhujiaofan": {
+      "hash": "562501024084dd50",
+      "fields": {
+        "name": "李大叔南昌拌粉/米村拌饭/徐大川猪脚饭",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷1-13-13 2F D"
+      }
+    },
+    "mendokoro-tsuruya": {
+      "hash": "ff90590e84b37e63",
+      "fields": {
+        "name": "面处 つるや",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-11-12 B1F・1F"
+      }
+    },
+    "sakagura-kandakko-ueno-okachimachi": {
+      "hash": "3b318760a4a275d4",
+      "fields": {
+        "name": "酒藏 神田っ子 上野御徒町店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-20 カイデン大厦 1・2F"
+      }
+    },
+    "petit-bonheur": {
+      "hash": "91668997dce936c6",
+      "fields": {
+        "name": "プティ ボヌール",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-15-1 コタリ大厦2号馆 1F"
+      }
+    },
+    "ichizumi": {
+      "hash": "8ad3e5654c24bd36",
+      "fields": {
+        "name": "いちずみ",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸2-18-2 莺谷永谷公寓112"
+      }
+    },
+    "matsusuke": {
+      "hash": "838413858740ae36",
+      "fields": {
+        "name": "松助",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-3-21"
+      }
+    },
+    "yoizuidokoro-fare": {
+      "hash": "ad3b4e53cae6c107",
+      "fields": {
+        "name": "宵醉处 ファーレ",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-4-4 白根大厦 2F"
+      }
+    },
+    "miyuki-saketen": {
+      "hash": "608189196b95a18d",
+      "fields": {
+        "name": "三幸酒店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-7-8 阿美横中心大厦 1F 56号"
+      }
+    },
+    "pasta-amore-ueno": {
+      "hash": "6a157eb0499ed919",
+      "fields": {
+        "name": "パスタモーレ上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 上野丸井店 9F"
+      }
+    },
+    "sakedokoro-wabisuke": {
+      "hash": "1ed8066fc78fa742",
+      "fields": {
+        "name": "酒处 侘助",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-24-1"
+      }
+    },
+    "jojoen-ueno-shinobazuguchi": {
+      "hash": "0d94e17548a2d9a9",
+      "fields": {
+        "name": "叙叙苑 上野不忍口店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-57 UENO3153 2F"
+      }
+    },
+    "ueshima-coffee-house-higashi-ueno": {
+      "hash": "85d404dff3be94ee",
+      "fields": {
+        "name": "上岛咖啡店 东上野店",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-19-6 东京地铁总部大厦 1F"
+      }
+    },
+    "omura": {
+      "hash": "229310106bd19104",
+      "fields": {
+        "name": "大むら",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-12-3"
+      }
+    },
+    "kissashitsu-renoir-okachimachi-minamiguchi-ekimae": {
+      "hash": "a183843df5be8046",
+      "fields": {
+        "name": "吃茶室ルノアール 御徒町南口站前店",
+        "category": "咖啡店",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-27-1 十仁塔楼 2F"
+      }
+    },
+    "kagaya-okachimachi-ekimae": {
+      "hash": "0ad0dafc8a75a8d0",
+      "fields": {
+        "name": "加贺屋 御徒町站前店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-26-5 日清大厦 B1F"
+      }
+    },
+    "kawazuya": {
+      "hash": "aa5ad09f329319c0",
+      "fields": {
+        "name": "かわずや",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-18-16 纪伊大厦 1F"
+      }
+    },
+    "korean-home-cooking-hanyang": {
+      "hash": "1258698adcc57b45",
+      "fields": {
+        "name": "韩国家庭料理 汉阳",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-21-5 ヴェンティ御徒町105号"
+      }
+    },
+    "jojoen": {
+      "hash": "d10c444d30440a6f",
+      "fields": {
+        "name": "叙叙苑",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-15-1 丸井City上野 9F"
+      }
+    },
+    "nikudofu-to-lemon-sour-taishu-shokudo-yasubee-okachimachi-training-center": {
+      "hash": "d302179d9ecaa4bc",
+      "fields": {
+        "name": "肉豆腐与柠檬沙瓦 大众食堂 安べゑ 御徒町研修中心店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-20 JR高架下"
+      }
+    },
+    "negishi-bistro": {
+      "hash": "2bc0a3806ed1c1c8",
+      "fields": {
+        "name": "根岸 ビストロ",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-12-49 1F"
+      }
+    },
+    "motsuyaki-kamiya": {
+      "hash": "bd4b923df1f3f76f",
+      "fields": {
+        "name": "烤内脏 カミヤ",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野3-38-6 佐藤大厦 1F"
+      }
+    },
+    "komori": {
+      "hash": "f1d49ad371aee094",
+      "fields": {
+        "name": "笼 -KOMORI-",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-4-2 1F"
+      }
+    },
+    "highball-muso-matobaya": {
+      "hash": "c12b5a9f64a69fc3",
+      "fields": {
+        "name": "ハイボール无双 的场屋",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-12 1・2F"
+      }
+    },
+    "beer-sports-bar-motto": {
+      "hash": "f22f0627a2939d5c",
+      "fields": {
+        "name": "Beer&Sports Bar Motto",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-4-4 信水大厦 B1F店铺"
+      }
+    },
+    "takaratei": {
+      "hash": "a3f5016d49456a1f",
+      "fields": {
+        "name": "宝亭",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-11-3"
+      }
+    },
+    "amanojaku": {
+      "hash": "c56ec1f0749a2446",
+      "fields": {
+        "name": "あまのじゃく",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-3-21"
+      }
+    },
+    "bar-showtime": {
+      "hash": "c3fc73465bfa75bf",
+      "fields": {
+        "name": "Bar showtime",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-10-11 JR高架下"
+      }
+    },
+    "kurauzo": {
+      "hash": "f305b924815aa87a",
+      "fields": {
+        "name": "KURAUZO",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野4-6-10 B1F"
+      }
+    },
+    "toroichi-ueno": {
+      "hash": "f47ae9be44d5a82f",
+      "fields": {
+        "name": "トロ壱 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-5-4 上野阳光大厦 1F"
+      }
+    },
+    "sanchome": {
+      "hash": "604efbda0b7fb601",
+      "fields": {
+        "name": "三丁目",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-42-7 1F"
+      }
+    },
+    "yataiya-hakata-gekijo-okachimachi": {
+      "hash": "bdf6b75742f15619",
+      "fields": {
+        "name": "屋台屋 博多剧场 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-15 第二御徒町桥高架下B"
+      }
+    },
+    "jokame-gen": {
+      "hash": "0c7dd89385b2c25e",
+      "fields": {
+        "name": "酿龟げん",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野1-5-9 1F"
+      }
+    },
+    "karakusa": {
+      "hash": "3663d04e511856cd",
+      "fields": {
+        "name": "からくさ",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷2-9-7"
+      }
+    },
+    "le-quattro-stagioni": {
+      "hash": "6a72d82a17a67bdf",
+      "fields": {
+        "name": "レ・クアトロ・スタジオーニ",
+        "category": "甜品・面包",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-59 グリーンパーク B1F-2F"
+      }
+    },
+    "sankairo": {
+      "hash": "be1bd6c60d7806d9",
+      "fields": {
+        "name": "山海楼",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-12-9 福星大厦 1-2F"
+      }
+    },
+    "maruka": {
+      "hash": "27eb55207a58ccdc",
+      "fields": {
+        "name": "满留贺",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东3-13-6 伊藤大厦 B1-2F"
+      }
+    },
+    "yayoiken-okachimachi-kasuga-dori": {
+      "hash": "ebfd1c13742dbbdb",
+      "fields": {
+        "name": "弥生轩 御徒町春日通店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-29-15 上野永谷Town Plaza 1F"
+      }
+    },
+    "mendokoro-hanada-ueno": {
+      "hash": "f9d754a92713cbb3",
+      "fields": {
+        "name": "面处花田 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-6 眼镜中心大厦 1F"
+      }
+    },
+    "vegan-gyoza": {
+      "hash": "0a37b6bbf917c018",
+      "fields": {
+        "name": "VEGAN GYOZA",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-11-17 阳光大厦 1F"
+      }
+    },
+    "kei-bu": {
+      "hash": "780380c39fe78135",
+      "fields": {
+        "name": "ケイ-Bu",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野3-6-7 泉大厦 1F"
+      }
+    },
+    "shitayaya-kyusui": {
+      "hash": "7451d06f52bdef52",
+      "fields": {
+        "name": "下谷屋久水",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-9-1"
+      }
+    },
+    "ramen-teishoku-fukushin-ueno-ekimae": {
+      "hash": "dd1c3d194d8b4767",
+      "fields": {
+        "name": "拉面・定食 福しん 上野站前店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-9-11 三真大厦 1F"
+      }
+    },
+    "coffee-mika": {
+      "hash": "06963a8964aaa3aa",
+      "fields": {
+        "name": "咖啡 美珈",
+        "category": "咖啡店",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-3-7 山本大厦 1F"
+      }
+    },
+    "kura": {
+      "hash": "7c6baf55caab7e57",
+      "fields": {
+        "name": "藏",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸3-22-6"
+      }
+    },
+    "kameya-issuitei": {
+      "hash": "2fb278931e5d5611",
+      "fields": {
+        "name": "龟屋 一睡亭",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-13-2 パークサイド大厦 1-2F"
+      }
+    },
+    "warakuan-hanare": {
+      "hash": "b6d410d1e3c26d8d",
+      "fields": {
+        "name": "和乐庵 はなれ",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区台东4-31-6 松田大厦 1F"
+      }
+    },
+    "kizuna-sushi-ueno": {
+      "hash": "cd7cf2898ebc9458",
+      "fields": {
+        "name": "きづな寿司 上野店",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-8-13 东京堂大厦 2F"
+      }
+    },
+    "torikou": {
+      "hash": "824dd8b6f5e689a2",
+      "fields": {
+        "name": "鸡巧",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-7-2 Red wingII 1F"
+      }
+    },
+    "ueno-taiyaki": {
+      "hash": "22c06a1635756663",
+      "fields": {
+        "name": "上野鲷鱼烧",
+        "category": "甜品・面包",
+        "area": "东上野",
+        "address": "东京都台东区东上野2-24-4 牧田大厦 1F"
+      }
+    },
+    "unagi-kaneichi": {
+      "hash": "65372bf7e8edcdf4",
+      "fields": {
+        "name": "鳗鱼 かねいち",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-23-5"
+      }
+    },
+    "nikomi-tempura-oden-sakaba-hachi-kita-ueno": {
+      "hash": "87c6ebaeb87696fd",
+      "fields": {
+        "name": "炖煮 天妇罗 关东煮 酒场ハチ 北上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区北上野2-1-14 HIBIYA est 1F"
+      }
+    },
+    "taishu-torisakaba-toritsubaki-uguisudani-asagao-dori": {
+      "hash": "520b78cfcfb9a018",
+      "fields": {
+        "name": "大众鸟酒场 鸟椿 莺谷朝颜通店",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-1-15 渡边大厦 1F"
+      }
+    },
+    "gyukatsu-aona": {
+      "hash": "49187b10203853de",
+      "fields": {
+        "name": "炸牛排 あおな",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-5-7 JUN大厦 1F"
+      }
+    },
+    "omedetaiyaki-honpo": {
+      "hash": "c56b44cd8796b735",
+      "fields": {
+        "name": "おめで鲷烧本铺",
+        "category": "甜品・面包",
+        "area": "上野站",
+        "address": "东京都台东区上野7-1-1 JR上野站检票口内 ecute上野 3F おやつパーク内"
+      }
+    },
+    "fujin-no-buta-ueno": {
+      "hash": "c1ce89db19ee4765",
+      "fields": {
+        "name": "风神之豚 上野店",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野4-3-1"
+      }
+    },
+    "taishu-jingisukan-sakaba-ramuchan-okachimachi": {
+      "hash": "5c48ec538e968b4c",
+      "fields": {
+        "name": "大众成吉思汗烤肉酒场 ラムちゃん 御徒町店",
+        "category": "餐饮",
+        "area": "御徒町",
+        "address": "东京都台东区上野5-20-15 第二御徒町桥高架下A"
+      }
+    },
+    "blue-leaf-cafe-ueno": {
+      "hash": "62b642e957809bf7",
+      "fields": {
+        "name": "BLUE LEAF CAFE 上野店",
+        "category": "咖啡店",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野2-7-7 上野HS大厦 1-2F"
+      }
+    },
+    "makotoya": {
+      "hash": "ac0657d081570be9",
+      "fields": {
+        "name": "まことや",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野5-1-10"
+      }
+    },
+    "toronto": {
+      "hash": "52417afe6e6f907e",
+      "fields": {
+        "name": "トロント",
+        "category": "咖啡店",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷1-6-16 松田大厦 1F"
+      }
+    },
+    "senya": {
+      "hash": "38a41233e162b6cf",
+      "fields": {
+        "name": "闪夜",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区根岸1-9-8 宫越大厦 1F"
+      }
+    },
+    "fusanoya": {
+      "hash": "0525ffbd2fe743c1",
+      "fields": {
+        "name": "房の家",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区下谷3-3-14"
+      }
+    },
+    "toraemon-motenashiya": {
+      "hash": "586b525ad19a68a6",
+      "fields": {
+        "name": "寅卫门 / もてなし屋",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-4-14 JR高架下出租店铺 2・3F"
+      }
+    },
+    "motsuyaki-sakaba-tonbo": {
+      "hash": "4390f2022fe4d209",
+      "fields": {
+        "name": "烤内脏酒场 豚坊",
+        "category": "餐饮",
+        "area": "阿美横丁",
+        "address": "东京都台东区上野6-11-6"
+      }
     }
   }
 }

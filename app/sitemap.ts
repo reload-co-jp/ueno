@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next"
 import { AREAS, areaPath } from "@/lib/areas"
 import { getEventArchives, getNewStoreArchives } from "@/lib/archives"
-import { news, spots, stores } from "@/lib/data"
+import { hasStorePage, news, spots, stores } from "@/lib/data"
 import { EVENT_FEATURE_KEYS, getEventFeature } from "@/lib/event-features"
 import { EXHIBITION_SCHEDULE_PATH } from "@/lib/exhibition-schedule"
 import { GENRES, genreEvents, genreSlug, PERIODS } from "@/lib/genres"
@@ -80,7 +80,7 @@ const sitemap = (): MetadataRoute.Sitemap => {
     priority: 0.6,
   }))
 
-  const storeEntries = stores.map((s) => ({
+  const storeEntries = stores.filter(hasStorePage).map((s) => ({
     url: `${SITE_URL}/stores/${s.id}/`,
     changeFrequency: "weekly" as const,
     priority: 0.5,

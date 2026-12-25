@@ -36,6 +36,19 @@ export const news = allArticles.filter((n) => !getPrimaryArticle(n))
 // 静的JSON DBからのidルックアップ
 export const getStore = (id: string) => stores.find((s) => s.id === id)
 export const getSpot = (id: string) => spots.find((s) => s.id === id)
+
+// 台東区が公開する食品営業許可施設一覧(CC BY)。営業時間は含まれず、公開後の廃業も反映されない
+export const FOOD_LICENSE_SOURCE_URL =
+  "https://www.city.taito.lg.jp/kenkohukusi/kenkokikikanrieisei/food/syokuhin-sisetu/index.html"
+
+// 個別ページを持つ店舗か。許可一覧から登録した店は店名・住所しか情報が無く、ページを作ると
+// GitHub Pagesの容量上限(1GB)も超えるため、関連記事が付くまでは一覧(/stores/)だけに載せる
+const articleStoreIds = new Set(allArticles.flatMap((n) => n.relatedStoreIds))
+export const hasStorePage = (store: Store) =>
+  store.source !== FOOD_LICENSE_SOURCE_URL || articleStoreIds.has(store.id)
+
+export const storePath = (store: Store) =>
+  hasStorePage(store) ? `/stores/${store.id}` : `/stores#store-${store.id}`
 export const getArticle = (id: string) => allArticles.find((n) => n.id === id)
 // イベントもnews.json内のcategory: "event"記事として管理する
 export const getEvent = (id: string) => allArticles.find((n) => n.id === id && hasEventPage(n))

@@ -59,7 +59,11 @@ export const SearchBox = ({
   const results = entries ? filterEntries(entries, query) : []
   const shown = open && results.length > 0
   // trailingSlash: true 構成のため末尾スラッシュ付き(リダイレクト経由の非正規URLを作らない)
-  const href = (e: SearchEntry) => `${prefix}${e.h === "/" ? "" : e.h}/`
+  // 一覧内の位置を指すリンク(/stores#store-xxx)は # の前に末尾スラッシュを付ける
+  const href = (e: SearchEntry) => {
+    const [path, hash] = e.h.split("#")
+    return `${prefix}${path === "/" ? "" : path}/${hash ? `#${hash}` : ""}`
+  }
 
   return (
     <form

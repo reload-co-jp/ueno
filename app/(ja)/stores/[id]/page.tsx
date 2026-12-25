@@ -6,15 +6,16 @@ import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, badgeStyle, CardGrid } from "@/components/elements/card"
 import { GuideLinks } from "@/components/elements/guide-links"
 import { SpotEvents } from "@/components/elements/spot-events"
-import { getArticlesByStore, getStore, spots, stores } from "@/lib/data"
+import { FOOD_LICENSE_SOURCE_URL, getArticlesByStore, getStore, hasStorePage, spots, stores } from "@/lib/data"
 import { formatDate } from "@/lib/date"
 import { STORE_NOTES } from "@/lib/gachi-chuka"
 import { getGuidesByStore } from "@/lib/guides"
 import { getI18n } from "@/lib/i18n"
 import { jsonLdString, pageMetadata } from "@/lib/seo"
+import { FOOD_LICENSE_NOTE, getStoreGenre } from "@/lib/store-genres"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 
-export const generateStaticParams = () => stores.map((s) => ({ id: s.id }))
+export const generateStaticParams = () => stores.filter(hasStorePage).map((s) => ({ id: s.id }))
 
 export const generateMetadata = async ({
   params,
@@ -45,6 +46,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { locale, t } = i18n
   const store = i18n.store(original)
   const note = STORE_NOTES[id]
+  const genre = getStoreGenre(original)
   const articles = getArticlesByStore(store.id)
   // 店舗→近くのスポット→開催中イベントの導線。上野周辺の狭い範囲なので緯度経度の平面距離で十分
   const nearbySpots = [...spots]
@@ -57,7 +59,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": genre ? "FoodEstablishment" : "LocalBusiness",
     name: store.name,
     address: { "@type": "PostalAddress", streetAddress: store.address, addressLocality: store.area },
     geo: { "@type": "GeoCoordinates", latitude: store.lat, longitude: store.lng },
@@ -65,6 +67,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     url: store.officialUrl || undefined,
     openingHours: store.hours || undefined,
     sameAs: store.sns,
+    servesCuisine: genre && genre.key !== "other" ? t(genre.label) : undefined,
   }
 
   return (
@@ -83,7 +86,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             ...badgeStyle,
           }}
         >
-          {store.category}
+          {genre ? t(genre.label) : store.category}
         </span>
         <h1 style={{ fontSize: "1.25rem", margin: "0 0 1rem" }}>{store.name}</h1>
         {note && <p style={{ fontSize: ".875rem", lineHeight: 1.8, margin: "0 0 1rem" }}>{t(note)}</p>}
@@ -132,6 +135,11 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             {t({ ja: "情報源", en: "Source", "zh-cn": "信息来源" })}: {store.source}
           </li>
         </ul>
+        {store.source === FOOD_LICENSE_SOURCE_URL && (
+          <p style={{ fontSize: ".75rem", color: "var(--secondary)", lineHeight: 1.7, margin: ".5rem 0 0" }}>
+            {t(FOOD_LICENSE_NOTE)}
+          </p>
+        )}
         <PlaceMap lat={store.lat} lng={store.lng} name={store.name} />
       </div>
 

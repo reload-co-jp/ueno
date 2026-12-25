@@ -2,11 +2,13 @@ import type { Metadata } from "next"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
+import { ChipLinks } from "@/components/elements/chip-links"
 import { CardGrid, SpotCard } from "@/components/elements/card"
 import { RelatedLinks } from "@/components/elements/related-links"
 import { spots } from "@/lib/data"
 import { getI18n, type Texts } from "@/lib/i18n"
 import { pageMetadata } from "@/lib/seo"
+import { getStoresByGenre, storeGenrePath } from "@/lib/store-genres"
 
 const TITLES: Texts = { ja: "上野の施設・スポット一覧", en: "Places to Visit in Ueno", "zh-cn": "上野设施・景点列表" }
 
@@ -35,6 +37,9 @@ const Page: FC = async () => {
       (TYPE_ORDER.indexOf(b) + 1 || Infinity)
   )
 
+  const genres = getStoresByGenre()
+  const restaurantCount = genres.reduce((n, g) => n + g.stores.length, 0)
+
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
       <div>
@@ -56,6 +61,21 @@ const Page: FC = async () => {
           </CardGrid>
         </section>
       ))}
+      <section>
+        <h2 style={{ fontSize: "1rem", margin: "0 0 .75rem" }}>
+          {t({
+            ja: `飲食店(${restaurantCount}件)`,
+            en: `Places to Eat (${restaurantCount})`,
+            "zh-cn": `餐饮店(${restaurantCount}家)`,
+          })}
+        </h2>
+        <ChipLinks
+          items={genres.map(({ genre, stores }) => ({
+            href: storeGenrePath(genre),
+            label: `${t(genre.label)}(${stores.length})`,
+          }))}
+        />
+      </section>
       <RelatedLinks current="/spots" />
     </div>
   )

@@ -1,9 +1,10 @@
 import { Link } from "@/components/elements/link"
 import { FC, ReactNode } from "react"
 import { articlePath, NewsArticle, Spot, Store, isEventArticle } from "@/lib/types"
-import { getEventStatus, type EventStatus } from "@/lib/data"
+import { getEventStatus, hasStorePage, storePath, type EventStatus } from "@/lib/data"
 import { formatDate, formatDateRange, todayStr } from "@/lib/date"
 import { getI18n, type Texts } from "@/lib/i18n"
+import { getStoreGenre } from "@/lib/store-genres"
 
 export const EVENT_STATUS_LABELS: Record<EventStatus, Texts> = {
   ongoing: { ja: "開催中", en: "Now on", "zh-cn": "举办中" },
@@ -102,20 +103,40 @@ export const ArticleCard: FC<{ article: NewsArticle }> = async ({
 export const StoreCard: FC<{ store: Store; note?: string }> = async ({ store: original, note }) => {
   const { t, store: localize } = await getI18n()
   const store = localize(original)
-  return (
-    <Link
-      href={`/stores/${store.id}`}
-      className="card"
-      style={{ borderTop: "1px solid var(--text)", paddingTop: ".25rem" }}
-    >
-      <div className="card-body">
-        <span className="card-label">{store.category}</span>
-        <h3 className="card-title">{store.name}</h3>
-        {note && <p className="card-summary">{note}</p>}
-        <p className="card-meta">
-          {[store.address, store.hours].filter(Boolean).join(t({ ja: " ・ ", en: " · ", "zh-cn": " · " }))}
+  const genre = getStoreGenre(original)
+  const style = { borderTop: "1px solid var(--text)", paddingTop: ".25rem" }
+  const body = (
+    <div className="card-body">
+      <span className="card-label">{genre ? t(genre.label) : store.category}</span>
+      <h3 className="card-title">{store.name}</h3>
+      {note && <p className="card-summary">{note}</p>}
+      <p className="card-meta">
+        {[store.address, store.hours].filter(Boolean).join(t({ ja: " ・ ", en: " · ", "zh-cn": " · " }))}
+      </p>
+      {!hasStorePage(original) && (
+        <p className="card-meta" style={{ color: "var(--accent)" }}>
+          {t({ ja: "Googleマップで見る", en: "View on Google Maps", "zh-cn": "在Google地图中查看" })}
         </p>
-      </div>
+      )}
+    </div>
+  )
+  // 個別ページの無い店舗は、営業時間などを確認できるGoogleマップの検索結果へ直接つなぐ
+  if (!hasStorePage(original))
+    return (
+      <a
+        id={`store-${original.id}`}
+        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${original.name} ${original.address}`)}`}
+        target="_blank"
+        rel="noreferrer"
+        className="card"
+        style={{ ...style, scrollMarginTop: "6rem" }}
+      >
+        {body}
+      </a>
+    )
+  return (
+    <Link href={storePath(original)} className="card" style={style}>
+      {body}
     </Link>
   )
 }

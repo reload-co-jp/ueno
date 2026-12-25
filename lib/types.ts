@@ -31,6 +31,8 @@ export interface Store {
   id: string
   name: string
   category: string
+  // 飲食店の料理ジャンル(lib/store-genres.ts のキー)。飲食店以外は無し
+  genre?: string
   address: string
   lat: number
   lng: number
