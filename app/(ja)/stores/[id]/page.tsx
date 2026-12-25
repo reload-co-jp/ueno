@@ -4,6 +4,7 @@ import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, badgeStyle, CardGrid, StoreCard } from "@/components/elements/card"
+import { ChipLinks } from "@/components/elements/chip-links"
 import { GuideLinks } from "@/components/elements/guide-links"
 import { SpotEvents } from "@/components/elements/spot-events"
 import { FOOD_LICENSE_SOURCE_URL, getArticlesByStore, getStore, spots, stores } from "@/lib/data"
@@ -12,6 +13,14 @@ import { STORE_NOTES } from "@/lib/gachi-chuka"
 import { getGuidesByStore } from "@/lib/guides"
 import { getI18n, type Texts } from "@/lib/i18n"
 import { jsonLdString, pageMetadata, pageUrl } from "@/lib/seo"
+import {
+  getRestaurantCombinations,
+  getRestaurantGenre,
+  getStoreRestaurantArea,
+  restaurantsHeading,
+  restaurantsPath,
+  type RestaurantFilter,
+} from "@/lib/restaurants"
 import { distanceMeters, getNearestStations } from "@/lib/stations"
 import { FOOD_LICENSE_NOTE, getStoreGenre, type StoreGenre } from "@/lib/store-genres"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
@@ -84,6 +93,14 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const genre = getStoreGenre(original)
   const articles = getArticlesByStore(store.id)
   const stations = getNearestStations(original)
+  // この店が載っている一覧ページ(エリア×ジャンル、エリア、ジャンル)
+  const area = genre && getStoreRestaurantArea(original)
+  const pageGenre = genre && getRestaurantGenre(genre.key)
+  const lists: RestaurantFilter[] = [
+    ...(area && pageGenre ? getRestaurantCombinations({ area, genre: pageGenre }) : []),
+    ...(pageGenre ? [{ genre: pageGenre }] : []),
+    ...(area ? [{ area }] : []),
+  ]
   const nearby = genre ? getNearbyRestaurants(original) : null
   // 店舗→近くのスポット→開催中イベントの導線。上野周辺の狭い範囲なので緯度経度の平面距離で十分
   const nearbySpots = [...spots]
@@ -116,6 +133,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       <Breadcrumb
         items={[
           { label: t({ ja: "店舗", en: "Shops", "zh-cn": "店铺" }), href: "/stores" },
+          ...(pageGenre ? [{ label: t(pageGenre.label), href: restaurantsPath({ genre: pageGenre }) }] : []),
           { label: store.name },
         ]}
       />
@@ -266,6 +284,10 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             ))}
           </CardGrid>
         </section>
+      )}
+
+      {lists.length > 0 && (
+        <ChipLinks items={lists.map((f) => ({ href: restaurantsPath(f), label: t(restaurantsHeading(f)) }))} />
       )}
 
       <GuideLinks guides={getGuidesByStore(original.id)} />

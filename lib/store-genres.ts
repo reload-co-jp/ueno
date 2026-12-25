@@ -39,8 +39,6 @@ export const getStoresByGenre = () =>
     (g) => g.stores.length > 0
   )
 
-export const storeGenrePath = (genre: StoreGenre) => `/stores#genre-${genre.key}`
-
 export const FOOD_LICENSE_NOTE: Texts = {
   ja: "台東区「食品衛生営業施設一覧」(2026年11月末時点、CC BY)を加工して作成。営業時間・定休日は未確認で、移転・閉店している場合もあるため、来店前に店舗へ確認すること。",
   en: "Adapted from Taito City's register of licensed food businesses (as of the end of November 2026, CC BY). Opening hours are not verified and the shop may have moved or closed, so please check before visiting.",

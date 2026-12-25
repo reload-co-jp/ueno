@@ -8,6 +8,7 @@ import { GENRES, genreEvents, genreSlug, PERIODS } from "@/lib/genres"
 import { guidePath, GUIDES, GUIDES_PATH } from "@/lib/guides"
 import { isArticleTranslated, LOCALES } from "@/lib/i18n"
 import { NEW_YEAR_PATH } from "@/lib/new-year"
+import { RESTAURANT_FILTERS, restaurantsPath } from "@/lib/restaurants"
 import { localeAlternates, pageUrl, SITE_URL } from "@/lib/seo"
 import { articlePath } from "@/lib/types"
 
@@ -33,6 +34,7 @@ const STATIC_PATHS = [
   ...AREAS.map(areaPath),
   GUIDES_PATH,
   ...GUIDES.map(guidePath),
+  ...RESTAURANT_FILTERS.map(restaurantsPath),
 ]
 
 const sitemap = (): MetadataRoute.Sitemap => {

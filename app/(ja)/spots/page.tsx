@@ -8,7 +8,7 @@ import { RelatedLinks } from "@/components/elements/related-links"
 import { spots } from "@/lib/data"
 import { getI18n, type Texts } from "@/lib/i18n"
 import { pageMetadata } from "@/lib/seo"
-import { getStoresByGenre, storeGenrePath } from "@/lib/store-genres"
+import { getRestaurants, RESTAURANT_AREAS, RESTAURANT_GENRES, RESTAURANTS_LABEL, RESTAURANTS_PATH, restaurantsPath } from "@/lib/restaurants"
 
 const TITLES: Texts = { ja: "上野の施設・スポット一覧", en: "Places to Visit in Ueno", "zh-cn": "上野设施・景点列表" }
 
@@ -37,8 +37,7 @@ const Page: FC = async () => {
       (TYPE_ORDER.indexOf(b) + 1 || Infinity)
   )
 
-  const genres = getStoresByGenre()
-  const restaurantCount = genres.reduce((n, g) => n + g.stores.length, 0)
+  const restaurantCount = getRestaurants({}).length
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
@@ -70,10 +69,13 @@ const Page: FC = async () => {
           })}
         </h2>
         <ChipLinks
-          items={genres.map(({ genre, stores }) => ({
-            href: storeGenrePath(genre),
-            label: `${t(genre.label)}(${stores.length})`,
-          }))}
+          items={[
+            { href: RESTAURANTS_PATH, label: t(RESTAURANTS_LABEL) },
+            ...[...RESTAURANT_AREAS.map((area) => ({ area })), ...RESTAURANT_GENRES.map((genre) => ({ genre }))].map((filter) => ({
+              href: restaurantsPath(filter),
+              label: `${t("area" in filter ? filter.area.label : filter.genre.label)}(${getRestaurants(filter).length})`,
+            })),
+          ]}
         />
       </section>
       <RelatedLinks current="/spots" />
