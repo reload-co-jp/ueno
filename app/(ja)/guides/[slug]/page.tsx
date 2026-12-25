@@ -3,12 +3,13 @@ import { notFound } from "next/navigation"
 import { FC, Fragment } from "react"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
-import { CardGrid, SpotCard } from "@/components/elements/card"
+import { CardGrid, SpotCard, StoreCard } from "@/components/elements/card"
 import { GuideLinks } from "@/components/elements/guide-links"
 import { Link } from "@/components/elements/link"
 import { RelatedLinks } from "@/components/elements/related-links"
-import { getSpot } from "@/lib/data"
+import { getSpot, getStore } from "@/lib/data"
 import { formatDate } from "@/lib/date"
+import { STORE_NOTES } from "@/lib/gachi-chuka"
 import { getGuide, guidePath, GUIDES, GUIDES_LABEL, GUIDES_PATH, type GuideSection } from "@/lib/guides"
 import { getI18n } from "@/lib/i18n"
 import { pageMetadata } from "@/lib/seo"
@@ -101,6 +102,15 @@ const Page: FC<Props> = async ({ params }) => {
                   })}
                 </CardGrid>
               )}
+              {s.storeIds && (
+                <CardGrid>
+                  {s.storeIds.map((id) => {
+                    const store = getStore(id)
+                    const note = STORE_NOTES[id]
+                    return store && <StoreCard key={id} store={store} note={note && t(note)} />
+                  })}
+                </CardGrid>
+              )}
               {s.link && (
                 <p style={bodyStyle}>
                   <Link href={s.link.href}>{t(s.link.label)}</Link>
@@ -112,11 +122,13 @@ const Page: FC<Props> = async ({ params }) => {
       })}
 
       <p style={{ fontSize: ".8125rem", color: "var(--secondary)", margin: 0, lineHeight: 1.7 }}>
-        {t({
-          ja: `開館時間・料金などは${formatDate(VISITOR_INFO_CHECKED_AT, locale)}に各施設の公式サイトで確認した内容。臨時の変更もあるため、最新情報は公式サイトで確認したい。`,
-          en: `Hours and admission were checked on each venue's official website on ${formatDate(VISITOR_INFO_CHECKED_AT, locale)}. Check official websites for the latest changes.`,
-          "zh-cn": `开放时间・门票等为${formatDate(VISITOR_INFO_CHECKED_AT, locale)}在各设施官网确认的内容。可能临时变更，请以官网最新信息为准。`,
-        })}
+        {guide.checkedNote && guide.checkedAt
+          ? t(guide.checkedNote)(formatDate(guide.checkedAt, locale))
+          : t({
+              ja: `開館時間・料金などは${formatDate(VISITOR_INFO_CHECKED_AT, locale)}に各施設の公式サイトで確認した内容。臨時の変更もあるため、最新情報は公式サイトで確認したい。`,
+              en: `Hours and admission were checked on each venue's official website on ${formatDate(VISITOR_INFO_CHECKED_AT, locale)}. Check official websites for the latest changes.`,
+              "zh-cn": `开放时间・门票等为${formatDate(VISITOR_INFO_CHECKED_AT, locale)}在各设施官网确认的内容。可能临时变更，请以官网最新信息为准。`,
+            })}
       </p>
       <GuideLinks guides={GUIDES.filter((g) => g !== guide)} />
       <RelatedLinks />

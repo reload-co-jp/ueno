@@ -99,7 +99,7 @@ export const ArticleCard: FC<{ article: NewsArticle }> = async ({
   )
 }
 
-export const StoreCard: FC<{ store: Store }> = async ({ store: original }) => {
+export const StoreCard: FC<{ store: Store; note?: string }> = async ({ store: original, note }) => {
   const { t, store: localize } = await getI18n()
   const store = localize(original)
   return (
@@ -111,6 +111,7 @@ export const StoreCard: FC<{ store: Store }> = async ({ store: original }) => {
       <div className="card-body">
         <span className="card-label">{store.category}</span>
         <h3 className="card-title">{store.name}</h3>
+        {note && <p className="card-summary">{note}</p>}
         <p className="card-meta">
           {[store.address, store.hours].filter(Boolean).join(t({ ja: " ・ ", en: " · ", "zh-cn": " · " }))}
         </p>

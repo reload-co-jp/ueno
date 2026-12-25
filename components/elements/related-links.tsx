@@ -117,6 +117,10 @@ export const HUB_LINKS: { href: string; label: Texts }[] = [
     label: { ja: "上野の施設の料金・休館日", en: "Museum hours & fees", "zh-cn": "上野设施门票・休馆日" },
   },
   {
+    href: "/guides/gachi-chuka",
+    label: { ja: "上野・御徒町のガチ中華", en: "Regional Chinese food in Ueno", "zh-cn": "上野・御徒町正宗中国菜" },
+  },
+  {
     href: "/spots",
     label: {
       ja: "上野の施設・スポット",

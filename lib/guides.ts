@@ -1,5 +1,6 @@
 // 季節や開催状況に左右されない恒常ガイド(「上野 美術館 休館日」「上野 無料」「上野 雨の日」等の検索向け)。
 // 料金・時間は lib/visitor-info.ts から表示し、本文には重複して書かない
+import { GACHI_CHUKA_GUIDE } from "@/lib/gachi-chuka"
 import type { Texts } from "@/lib/i18n"
 import type { VisitorInfoField } from "@/lib/visitor-info"
 
@@ -11,6 +12,8 @@ export interface GuideSection {
   table?: { spotIds: string[]; fields: VisitorInfoField[] }
   // 施設カード
   spotIds?: string[]
+  // 店舗カード
+  storeIds?: string[]
   link?: { href: string; label: Texts }
 }
 
@@ -21,6 +24,9 @@ export interface Guide {
   description: Texts
   lead: Texts
   keywords: string
+  // 施設以外の情報を扱うガイドの確認日と注記。未指定なら施設の利用案内の注記を表示する
+  checkedAt?: string
+  checkedNote?: Texts<(date: string) => string>
   sections: GuideSection[]
 }
 
@@ -427,6 +433,7 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  GACHI_CHUKA_GUIDE,
 ]
 
 export const GUIDES_PATH = "/guides"
@@ -435,3 +442,5 @@ export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug)
 export const guidePath = (guide: Guide) => `${GUIDES_PATH}/${guide.slug}`
 export const getGuidesBySpot = (spotId: string) =>
   GUIDES.filter((g) => g.sections.some((s) => s.spotIds?.includes(spotId) || s.table?.spotIds.includes(spotId)))
+export const getGuidesByStore = (storeId: string) =>
+  GUIDES.filter((g) => g.sections.some((s) => s.storeIds?.includes(storeId)))

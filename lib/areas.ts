@@ -96,6 +96,8 @@ export const getAreaContents = (area: Area) => {
     area.addressPattern.test(x.address) || `${x.name} ${x.address}`.includes(area.keyword)
   const areaStores = stores
     .filter(inArea)
+    // 「新しいお店」として掲載するため、以前からある店(ガイド掲載用でオープン日も記事もない店)は除く
+    .filter((s) => s.openingDate || news.some((n) => n.relatedStoreIds.includes(s.id)))
     .sort((a, b) => (b.openingDate ?? "").localeCompare(a.openingDate ?? ""))
   const areaSpots = spots.filter(inArea)
   const storeIds = new Set(areaStores.map((s) => s.id))

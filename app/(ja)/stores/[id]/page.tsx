@@ -4,9 +4,12 @@ import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, badgeStyle, CardGrid } from "@/components/elements/card"
+import { GuideLinks } from "@/components/elements/guide-links"
 import { SpotEvents } from "@/components/elements/spot-events"
 import { getArticlesByStore, getStore, spots, stores } from "@/lib/data"
 import { formatDate } from "@/lib/date"
+import { STORE_NOTES } from "@/lib/gachi-chuka"
+import { getGuidesByStore } from "@/lib/guides"
 import { getI18n } from "@/lib/i18n"
 import { jsonLdString, pageMetadata } from "@/lib/seo"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
@@ -41,6 +44,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const i18n = await getI18n()
   const { locale, t } = i18n
   const store = i18n.store(original)
+  const note = STORE_NOTES[id]
   const articles = getArticlesByStore(store.id)
   // 店舗→近くのスポット→開催中イベントの導線。上野周辺の狭い範囲なので緯度経度の平面距離で十分
   const nearbySpots = [...spots]
@@ -58,8 +62,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     address: { "@type": "PostalAddress", streetAddress: store.address, addressLocality: store.area },
     geo: { "@type": "GeoCoordinates", latitude: store.lat, longitude: store.lng },
     hasMap: googleMapsUrl(store.lat, store.lng),
-    url: store.officialUrl,
-    openingHours: store.hours,
+    url: store.officialUrl || undefined,
+    openingHours: store.hours || undefined,
     sameAs: store.sns,
   }
 
@@ -82,13 +86,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           {store.category}
         </span>
         <h1 style={{ fontSize: "1.25rem", margin: "0 0 1rem" }}>{store.name}</h1>
+        {note && <p style={{ fontSize: ".875rem", lineHeight: 1.8, margin: "0 0 1rem" }}>{t(note)}</p>}
         <ul style={{ listStyle: "none", padding: 0, fontSize: ".875rem", color: "var(--secondary)" }}>
           <li>
             {t({ ja: "住所", en: "Address", "zh-cn": "地址" })}: {store.address}
           </li>
-          <li>
-            {t({ ja: "営業時間", en: "Hours", "zh-cn": "营业时间" })}: {store.hours}
-          </li>
+          {store.hours && (
+            <li>
+              {t({ ja: "営業時間", en: "Hours", "zh-cn": "营业时间" })}: {store.hours}
+            </li>
+          )}
           {store.openingDate && (
             <li>
               {t({ ja: "オープン日", en: "Opened", "zh-cn": "开业日期" })}: {formatDate(store.openingDate, locale)}
@@ -97,12 +104,14 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           <li>
             {t({ ja: "エリア", en: "Area", "zh-cn": "区域" })}: {store.area}
           </li>
-          <li>
-            {t({ ja: "公式サイト", en: "Official website", "zh-cn": "官方网站" })}:{" "}
-            <a href={store.officialUrl} target="_blank" rel="noreferrer" style={{ color: "var(--accent)" }}>
-              {store.officialUrl}
-            </a>
-          </li>
+          {store.officialUrl && (
+            <li>
+              {t({ ja: "公式サイト", en: "Official website", "zh-cn": "官方网站" })}:{" "}
+              <a href={store.officialUrl} target="_blank" rel="noreferrer" style={{ color: "var(--accent)" }}>
+                {store.officialUrl}
+              </a>
+            </li>
+          )}
           {store.sns && store.sns.length > 0 && (
             <li>
               SNS:{" "}
@@ -142,6 +151,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           </CardGrid>
         </div>
       )}
+
+      <GuideLinks guides={getGuidesByStore(original.id)} />
     </div>
   )
 }
