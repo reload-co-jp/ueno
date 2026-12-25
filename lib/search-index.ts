@@ -1,7 +1,7 @@
 // ヘッダー検索のサジェスト用インデックス。静的exportのためビルド時にJSONとして書き出し、
 // クライアントは初回フォーカス時に1回だけ取得して前方一致ではなく部分一致で絞り込む
 import { AREAS, areaPath } from "@/lib/areas"
-import { compareArticles, getFutureEvents, getOngoingEvents, getPastEvents, news, spots, storePath, stores } from "@/lib/data"
+import { compareArticles, getFutureEvents, getOngoingEvents, getPastEvents, news, spots, stores } from "@/lib/data"
 import { formatDotDate, formatEventSpan, todayStr } from "@/lib/date"
 import { guidePath, GUIDES } from "@/lib/guides"
 import { categoryLabel, localizeArticle, localizeSpot, localizeStore, type Locale, type Texts } from "@/lib/i18n"
@@ -81,7 +81,7 @@ export const buildSearchIndex = (locale: Locale): SearchEntry[] => {
     ...stores.map((original) => {
       const s = localizeStore(original, locale)
       const genre = getStoreGenre(original)?.label[locale]
-      return { k: kind("store"), t: s.name, h: storePath(original), d: genre ?? s.category, s: text(s.name, original.name, s.category, genre, s.address, s.area) }
+      return { k: kind("store"), t: s.name, h: `/stores/${s.id}`, d: genre ?? s.category, s: text(s.name, original.name, s.category, genre, s.address, s.area) }
     }),
     ...news
       .filter((n) => !isListedEvent(n))

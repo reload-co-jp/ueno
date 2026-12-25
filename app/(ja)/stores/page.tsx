@@ -50,11 +50,7 @@ const Page: FC = async () => {
       <ChipLinks items={sections.map((s) => ({ href: `#genre-${s.key}`, label: `${s.label}(${s.stores.length})` }))} />
     </nav>
     <p style={{ fontSize: ".75rem", color: "var(--secondary)", lineHeight: 1.7, margin: ".75rem 0 0" }}>
-      {t({
-        ja: "「Googleマップで見る」と表示した飲食店は、",
-        en: "About places marked “View on Google Maps”: ",
-        "zh-cn": "标有「在Google地图中查看」的餐饮店：",
-      })}
+      {t({ ja: "飲食店の一部は、", en: "Some places to eat: ", "zh-cn": "部分餐饮店：" })}
       {t(FOOD_LICENSE_NOTE)}
     </p>
     {sections.map((section) => (

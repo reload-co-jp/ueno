@@ -3,19 +3,36 @@ import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
-import { ArticleCard, badgeStyle, CardGrid } from "@/components/elements/card"
+import { ArticleCard, badgeStyle, CardGrid, StoreCard } from "@/components/elements/card"
 import { GuideLinks } from "@/components/elements/guide-links"
 import { SpotEvents } from "@/components/elements/spot-events"
-import { FOOD_LICENSE_SOURCE_URL, getArticlesByStore, getStore, hasStorePage, spots, stores } from "@/lib/data"
+import { FOOD_LICENSE_SOURCE_URL, getArticlesByStore, getStore, spots, stores } from "@/lib/data"
 import { formatDate } from "@/lib/date"
 import { STORE_NOTES } from "@/lib/gachi-chuka"
 import { getGuidesByStore } from "@/lib/guides"
-import { getI18n } from "@/lib/i18n"
-import { jsonLdString, pageMetadata } from "@/lib/seo"
-import { FOOD_LICENSE_NOTE, getStoreGenre } from "@/lib/store-genres"
+import { getI18n, type Texts } from "@/lib/i18n"
+import { jsonLdString, pageMetadata, pageUrl } from "@/lib/seo"
+import { distanceMeters, getNearestStations } from "@/lib/stations"
+import { FOOD_LICENSE_NOTE, getStoreGenre, type StoreGenre } from "@/lib/store-genres"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
+import type { Store } from "@/lib/types"
 
-export const generateStaticParams = () => stores.filter(hasStorePage).map((s) => ({ id: s.id }))
+// 見出し・説明文で使うジャンル名。「その他の飲食店」は文中では「飲食店」とする
+const genreName = (genre: StoreGenre): Texts =>
+  genre.key === "other" ? { ja: "飲食店", en: "Restaurant", "zh-cn": "餐饮店" } : genre.label
+
+const NEARBY_LIMIT = 6
+const getNearbyRestaurants = (store: Store) => {
+  const nearby = stores
+    .filter((s) => s.id !== store.id && s.genre)
+    .sort((a, b) => distanceMeters(a, store) - distanceMeters(b, store))
+  return {
+    sameGenre: nearby.filter((s) => s.genre === store.genre).slice(0, NEARBY_LIMIT),
+    others: nearby.filter((s) => s.genre !== store.genre).slice(0, NEARBY_LIMIT),
+  }
+}
+
+export const generateStaticParams = () => stores.map((s) => ({ id: s.id }))
 
 export const generateMetadata = async ({
   params,
@@ -27,6 +44,24 @@ export const generateMetadata = async ({
   if (!original) return {}
   const i18n = await getI18n()
   const store = i18n.store(original)
+  const genre = getStoreGenre(original)
+  if (genre) {
+    const label = i18n.t(genreName(genre))
+    const [{ station, meters }] = getNearestStations(original, 1)
+    return pageMetadata({
+      title: i18n.t({
+        ja: `${store.name}(${store.area}の${label})の場所・アクセス`,
+        en: `${store.name} – ${label} in ${store.area}: Address & Access`,
+        "zh-cn": `${store.name}（${store.area}・${label}）地址与交通`,
+      }),
+      description: i18n.t({
+        ja: `${store.name}は上野・御徒町エリアの${label}。住所は${store.address}、最寄りは${station.name.ja}(直線約${meters}m)。地図と近くの飲食店も掲載。`,
+        en: `${store.name} (${label}) in the Ueno and Okachimachi area of Tokyo. Address: ${store.address}. About ${meters} m from ${station.name.en} in a straight line. Map and nearby places to eat.`,
+        "zh-cn": `${store.name}是上野・御徒町地区的${label}店铺。地址：${store.address}，距${station.name["zh-cn"]}直线约${meters}米。附地图及附近餐饮店。`,
+      }),
+      path: `/stores/${store.id}`,
+    })
+  }
   return pageMetadata({
     title: store.name,
     description: i18n.t({
@@ -43,11 +78,13 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const original = getStore(id)
   if (!original) notFound()
   const i18n = await getI18n()
-  const { locale, t } = i18n
+  const { locale, t, path } = i18n
   const store = i18n.store(original)
   const note = STORE_NOTES[id]
   const genre = getStoreGenre(original)
   const articles = getArticlesByStore(store.id)
+  const stations = getNearestStations(original)
+  const nearby = genre ? getNearbyRestaurants(original) : null
   // 店舗→近くのスポット→開催中イベントの導線。上野周辺の狭い範囲なので緯度経度の平面距離で十分
   const nearbySpots = [...spots]
     .sort(
@@ -64,7 +101,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     address: { "@type": "PostalAddress", streetAddress: store.address, addressLocality: store.area },
     geo: { "@type": "GeoCoordinates", latitude: store.lat, longitude: store.lng },
     hasMap: googleMapsUrl(store.lat, store.lng),
-    url: store.officialUrl || undefined,
+    url: store.officialUrl || pageUrl(path(`/stores/${store.id}`)),
     openingHours: store.hours || undefined,
     sameAs: store.sns,
     servesCuisine: genre && genre.key !== "other" ? t(genre.label) : undefined,
@@ -77,7 +114,10 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }}
       />
       <Breadcrumb
-        items={[{ label: t({ ja: "店舗", en: "Shops", "zh-cn": "店铺" }), href: "/stores" }, { label: store.name }]}
+        items={[
+          { label: t({ ja: "店舗", en: "Shops", "zh-cn": "店铺" }), href: "/stores" },
+          { label: store.name },
+        ]}
       />
       <div>
         <span
@@ -89,6 +129,15 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           {genre ? t(genre.label) : store.category}
         </span>
         <h1 style={{ fontSize: "1.25rem", margin: "0 0 1rem" }}>{store.name}</h1>
+        {genre && (
+          <p style={{ fontSize: ".875rem", lineHeight: 1.8, margin: "0 0 1rem" }}>
+            {t({
+              ja: `${store.name}は、${store.area}エリアの${genreName(genre).ja}。最寄りは${stations[0].station.name.ja}で、直線距離は約${stations[0].meters}m。`,
+              en: `${store.name} is in the ${store.area} area (${genreName(genre).en}). The nearest station is ${stations[0].station.name.en}, about ${stations[0].meters} m away in a straight line.`,
+              "zh-cn": `${store.name}位于${store.area}地区（${genreName(genre)["zh-cn"]}）。最近的车站是${stations[0].station.name["zh-cn"]}，直线距离约${stations[0].meters}米。`,
+            })}
+          </p>
+        )}
         {note && <p style={{ fontSize: ".875rem", lineHeight: 1.8, margin: "0 0 1rem" }}>{t(note)}</p>}
         <ul style={{ listStyle: "none", padding: 0, fontSize: ".875rem", color: "var(--secondary)" }}>
           <li>
@@ -140,6 +189,36 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             {t(FOOD_LICENSE_NOTE)}
           </p>
         )}
+        <h2 style={{ fontSize: "1rem", margin: "1.25rem 0 .5rem" }}>
+          {t({ ja: "最寄り駅", en: "Nearest Stations", "zh-cn": "最近车站" })}
+        </h2>
+        <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: ".875rem", lineHeight: 1.9 }}>
+          {stations.map(({ station, meters }) => (
+            <li key={station.name.ja}>
+              {t({
+                ja: `${station.name.ja}(${station.lines.ja}) 直線約${meters}m`,
+                en: `${station.name.en} (${station.lines.en}): about ${meters} m in a straight line`,
+                "zh-cn": `${station.name["zh-cn"]}（${station.lines["zh-cn"]}）直线约${meters}米`,
+              })}
+            </li>
+          ))}
+        </ul>
+        {genre && (
+          <p style={{ fontSize: ".875rem", margin: ".75rem 0 0" }}>
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${original.name} ${original.address}`)}`}
+              target="_blank"
+              rel="noreferrer"
+              style={{ color: "var(--accent)" }}
+            >
+              {t({
+                ja: "最新の営業時間をGoogleマップで確認",
+                en: "Check current hours on Google Maps",
+                "zh-cn": "在Google地图中确认最新营业时间",
+              })}
+            </a>
+          </p>
+        )}
         <PlaceMap lat={store.lat} lng={store.lng} name={store.name} />
       </div>
 
@@ -158,6 +237,35 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             ))}
           </CardGrid>
         </div>
+      )}
+
+      {nearby && genre && nearby.sameGenre.length > 0 && (
+        <section>
+          <h2 style={{ fontSize: "1rem", marginBottom: ".75rem" }}>
+            {t({
+              ja: `近くの${genreName(genre).ja}`,
+              en: `Nearby: ${genreName(genre).en}`,
+              "zh-cn": `附近的${genreName(genre)["zh-cn"]}`,
+            })}
+          </h2>
+          <CardGrid>
+            {nearby.sameGenre.map((s) => (
+              <StoreCard key={s.id} store={s} />
+            ))}
+          </CardGrid>
+        </section>
+      )}
+      {nearby && nearby.others.length > 0 && (
+        <section>
+          <h2 style={{ fontSize: "1rem", marginBottom: ".75rem" }}>
+            {t({ ja: "近くのその他の飲食店", en: "Other Places to Eat Nearby", "zh-cn": "附近的其他餐饮店" })}
+          </h2>
+          <CardGrid>
+            {nearby.others.map((s) => (
+              <StoreCard key={s.id} store={s} />
+            ))}
+          </CardGrid>
+        </section>
       )}
 
       <GuideLinks guides={getGuidesByStore(original.id)} />

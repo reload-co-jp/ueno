@@ -41,14 +41,11 @@ export const getSpot = (id: string) => spots.find((s) => s.id === id)
 export const FOOD_LICENSE_SOURCE_URL =
   "https://www.city.taito.lg.jp/kenkohukusi/kenkokikikanrieisei/food/syokuhin-sisetu/index.html"
 
-// 個別ページを持つ店舗か。許可一覧から登録した店は店名・住所しか情報が無く、ページを作ると
-// GitHub Pagesの容量上限(1GB)も超えるため、関連記事が付くまでは一覧(/stores/)だけに載せる
+// 許可一覧から登録し、関連記事が無い店舗。画面遷移用データ(.txt)を公開から外すため(scripts/12-trim-export.ts)、
+// next/link ではなく通常の<a>でリンクする
 const articleStoreIds = new Set(allArticles.flatMap((n) => n.relatedStoreIds))
-export const hasStorePage = (store: Store) =>
-  store.source !== FOOD_LICENSE_SOURCE_URL || articleStoreIds.has(store.id)
-
-export const storePath = (store: Store) =>
-  hasStorePage(store) ? `/stores/${store.id}` : `/stores#store-${store.id}`
+export const isLicenseOnlyStore = (store: Store) =>
+  store.source === FOOD_LICENSE_SOURCE_URL && !articleStoreIds.has(store.id)
 export const getArticle = (id: string) => allArticles.find((n) => n.id === id)
 // イベントもnews.json内のcategory: "event"記事として管理する
 export const getEvent = (id: string) => allArticles.find((n) => n.id === id && hasEventPage(n))

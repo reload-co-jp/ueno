@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "TZ=Asia/Tokyo next dev",
     "lint": "eslint",
-    "build": "TZ=Asia/Tokyo next build",
+    "build": "TZ=Asia/Tokyo next build && tsx scripts/12-trim-export.ts",
     "start": "TZ=Asia/Tokyo next start",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit",

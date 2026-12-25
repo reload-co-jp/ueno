@@ -1,7 +1,7 @@
 import { Link } from "@/components/elements/link"
 import { FC, ReactNode } from "react"
 import { articlePath, NewsArticle, Spot, Store, isEventArticle } from "@/lib/types"
-import { getEventStatus, hasStorePage, storePath, type EventStatus } from "@/lib/data"
+import { getEventStatus, isLicenseOnlyStore, type EventStatus } from "@/lib/data"
 import { formatDate, formatDateRange, todayStr } from "@/lib/date"
 import { getI18n, type Texts } from "@/lib/i18n"
 import { getStoreGenre } from "@/lib/store-genres"
@@ -101,7 +101,7 @@ export const ArticleCard: FC<{ article: NewsArticle }> = async ({
 }
 
 export const StoreCard: FC<{ store: Store; note?: string }> = async ({ store: original, note }) => {
-  const { t, store: localize } = await getI18n()
+  const { t, path, store: localize } = await getI18n()
   const store = localize(original)
   const genre = getStoreGenre(original)
   const style = { borderTop: "1px solid var(--text)", paddingTop: ".25rem" }
@@ -113,29 +113,18 @@ export const StoreCard: FC<{ store: Store; note?: string }> = async ({ store: or
       <p className="card-meta">
         {[store.address, store.hours].filter(Boolean).join(t({ ja: " ・ ", en: " · ", "zh-cn": " · " }))}
       </p>
-      {!hasStorePage(original) && (
-        <p className="card-meta" style={{ color: "var(--accent)" }}>
-          {t({ ja: "Googleマップで見る", en: "View on Google Maps", "zh-cn": "在Google地图中查看" })}
-        </p>
-      )}
     </div>
   )
-  // 個別ページの無い店舗は、営業時間などを確認できるGoogleマップの検索結果へ直接つなぐ
-  if (!hasStorePage(original))
+  const href = `/stores/${original.id}`
+  // 許可一覧だけの店舗ページは画面遷移用データを公開しないため、通常の<a>で開く
+  if (isLicenseOnlyStore(original))
     return (
-      <a
-        id={`store-${original.id}`}
-        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${original.name} ${original.address}`)}`}
-        target="_blank"
-        rel="noreferrer"
-        className="card"
-        style={{ ...style, scrollMarginTop: "6rem" }}
-      >
+      <a href={`${path(href)}/`} className="card" style={style}>
         {body}
       </a>
     )
   return (
-    <Link href={storePath(original)} className="card" style={style}>
+    <Link href={href} className="card" style={style}>
       {body}
     </Link>
   )
