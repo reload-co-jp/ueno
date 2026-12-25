@@ -76,6 +76,8 @@ export const matchEntity = (
       if (
         candidateAddress &&
         "address" in entity &&
+        // 同じ番地・ビルに別の店が入ることは多いため、店舗は店名も似ている場合だけ住所一致で同一とみなす
+        (!("category" in entity) || nameSim >= 0.3) &&
         candidateAddress.replace(/\s/g, "") === entity.address.replace(/\s/g, "")
       ) {
         return { entity, level: "exact" as const, reason: "住所一致", nameSimilarity: nameSim }

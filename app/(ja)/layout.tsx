@@ -85,16 +85,18 @@ export const generateMetadata = async (): Promise<Metadata> => {
 }
 
 // 見出し用の明朝体。本文・UIはNoto Sans JP
+// 日本語フォントは100以上に分割されており、先読みすると全ファイルを毎ページ取得してしまうため無効にする。
+// 必要な分はunicode-rangeに応じてブラウザが読み込む
 const mincho = Shippori_Mincho({
   weight: ["600", "700"],
-  subsets: ["latin"],
   display: "swap",
   variable: "--font-serif",
+  preload: false,
 })
 
 const notoSans = Noto_Sans_JP({
-  subsets: ["latin"],
   display: "swap",
+  preload: false,
 })
 
 const RootLayout = async ({ children }: { children: React.ReactNode }) => {

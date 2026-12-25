@@ -4,9 +4,11 @@ import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
 import { ArticleCard, CardGrid, SpotCard, StoreCard } from "@/components/elements/card"
+import { ChipLinks } from "@/components/elements/chip-links"
 import { RelatedLinks } from "@/components/elements/related-links"
 import { areaPath, AREAS, getArea, getAreaContents } from "@/lib/areas"
 import { getI18n } from "@/lib/i18n"
+import { getRestaurantArea, getRestaurantCombinations, restaurantsHeading, restaurantsPath } from "@/lib/restaurants"
 import { eventListJsonLd, jsonLdString, pageMetadata } from "@/lib/seo"
 
 type Props = { params: Promise<{ slug: string }> }
@@ -34,6 +36,7 @@ const Page: FC<Props> = async ({ params }) => {
   const { stores, spots, events, articles } = getAreaContents(area)
   const title = t(area.title)
   const label = t(area.label)
+  const restaurantArea = getRestaurantArea(area.slug)
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
@@ -113,6 +116,21 @@ const Page: FC<Props> = async ({ params }) => {
               <SpotCard key={s.id} spot={s} />
             ))}
           </CardGrid>
+        </section>
+      )}
+
+      {restaurantArea && (
+        <section>
+          <h2 style={headingStyle}>{t(restaurantsHeading({ area: restaurantArea }))}</h2>
+          <ChipLinks
+            items={[
+              { href: restaurantsPath({ area: restaurantArea }), label: t({ ja: "すべて見る", en: "See all", "zh-cn": "查看全部" }) },
+              ...getRestaurantCombinations({ area: restaurantArea }).map((c) => ({
+                href: restaurantsPath(c),
+                label: `${t(c.genre.label)}(${c.count})`,
+              })),
+            ]}
+          />
         </section>
       )}
 

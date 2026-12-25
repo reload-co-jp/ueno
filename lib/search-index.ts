@@ -6,6 +6,8 @@ import { formatDotDate, formatEventSpan, todayStr } from "@/lib/date"
 import { guidePath, GUIDES } from "@/lib/guides"
 import { categoryLabel, localizeArticle, localizeSpot, localizeStore, type Locale, type Texts } from "@/lib/i18n"
 import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
+import { RESTAURANT_FILTERS, restaurantsHeading, restaurantsPath } from "@/lib/restaurants"
+import { getStoreGenre } from "@/lib/store-genres"
 import { articlePath, isListedEvent } from "@/lib/types"
 
 export interface SearchEntry {
@@ -34,6 +36,11 @@ const SHORTCUTS: { href: string; label: Texts; keywords: string }[] = [
   { href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL, keywords: "年末年始 正月 初詣 元日 大晦日 new year hatsumode 新年" },
   ...AREAS.map((a) => ({ href: areaPath(a), label: a.title, keywords: `${a.keyword} ${a.label.en}` })),
   ...GUIDES.map((g) => ({ href: guidePath(g), label: g.title, keywords: g.keywords })),
+  ...RESTAURANT_FILTERS.map((f) => ({
+    href: restaurantsPath(f),
+    label: restaurantsHeading(f),
+    keywords: `${f.area ? "" : "上野 御徒町"} ${f.genre?.key ?? "グルメ ランチ ディナー restaurant 餐厅"}`,
+  })),
   { href: "/features/museums", label: { ja: "上野の美術館・博物館", en: "Ueno museums", "zh-cn": "上野美术馆・博物馆" }, keywords: "美術館 博物館 ミュージアム museum 美术馆 博物馆" },
   { href: "/exhibitions", label: { ja: "上野の展示・展覧会", en: "Ueno exhibitions", "zh-cn": "上野展览" }, keywords: "展示 展覧会 アート 美術 exhibition art 展览 艺术" },
   { href: "/features/gourmet-new-stores", label: { ja: "上野のグルメ・カフェ新店", en: "New restaurants & cafés", "zh-cn": "上野美食・咖啡新店" }, keywords: "ランチ グルメ カフェ ごはん 飲食 ディナー lunch food cafe restaurant 美食 咖啡 午餐" },
@@ -79,7 +86,8 @@ export const buildSearchIndex = (locale: Locale): SearchEntry[] => {
     }),
     ...stores.map((original) => {
       const s = localizeStore(original, locale)
-      return { k: kind("store"), t: s.name, h: `/stores/${s.id}`, d: s.category, s: text(s.name, original.name, s.category, s.address, s.area) }
+      const genre = getStoreGenre(original)?.label[locale]
+      return { k: kind("store"), t: s.name, h: `/stores/${s.id}`, d: genre ?? s.category, s: text(s.name, original.name, s.category, genre, s.address, s.area) }
     }),
     ...news
       .filter((n) => !isListedEvent(n))

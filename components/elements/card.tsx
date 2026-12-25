@@ -1,9 +1,10 @@
 import { Link } from "@/components/elements/link"
 import { FC, ReactNode } from "react"
 import { articlePath, NewsArticle, Spot, Store, isEventArticle } from "@/lib/types"
-import { getEventStatus, type EventStatus } from "@/lib/data"
+import { getEventStatus, isLicenseOnlyStore, type EventStatus } from "@/lib/data"
 import { formatDate, formatDateRange, todayStr } from "@/lib/date"
 import { getI18n, type Texts } from "@/lib/i18n"
+import { getStoreGenre } from "@/lib/store-genres"
 
 export const EVENT_STATUS_LABELS: Record<EventStatus, Texts> = {
   ongoing: { ja: "開催中", en: "Now on", "zh-cn": "举办中" },
@@ -100,22 +101,31 @@ export const ArticleCard: FC<{ article: NewsArticle }> = async ({
 }
 
 export const StoreCard: FC<{ store: Store; note?: string }> = async ({ store: original, note }) => {
-  const { t, store: localize } = await getI18n()
+  const { t, path, store: localize } = await getI18n()
   const store = localize(original)
+  const genre = getStoreGenre(original)
+  const style = { borderTop: "1px solid var(--text)", paddingTop: ".25rem" }
+  const body = (
+    <div className="card-body">
+      <span className="card-label">{genre ? t(genre.label) : store.category}</span>
+      <h3 className="card-title">{store.name}</h3>
+      {note && <p className="card-summary">{note}</p>}
+      <p className="card-meta">
+        {[store.address, store.hours].filter(Boolean).join(t({ ja: " ・ ", en: " · ", "zh-cn": " · " }))}
+      </p>
+    </div>
+  )
+  const href = `/stores/${original.id}`
+  // 許可一覧だけの店舗ページは画面遷移用データを公開しないため、通常の<a>で開く
+  if (isLicenseOnlyStore(original))
+    return (
+      <a href={`${path(href)}/`} className="card" style={style}>
+        {body}
+      </a>
+    )
   return (
-    <Link
-      href={`/stores/${store.id}`}
-      className="card"
-      style={{ borderTop: "1px solid var(--text)", paddingTop: ".25rem" }}
-    >
-      <div className="card-body">
-        <span className="card-label">{store.category}</span>
-        <h3 className="card-title">{store.name}</h3>
-        {note && <p className="card-summary">{note}</p>}
-        <p className="card-meta">
-          {[store.address, store.hours].filter(Boolean).join(t({ ja: " ・ ", en: " · ", "zh-cn": " · " }))}
-        </p>
-      </div>
+    <Link href={href} className="card" style={style}>
+      {body}
     </Link>
   )
 }

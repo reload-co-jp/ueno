@@ -5,6 +5,7 @@ import { getI18n, localePath, type Texts } from "@/lib/i18n"
 import { AREAS, areaPath } from "@/lib/areas"
 import { guidePath, GUIDES, GUIDES_LABEL, GUIDES_PATH } from "@/lib/guides"
 import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
+import { RESTAURANTS_LABEL, RESTAURANTS_PATH } from "@/lib/restaurants"
 import { getSisterSites, SISTER_SITES_HEADING } from "@/lib/sister-sites"
 
 type NavItem = { href: string; label: Texts }
@@ -37,6 +38,7 @@ const NAV_GROUPS: (NavItem & { short?: Texts; children: NavItem[] })[] = [
       { href: "/features/ongoing-sales", label: { ja: "開催中のセール", en: "Ongoing sales", "zh-cn": "正在进行的促销" } },
       { href: "/features/gourmet-new-stores", label: { ja: "グルメ", en: "Food & cafés", "zh-cn": "美食" } },
       { href: "/features/monthly-openings", label: { ja: "今月の新店舗", en: "New this month", "zh-cn": "本月新店" } },
+      { href: RESTAURANTS_PATH, label: RESTAURANTS_LABEL },
       { href: "/stores", label: { ja: "店舗一覧", en: "All shops", "zh-cn": "店铺列表" } },
     ],
   },
