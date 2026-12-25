@@ -40,6 +40,12 @@ pnpm scrape && pnpm extract && pnpm dedupe-and-link
 - 画像保存は `scripts/lib/save-image.ts` の `downloadAndSaveImage("articles", url)` を tsx スクリプトの async IIFE 内で呼ぶ。
 - 記事の画像フィールド名は `imageUrl`（`image` ではない）。
 
+## 3.5 公開後の本文チェック
+
+- 抽出時のメモ（「一覧ページでは見出しが途中で省略」「具体的な日付は不明」など）がタイトル・要約・本文に残っていないか確認する。残っていればソースページから正しい情報を取って直す。
+- タイトルが「…」で途切れていたら og:title を元に付け直す。
+- `data/news.json` を手で書き換えたら、**末尾改行なし**を維持する。
+
 ## 4. 生成〜店舗登録
 
 `--since` には今日の日付（YYYY-MM-DD）を入れる。
