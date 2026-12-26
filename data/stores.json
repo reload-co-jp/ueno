@@ -10280,5 +10280,18 @@
     "officialUrl": "",
     "source": "https://www.city.taito.lg.jp/kenkohukusi/kenkokikikanrieisei/food/syokuhin-sisetu/index.html",
     "area": "アメ横"
+  },
+  {
+    "id": "pop-at-p-cafe-akihabara",
+    "name": "POP ＠P CAFE -AKIHABARA-",
+    "category": "飲食",
+    "address": "東京都千代田区神田練塀町13-1 SEEKBASE AKI-OKA MANUFACTURE",
+    "lat": 35.70071,
+    "lng": 139.774033,
+    "hours": "11:30〜22:00（フードL.O.21:00／ドリンクL.O.21:30）",
+    "openingDate": "2026-12-26",
+    "officialUrl": "",
+    "source": "https://news.infoseek.co.jp/article/prtimes_000000642_000015279/",
+    "area": "御徒町"
   }
 ]
