@@ -20,6 +20,7 @@ import {
   NEW_YEAR_LABEL,
   NEW_YEAR_PATH,
 } from "@/lib/new-year"
+import { NEW_YEAR_PICKS_PATH } from "@/lib/new-year-picks"
 import { eventListJsonLd, jsonLdString, pageMetadata } from "@/lib/seo"
 import { articlePath } from "@/lib/types"
 
@@ -86,6 +87,15 @@ const Page: FC = async () => {
               en: `This page covers the ${NEW_YEAR_EDITION} New Year holidays. It will be updated once venues announce their next schedules.`,
               "zh-cn": `本页为${NEW_YEAR_EDITION}年年末年初的信息。下一年度安排将在各设施公布后更新。`,
             })}
+      </p>
+      <p style={{ fontSize: ".875rem", margin: 0 }}>
+        <Link href={NEW_YEAR_PICKS_PATH}>
+          {t({
+            ja: "編集部が選んだ「年末年始のおすすめイベント」を見る",
+            en: "See our picks: top New Year events in Ueno",
+            "zh-cn": "查看编辑部精选「年末年初推荐活动」",
+          })}
+        </Link>
       </p>
 
       <section>

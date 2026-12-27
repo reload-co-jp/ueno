@@ -12441,7 +12441,13 @@
     "relatedStoreIds": [],
     "relatedSpotIds": [],
     "relatedEventIds": [],
-    "imageUrl": "/images/articles/bd4961781ddccf1c.jpg"
+    "imageUrl": "/images/articles/bd4961781ddccf1c.jpg",
+    "eventStartDate": "2027-01-01",
+    "eventEndDate": "2027-02-23",
+    "eventLocation": "上野東照宮 ぼたん苑",
+    "eventFee": "大人1,000円（小学生以下無料）",
+    "eventOfficialUrl": "https://uenobotanen.com/",
+    "keepArticleUrl": true
   },
   {
     "id": "710",

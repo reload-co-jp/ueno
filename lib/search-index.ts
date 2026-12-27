@@ -6,6 +6,7 @@ import { formatDotDate, formatEventSpan, todayStr } from "@/lib/date"
 import { guidePath, GUIDES } from "@/lib/guides"
 import { categoryLabel, localizeArticle, localizeSpot, localizeStore, type Locale, type Texts } from "@/lib/i18n"
 import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
+import { NEW_YEAR_PICKS_LABEL, NEW_YEAR_PICKS_PATH } from "@/lib/new-year-picks"
 import { RESTAURANT_FILTERS, restaurantsHeading, restaurantsPath } from "@/lib/restaurants"
 import { getStoreGenre } from "@/lib/store-genres"
 import { articlePath, isListedEvent } from "@/lib/types"
@@ -34,6 +35,7 @@ const SHORTCUTS: { href: string; label: Texts; keywords: string }[] = [
   { href: "/features/kids-events", label: { ja: "上野の子連れイベント", en: "Family events in Ueno", "zh-cn": "上野亲子活动" }, keywords: "子連れ 子ども こども 親子 キッズ kids family 亲子 儿童" },
   { href: "/features/exhibition-schedule", label: { ja: "上野の展覧会スケジュール", en: "Exhibition schedule", "zh-cn": "上野展览日程" }, keywords: "美術展 展覧会 スケジュール 予定 schedule exhibition 日程" },
   { href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL, keywords: "年末年始 正月 初詣 元日 大晦日 new year hatsumode 新年" },
+  { href: NEW_YEAR_PICKS_PATH, label: NEW_YEAR_PICKS_LABEL, keywords: "年末年始 正月 おすすめ イベント 冬休み 三が日 new year events 新年 推荐" },
   ...AREAS.map((a) => ({ href: areaPath(a), label: a.title, keywords: `${a.keyword} ${a.label.en}` })),
   ...GUIDES.map((g) => ({ href: guidePath(g), label: g.title, keywords: g.keywords })),
   ...RESTAURANT_FILTERS.map((f) => ({

@@ -8,6 +8,7 @@ import { GENRES, genreEvents, genreSlug, PERIODS } from "@/lib/genres"
 import { guidePath, GUIDES, GUIDES_PATH } from "@/lib/guides"
 import { isArticleTranslated, LOCALES } from "@/lib/i18n"
 import { NEW_YEAR_PATH } from "@/lib/new-year"
+import { NEW_YEAR_PICKS_PATH } from "@/lib/new-year-picks"
 import { RESTAURANT_FILTERS, restaurantsPath } from "@/lib/restaurants"
 import { localeAlternates, pageUrl, SITE_URL } from "@/lib/seo"
 import { articlePath } from "@/lib/types"
@@ -31,6 +32,7 @@ const STATIC_PATHS = [
   "/features/museums",
   EXHIBITION_SCHEDULE_PATH,
   NEW_YEAR_PATH,
+  NEW_YEAR_PICKS_PATH,
   ...AREAS.map(areaPath),
   GUIDES_PATH,
   ...GUIDES.map(guidePath),

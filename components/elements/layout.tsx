@@ -5,6 +5,7 @@ import { getI18n, localePath, type Texts } from "@/lib/i18n"
 import { AREAS, areaPath } from "@/lib/areas"
 import { guidePath, GUIDES, GUIDES_LABEL, GUIDES_PATH } from "@/lib/guides"
 import { NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
+import { NEW_YEAR_PICKS_LABEL, NEW_YEAR_PICKS_PATH } from "@/lib/new-year-picks"
 import { RESTAURANTS_LABEL, RESTAURANTS_PATH } from "@/lib/restaurants"
 import { getSisterSites, SISTER_SITES_HEADING } from "@/lib/sister-sites"
 
@@ -24,6 +25,7 @@ const NAV_GROUPS: (NavItem & { short?: Texts; children: NavItem[] })[] = [
       { href: "/features/free-events", label: { ja: "無料イベント", en: "Free events", "zh-cn": "免费活动" } },
       { href: "/features/kids-events", label: { ja: "子連れ・親子", en: "Family events", "zh-cn": "亲子活动" } },
       { href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL },
+      { href: NEW_YEAR_PICKS_PATH, label: NEW_YEAR_PICKS_LABEL },
     ],
   },
   {

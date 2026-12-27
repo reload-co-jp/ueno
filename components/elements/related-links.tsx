@@ -3,10 +3,16 @@ import { FC } from "react"
 import { getI18n, type Texts } from "@/lib/i18n"
 import { GUIDES_LABEL, GUIDES_PATH } from "@/lib/guides"
 import { isNewYearSeason, NEW_YEAR_LABEL, NEW_YEAR_PATH } from "@/lib/new-year"
+import { NEW_YEAR_PICKS_LABEL, NEW_YEAR_PICKS_PATH } from "@/lib/new-year-picks"
 
 // 検索流入用ハブページ間の内部リンク。孤立ページを作らないよう各一覧・特集・記事ページ下部に置く
 export const HUB_LINKS: { href: string; label: Texts }[] = [
-  ...(isNewYearSeason() ? [{ href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL }] : []),
+  ...(isNewYearSeason()
+    ? [
+        { href: NEW_YEAR_PICKS_PATH, label: NEW_YEAR_PICKS_LABEL },
+        { href: NEW_YEAR_PATH, label: NEW_YEAR_LABEL },
+      ]
+    : []),
   {
     href: "/events",
     label: {
