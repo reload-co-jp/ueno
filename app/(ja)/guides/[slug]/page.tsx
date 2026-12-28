@@ -28,6 +28,8 @@ export const generateMetadata = async ({ params }: Props): Promise<Metadata> => 
 
 const bodyStyle = { fontSize: ".875rem", lineHeight: 1.8, margin: 0 }
 
+const noteStyle = { fontSize: ".8125rem", color: "var(--secondary)", margin: 0, lineHeight: 1.7 }
+
 const VisitorTable: FC<NonNullable<GuideSection["table"]>> = async ({ spotIds, fields }) => {
   const i18n = await getI18n()
   const { t } = i18n
@@ -111,6 +113,13 @@ const Page: FC<Props> = async ({ params }) => {
                   })}
                 </CardGrid>
               )}
+              {s.source && (
+                <p style={bodyStyle}>
+                  <a href={s.source.href} target="_blank" rel="noreferrer" style={{ color: "var(--accent)" }}>
+                    {t(s.source.label)}
+                  </a>
+                </p>
+              )}
               {s.link && (
                 <p style={bodyStyle}>
                   <Link href={s.link.href}>{t(s.link.label)}</Link>
@@ -121,15 +130,18 @@ const Page: FC<Props> = async ({ params }) => {
         )
       })}
 
-      <p style={{ fontSize: ".8125rem", color: "var(--secondary)", margin: 0, lineHeight: 1.7 }}>
-        {guide.checkedNote && guide.checkedAt
-          ? t(guide.checkedNote)(formatDate(guide.checkedAt, locale))
-          : t({
-              ja: `開館時間・料金などは${formatDate(VISITOR_INFO_CHECKED_AT, locale)}に各施設の公式サイトで確認した内容。臨時の変更もあるため、最新情報は公式サイトで確認したい。`,
-              en: `Hours and admission were checked on each venue's official website on ${formatDate(VISITOR_INFO_CHECKED_AT, locale)}. Check official websites for the latest changes.`,
-              "zh-cn": `开放时间・门票等为${formatDate(VISITOR_INFO_CHECKED_AT, locale)}在各设施官网确认的内容。可能临时变更，请以官网最新信息为准。`,
-            })}
-      </p>
+      {guide.checkedNote && guide.checkedAt && (
+        <p style={noteStyle}>{t(guide.checkedNote)(formatDate(guide.checkedAt, locale))}</p>
+      )}
+      {(!guide.checkedNote || guide.sections.some((s) => s.table)) && (
+        <p style={noteStyle}>
+          {t({
+            ja: `施設の開館時間・料金などは${formatDate(VISITOR_INFO_CHECKED_AT, locale)}に各施設の公式サイトで確認した内容。臨時の変更もあるため、最新情報は公式サイトで確認したい。`,
+            en: `Venue hours and admission were checked on each venue's official website on ${formatDate(VISITOR_INFO_CHECKED_AT, locale)}. Check official websites for the latest changes.`,
+            "zh-cn": `设施开放时间・门票等为${formatDate(VISITOR_INFO_CHECKED_AT, locale)}在各设施官网确认的内容。可能临时变更，请以官网最新信息为准。`,
+          })}
+        </p>
+      )}
       <GuideLinks guides={GUIDES.filter((g) => g !== guide)} />
       <RelatedLinks />
     </div>
