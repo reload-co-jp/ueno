@@ -13,9 +13,9 @@ const TITLES: Texts = {
   "zh-cn": "上野观光指南｜路线・门票・休馆日・交通",
 }
 const DESCRIPTIONS: Texts = {
-  ja: "上野観光に役立つガイドを一覧で紹介。モデルコース、美術館・博物館・動物園の料金と休館日、月曜日や雨の日の過ごし方、無料開放日、上野駅の出口案内をまとめている。",
-  en: "Practical guides to visiting Ueno: itineraries, museum and zoo hours and admission, Mondays, rainy days, free days and which station exit to use.",
-  "zh-cn": "汇总上野观光实用指南：推荐路线、美术馆・博物馆・动物园门票与休馆日、周一与雨天玩法、免费开放日及上野站出口指南。",
+  ja: "上野観光に役立つガイドを一覧で紹介。モデルコース、美術館・博物館・動物園の料金と休館日、月曜日や雨の日の過ごし方、無料開放日、子連れ・夜の楽しみ方、花見、上野公園と駅ナカの食事、成田空港への行き方、上野駅の出口案内をまとめている。",
+  en: "Practical guides to visiting Ueno: itineraries, museum and zoo hours and admission, Mondays, rainy days, free days, family trips, evenings, cherry blossoms, where to eat, getting to Narita Airport and which station exit to use.",
+  "zh-cn": "汇总上野观光实用指南：推荐路线、美术馆・博物馆・动物园门票与休馆日、周一与雨天玩法、免费开放日、亲子与夜间游玩、赏樱、公园与车站内用餐、前往成田机场的方式及上野站出口指南。",
 }
 
 export const generateMetadata = async (): Promise<Metadata> => {

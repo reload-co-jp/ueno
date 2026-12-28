@@ -19,6 +19,7 @@ import {
   getStoreRestaurantArea,
   restaurantsHeading,
   restaurantsPath,
+  RESTAURANT_STATIONS,
   type RestaurantFilter,
 } from "@/lib/restaurants"
 import { distanceMeters, getNearestStations } from "@/lib/stations"
@@ -100,6 +101,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     ...(area && pageGenre ? getRestaurantCombinations({ area, genre: pageGenre }) : []),
     ...(pageGenre ? [{ genre: pageGenre }] : []),
     ...(area ? [{ area }] : []),
+    ...(genre ? RESTAURANT_STATIONS.filter((s) => s === stations[0].station).map((station) => ({ station })) : []),
   ]
   const nearby = genre ? getNearbyRestaurants(original) : null
   // 店舗→近くのスポット→開催中イベントの導線。上野周辺の狭い範囲なので緯度経度の平面距離で十分

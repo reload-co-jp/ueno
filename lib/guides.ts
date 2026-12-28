@@ -1,5 +1,6 @@
 // 季節や開催状況に左右されない恒常ガイド(「上野 美術館 休館日」「上野 無料」「上野 雨の日」等の検索向け)。
 // 料金・時間は lib/visitor-info.ts から表示し、本文には重複して書かない
+import { AREA_GUIDES } from "@/lib/area-guides"
 import { GACHI_CHUKA_GUIDE } from "@/lib/gachi-chuka"
 import type { Texts } from "@/lib/i18n"
 import type { VisitorInfoField } from "@/lib/visitor-info"
@@ -15,6 +16,8 @@ export interface GuideSection {
   // 店舗カード
   storeIds?: string[]
   link?: { href: string; label: Texts }
+  // 出典・公式サイト(外部リンク)
+  source?: { href: string; label: Texts }
 }
 
 export interface Guide {
@@ -433,6 +436,7 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  ...AREA_GUIDES,
   GACHI_CHUKA_GUIDE,
 ]
 
