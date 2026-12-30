@@ -10293,5 +10293,19 @@
     "officialUrl": "",
     "source": "https://news.infoseek.co.jp/article/prtimes_000000642_000015279/",
     "area": "御徒町"
+  },
+  {
+    "id": "omedetaiyaki-honpo-ecute-ueno",
+    "name": "おめで鯛焼き本舗 エキュート上野店",
+    "category": "スイーツ・パン",
+    "genre": "sweets-bakery",
+    "address": "東京都台東区上野7-1-1 JR上野駅3F エキュート上野 おやつパーク内",
+    "lat": 35.713696,
+    "lng": 139.776917,
+    "hours": "月～木 10:00～20:00、金 10:00～21:00、土・日・祝 9:00～20:00",
+    "openingDate": "2026-11-20",
+    "officialUrl": "",
+    "source": "https://taito.goguynet.jp/2026/12/29/ecuteueno/",
+    "area": "上野駅"
   }
 ]
