@@ -11,7 +11,7 @@ import { FOOD_LICENSE_SOURCE_URL, getArticlesByStore, getStore, spots, stores } 
 import { formatDate } from "@/lib/date"
 import { STORE_NOTES } from "@/lib/gachi-chuka"
 import { getGuidesByStore } from "@/lib/guides"
-import { getI18n, type Texts } from "@/lib/i18n"
+import { getI18n, type Locale, type Texts } from "@/lib/i18n"
 import { jsonLdString, pageMetadata, pageUrl } from "@/lib/seo"
 import {
   getRestaurantCombinations,
@@ -25,7 +25,13 @@ import {
 import { distanceMeters, getNearestStations } from "@/lib/stations"
 import { FOOD_LICENSE_NOTE, getStoreGenre, type StoreGenre } from "@/lib/store-genres"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
+import { STORE_MENUS } from "@/lib/store-menus"
 import type { Store } from "@/lib/types"
+
+const formatYen = (price: number, locale: Locale) => {
+  const n = price.toLocaleString("en-US")
+  return locale === "en" ? `¥${n}` : `${n}${locale === "ja" ? "円" : "日元"}`
+}
 
 // 見出し・説明文で使うジャンル名。「その他の飲食店」は文中では「飲食店」とする
 const genreName = (genre: StoreGenre): Texts =>
@@ -91,6 +97,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { locale, t, path } = i18n
   const store = i18n.store(original)
   const note = STORE_NOTES[id]
+  const menu = STORE_MENUS[id]
   const genre = getStoreGenre(original)
   const articles = getArticlesByStore(store.id)
   const stations = getNearestStations(original)
@@ -208,6 +215,42 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           <p style={{ fontSize: ".75rem", color: "var(--secondary)", lineHeight: 1.7, margin: ".5rem 0 0" }}>
             {t(FOOD_LICENSE_NOTE)}
           </p>
+        )}
+        {menu && (
+          <section>
+            <h2 style={{ fontSize: "1rem", margin: "1.25rem 0 .5rem" }}>
+              {t({ ja: "楽しめるメニュー", en: "What to Order", "zh-cn": "推荐菜品" })}
+            </h2>
+            <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: ".875rem", lineHeight: 1.9 }}>
+              {menu.items.map((item) => (
+                <li key={item.name.ja}>
+                  <strong>{t(item.name)}</strong>
+                  {item.price && ` ${formatYen(item.price, locale)}`}
+                  {item.note && (
+                    <span style={{ display: "block", color: "var(--secondary)", lineHeight: 1.7 }}>{t(item.note)}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+            <p style={{ fontSize: ".75rem", color: "var(--secondary)", lineHeight: 1.7, margin: ".5rem 0 0" }}>
+              <a href={menu.source} target="_blank" rel="noreferrer" style={{ color: "var(--accent)" }}>
+                {t({ ja: "メニューの掲載元", en: "Menu source", "zh-cn": "菜单信息来源" })}
+              </a>
+              {menu.updated &&
+                t({
+                  ja: `(${menu.updated.replace("-0", "-").replace("-", "年")}月更新)`,
+                  en: ` (updated ${menu.updated})`,
+                  "zh-cn": `（${menu.updated.replace("-0", "-").replace("-", "年")}月更新）`,
+                })}
+              {t({
+                ja: "。内容や価格は変わることがあるため、注文前に店舗で確認すること。",
+                en: ". Dishes and prices may change, so please check with the restaurant.",
+                "zh-cn": "。菜品和价格可能变更，点餐前请向店铺确认。",
+              })}
+              {menu.items.some((item) => item.price) &&
+                t({ ja: "価格は税込。", en: " Prices include tax.", "zh-cn": "价格含税。" })}
+            </p>
+          </section>
         )}
         <h2 style={{ fontSize: "1rem", margin: "1.25rem 0 .5rem" }}>
           {t({ ja: "最寄り駅", en: "Nearest Stations", "zh-cn": "最近车站" })}
