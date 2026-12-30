@@ -1,8 +1,9 @@
 // 飲食店の一覧ページ(/restaurants/)。「上野 居酒屋」「御徒町 ラーメン」等の検索向けに、
-// ジャンル別 /restaurants/[genre]・エリア別 /restaurants/[area]・その組み合わせ /restaurants/[area]/[genre] を生成する
+// ジャンル別 /restaurants/[genre]・エリア別 /restaurants/[area]・その組み合わせ /restaurants/[area]/[genre]・
+// 駅別 /restaurants/station/[station] を生成する
 import { stores } from "@/lib/data"
 import type { Texts } from "@/lib/i18n"
-import { getNearestStations } from "@/lib/stations"
+import { getNearestStations, STATIONS, type Station } from "@/lib/stations"
 import { STORE_GENRES, type StoreGenre } from "@/lib/store-genres"
 import type { Store } from "@/lib/types"
 
@@ -36,6 +37,8 @@ const MIN_COMBINATION_STORES = 5
 export interface RestaurantFilter {
   area?: RestaurantArea
   genre?: StoreGenre
+  // この駅が最寄りの店。area・genre とは組み合わせない
+  station?: Station
 }
 
 export const getRestaurantArea = (key: string) => RESTAURANT_AREAS.find((a) => a.key === key)
@@ -45,13 +48,13 @@ export const getStoreRestaurantArea = (store: Store) => RESTAURANT_AREAS.find((a
 const nearestMeters = (store: Store) => getNearestStations(store, 1)[0].meters
 
 // 駅に近い順
-export const getRestaurants = ({ area, genre }: RestaurantFilter) =>
+export const getRestaurants = ({ area, genre, station }: RestaurantFilter) =>
   stores
-    .filter((s) => s.genre && (!genre || s.genre === genre.key) && (!area || area.storeAreas.includes(s.area)))
+    .filter((s) => s.genre && (!genre || s.genre === genre.key) && (!area || area.storeAreas.includes(s.area)) && (!station || getNearestStations(s, 1)[0].station === station))
     .sort((a, b) => nearestMeters(a) - nearestMeters(b))
 
-export const restaurantsPath = ({ area, genre }: RestaurantFilter) =>
-  [RESTAURANTS_PATH, area?.key, genre?.key].filter(Boolean).join("/")
+export const restaurantsPath = ({ area, genre, station }: RestaurantFilter) =>
+  [RESTAURANTS_PATH, station && `station/${station.key}`, area?.key, genre?.key].filter(Boolean).join("/")
 
 const COMBINATIONS = RESTAURANT_AREAS.flatMap((area) =>
   RESTAURANT_GENRES.map((genre) => ({ area, genre, count: getRestaurants({ area, genre }).length }))
@@ -60,16 +63,30 @@ const COMBINATIONS = RESTAURANT_AREAS.flatMap((area) =>
 export const getRestaurantCombinations = ({ area, genre }: RestaurantFilter = {}) =>
   COMBINATIONS.filter((c) => (!area || c.area.key === area.key) && (!genre || c.genre.key === genre.key))
 
+// 駅別ページを作る駅。上野駅はエリア別の「上野駅周辺」と検索意図が重なるため除き、店舗数が少ない駅も作らない
+const MIN_STATION_STORES = 5
+export const RESTAURANT_STATIONS = STATIONS.filter(
+  (station) => station.key !== "ueno" && getRestaurants({ station }).length >= MIN_STATION_STORES
+)
+export const getRestaurantStation = (key: string) => RESTAURANT_STATIONS.find((s) => s.key === key)
+
 // 生成する全ページの絞り込み条件(sitemap・検索用)
 export const RESTAURANT_FILTERS: RestaurantFilter[] = [
   {},
   ...RESTAURANT_GENRES.map((genre) => ({ genre })),
   ...RESTAURANT_AREAS.map((area) => ({ area })),
   ...COMBINATIONS.map(({ area, genre }) => ({ area, genre })),
+  ...RESTAURANT_STATIONS.map((station) => ({ station })),
 ]
 
 // 「御徒町の居酒屋」「上野・御徒町のラーメン」等のページ名
-export const restaurantsHeading = ({ area, genre }: RestaurantFilter): Texts => {
+export const restaurantsHeading = ({ area, genre, station }: RestaurantFilter): Texts => {
+  if (station)
+    return {
+      ja: `${station.name.ja}近くの飲食店一覧`,
+      en: `Places to Eat near ${station.name.en}`,
+      "zh-cn": `${station.name["zh-cn"]}附近餐饮店一览`,
+    }
   const place: Texts = area?.label ?? { ja: "上野・御徒町", en: "Ueno & Okachimachi", "zh-cn": "上野・御徒町" }
   const kind: Texts = genre?.label ?? { ja: "飲食店", en: "Places to Eat", "zh-cn": "餐饮店" }
   return {

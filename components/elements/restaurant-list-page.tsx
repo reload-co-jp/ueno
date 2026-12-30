@@ -13,6 +13,7 @@ import {
   getRestaurants,
   RESTAURANT_AREAS,
   RESTAURANT_GENRES,
+  RESTAURANT_STATIONS,
   restaurantsHeading,
   restaurantsPath,
   RESTAURANTS_LABEL,
@@ -29,6 +30,19 @@ export const restaurantListMetadata = async (filter: RestaurantFilter): Promise<
   const list = getRestaurants(filter)
   const heading = t(restaurantsHeading(filter))
   const names = list.slice(0, 3).map((s) => localize(s).name)
+  const { station } = filter
+  if (station) {
+    const genres = topGenres(list).map(({ genre, count }) => t({ ja: `${genre.label.ja}${count}店`, en: `${genre.label.en} (${count})`, "zh-cn": `${genre.label["zh-cn"]}${count}家` }))
+    return pageMetadata({
+      title: t({ ja: `${heading}【${list.length}店】`, en: `${heading} (${list.length})`, "zh-cn": `${heading}【${list.length}家】` }),
+      description: t({
+        ja: `${station.name.ja}(${station.lines.ja})が最寄りの飲食店${list.length}店を駅に近い順に紹介。${genres.join("、")}など。住所・駅からの距離・地図を確認できる。`,
+        en: `${list.length} places to eat whose nearest station is ${station.name.en} (${station.lines.en}), closest first: ${genres.join(", ")} and more, with addresses and maps.`,
+        "zh-cn": `按距离由近到远介绍以${station.name["zh-cn"]}（${station.lines["zh-cn"]}）为最近车站的${list.length}家餐饮店，包括${genres.join("、")}等，可查看地址、距离及地图。`,
+      }),
+      path: restaurantsPath(filter),
+    })
+  }
   return pageMetadata({
     title: t({ ja: `${heading}【${list.length}店】`, en: `${heading} (${list.length})`, "zh-cn": `${heading}【${list.length}家】` }),
     description: t({
@@ -39,6 +53,13 @@ export const restaurantListMetadata = async (filter: RestaurantFilter): Promise<
     path: restaurantsPath(filter),
   })
 }
+
+// 店舗数の多いジャンル(駅別ページの説明用)
+const topGenres = (list: Store[]) =>
+  RESTAURANT_GENRES.map((genre) => ({ genre, count: list.filter((s) => s.genre === genre.key).length }))
+    .filter((g) => g.count > 0)
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 3)
 
 const FOOD_LICENSE_NOTE_PREFIX: Texts = { ja: "掲載店の多くは、", en: " Most listings: ", "zh-cn": "多数店铺信息：" }
 
@@ -68,11 +89,11 @@ const RestaurantCards: FC<{ stores: Store[] }> = async ({ stores }) => {
 
 // /restaurants/ 以下の一覧ページ共通。絞り込みなし=入口、ジャンルのみ=エリア別、エリアのみ=ジャンル別に店を並べる
 export const RestaurantListPage: FC<{ filter: RestaurantFilter }> = async ({ filter }) => {
-  const { area, genre } = filter
+  const { area, genre, station } = filter
   const { t, path, store: localize } = await getI18n()
   const list = getRestaurants(filter)
   const heading = t(restaurantsHeading(filter))
-  const isTop = !area && !genre
+  const isTop = !area && !genre && !station
   const count = (n: number) => t({ ja: `(${n}店)`, en: ` (${n})`, "zh-cn": `(${n}家)` })
 
   const sections = isTop
@@ -89,7 +110,7 @@ export const RestaurantListPage: FC<{ filter: RestaurantFilter }> = async ({ fil
         : STORE_GENRES.map((g) => ({
             key: g.key,
             label: t(g.label),
-            path: getRestaurantCombinations({ area, genre: g }).length > 0 ? restaurantsPath({ area, genre: g }) : null,
+            path: area && getRestaurantCombinations({ area, genre: g }).length > 0 ? restaurantsPath({ area, genre: g }) : null,
             stores: list.filter((s) => s.genre === g.key),
           })).filter((s) => s.stores.length > 0)
 
@@ -120,6 +141,12 @@ export const RestaurantListPage: FC<{ filter: RestaurantFilter }> = async ({ fil
         : t({ ja: "エリアでさがす", en: "Browse by Area", "zh-cn": "按地区查找" }),
       items: chips(areaLinks),
     },
+    {
+      key: "station",
+      title: t({ ja: "駅でさがす", en: "Browse by Station", "zh-cn": "按车站查找" }),
+      // ジャンル・エリアで絞り込んだページでは導線が増えすぎるため出さない
+      items: isTop || station ? chips(RESTAURANT_STATIONS.map((s) => ({ filter: { station: s }, label: s.name, count: getRestaurants({ station: s }).length }))) : [],
+    },
   ].filter((g) => g.items.length > 0)
 
   const jsonLd = {
@@ -144,6 +171,7 @@ export const RestaurantListPage: FC<{ filter: RestaurantFilter }> = async ({ fil
           { label: t(RESTAURANTS_LABEL), ...(isTop ? {} : { href: RESTAURANTS_PATH }) },
           ...(area ? [{ label: t(area.label), ...(genre ? { href: restaurantsPath({ area }) } : {}) }] : []),
           ...(genre ? [{ label: t(genre.label) }] : []),
+          ...(station ? [{ label: t(station.name) }] : []),
         ]}
       />
       <h1 style={{ fontSize: "1.125rem", margin: 0 }}>
@@ -157,6 +185,12 @@ export const RestaurantListPage: FC<{ filter: RestaurantFilter }> = async ({ fil
               en: `Browse ${list.length} places to eat around Ueno, Okachimachi, Yushima and Negishi by cuisine or area.`,
               "zh-cn": `可按类型和地区查找上野・御徒町・汤岛・根岸周边的${list.length}家餐饮店。`,
             })
+          : station
+            ? t({
+                ja: `${station.name.ja}(${station.lines.ja})が最寄り駅になる${list.length}店を、ジャンル別に駅から近い順で掲載。店名から住所・地図・近くの飲食店を確認できる。`,
+                en: `${list.length} places whose nearest station is ${station.name.en} (${station.lines.en}), grouped by cuisine and listed closest first. Open each one for its address, map and other places to eat nearby.`,
+                "zh-cn": `以${station.name["zh-cn"]}（${station.lines["zh-cn"]}）为最近车站的${list.length}家店铺，按类型分组、由近到远列出。点击店名可查看地址、地图及附近餐饮店。`,
+              })
           : t({
               ja: `${heading.replace(/一覧$/, "")}${list.length}店を、最寄り駅に近い順に掲載。店名から住所・地図・近くの飲食店を確認できる。`,
               en: `${list.length} places, listed by distance from the nearest station. Open each one for its address, map and other places to eat nearby.`,
