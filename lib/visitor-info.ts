@@ -13,6 +13,8 @@ export interface VisitorInfo {
   access?: Texts
   // 休館中などの重要なお知らせ
   notice?: Texts
+  // この施設だけ別の日に確認した場合の確認日(無ければVISITOR_INFO_CHECKED_AT)
+  checkedAt?: string
   source: string
 }
 
@@ -48,6 +50,11 @@ export const VISITOR_INFO: Record<string, VisitorInfo> = {
     source: "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/index.html",
   },
   tnm: {
+    notice: {
+      ja: "本館2〜4室は2027年4月25日まで閉室。東洋館3室・8室は当面の間閉室",
+      en: "Honkan rooms 2–4 are closed until Apr 25, 2027. Toyokan rooms 3 and 8 are closed until further notice",
+      "zh-cn": "本馆2～4室闭室至2027年4月25日。东洋馆3室・8室暂时闭室",
+    },
     hours: {
       ja: "9:30〜17:00。金・土曜と、月曜が祝日の場合の日曜は20:00まで(入館は閉館30分前まで)",
       en: "9:30–17:00; until 20:00 on Fridays, Saturdays and Sundays before a Monday holiday (last entry 30 min before closing)",
@@ -76,6 +83,11 @@ export const VISITOR_INFO: Record<string, VisitorInfo> = {
     source: "https://www.tnm.jp/modules/r_free_page/index.php?id=113",
   },
   nmwa: {
+    notice: {
+      ja: "常設展は2027年1月12日から施設整備点検のため閉室。3月20日以降に再開予定",
+      en: "The permanent collection galleries close from Jan 12, 2027 for maintenance and are due to reopen on or after Mar 20",
+      "zh-cn": "常设展厅因设施检修自2027年1月12日起闭室，预计3月20日以后重新开放",
+    },
     hours: {
       ja: "9:30〜17:30。金・土曜は20:00まで(入室は閉室30分前まで)",
       en: "9:30–17:30; until 20:00 on Fridays and Saturdays (last entry 30 min before closing)",
@@ -104,6 +116,11 @@ export const VISITOR_INFO: Record<string, VisitorInfo> = {
     source: "https://www.nmwa.go.jp/jp/visit/",
   },
   kahaku: {
+    notice: {
+      ja: "改修工事のため、地球館2階「科学と技術の歩み」の一部エリアを閉鎖中",
+      en: "Part of the \"Progress in Science and Technology\" area on 2F of the Global Gallery is closed for renovation",
+      "zh-cn": "因改建工程，地球馆2层“科学与技术的历程”部分区域关闭中",
+    },
     hours: {
       ja: "9:00〜17:00(最終入場は16:30)",
       en: "9:00–17:00 (last entry 16:30)",
@@ -259,6 +276,69 @@ export const VISITOR_INFO: Record<string, VisitorInfo> = {
     },
     source: "https://www.t-bunka.jp/",
   },
+  sougakudou: {
+    notice: {
+      ja: "日曜コンサートは2027年2月28日まで休演の予定",
+      en: "Sunday concerts are suspended until Feb 28, 2027",
+      "zh-cn": "周日音乐会预计停演至2027年2月28日",
+    },
+    hours: { ja: "9:30〜16:30(入場は16:00まで)", en: "9:30–16:30 (last entry 16:00)", "zh-cn": "9:30–16:30（最晚入场16:00）" },
+    closed: {
+      ja: "公開日は日・火・水曜。木〜土曜はホールの使用がない日のみ公開。月曜(祝休日の場合は翌平日)、12月29日〜1月3日、特別整理期間は休館",
+      en: "Open Sundays, Tuesdays and Wednesdays; Thursdays to Saturdays only when the hall is not in use. Closed Mondays (next weekday if a holiday), Dec 29–Jan 3 and special maintenance periods",
+      "zh-cn": "周日・周二・周三开放；周四至周六仅在音乐厅无使用安排时开放。周一（逢节假日则次个工作日）、12月29日–1月3日、特别整理期间休馆",
+    },
+    fee: {
+      ja: "一般300円、小・中・高校生100円",
+      en: "Adults ¥300, elementary to high school students ¥100",
+      "zh-cn": "成人300日元，中小学生・高中生100日元",
+    },
+    free: {
+      ja: "台東区内在住の高校生相当年齢以下、区内在学の小・中・高校生は無料",
+      en: "Free for high-school-age and younger residents of Taito City and students attending school there",
+      "zh-cn": "台东区居住的高中生年龄及以下者、区内就读的中小学生・高中生免费",
+    },
+    access: {
+      ja: "JR上野駅公園口から徒歩約10分、銀座線・日比谷線上野駅、京成上野駅から徒歩約15分",
+      en: "About 10 min walk from JR Ueno (Park Exit); 15 min from Ueno (Ginza/Hibiya lines) or Keisei Ueno",
+      "zh-cn": "JR上野站公园口步行约10分钟，地铁上野站・京成上野站步行约15分钟",
+    },
+    checkedAt: "2026-12-31",
+    source: "https://www.taitogeibun.net/sougakudou/kengaku/",
+  },
+  bentendo: {
+    hours: { ja: "9:00〜17:00", en: "9:00–17:00", "zh-cn": "9:00–17:00" },
+    checkedAt: "2026-12-31",
+    source: "https://bentendo.kaneiji.jp/about",
+  },
+  "ecute-ueno": {
+    hours: {
+      ja: "改札内3階のスイーツ、弁当・惣菜、グッズは9:00〜21:00(金曜は22:00まで)。カフェ・レストランは10:00〜22:00(日曜・祝日は21:00まで)。一部店舗は異なる",
+      en: "3F inside the gates: sweets, bento and goods 9:00–21:00 (until 22:00 on Fridays); cafes and restaurants 10:00–22:00 (until 21:00 on Sundays and holidays). Some shops differ",
+      "zh-cn": "检票口内3层：甜品、便当熟食、杂货9:00–21:00（周五至22:00）；咖啡馆・餐厅10:00–22:00（周日・节假日至21:00）。部分店铺不同",
+    },
+    access: {
+      ja: "JR上野駅の改札内3階と公園改札外",
+      en: "3F inside the ticket gates of JR Ueno Station, and outside the Park Gate",
+      "zh-cn": "JR上野站检票口内3层及公园检票口外",
+    },
+    checkedAt: "2026-12-31",
+    source: "https://www.ecute.jp/ueno/access",
+  },
+  "matsuzakaya-ueno": {
+    hours: {
+      ja: "地下1階・1階は10:00〜20:00、中2階・2階は10:00〜19:00、3〜8階は10:00〜18:30。一部店舗は異なる",
+      en: "B1F–1F 10:00–20:00, mezzanine–2F 10:00–19:00, 3F–8F 10:00–18:30. Some shops differ",
+      "zh-cn": "地下1层・1层10:00–20:00，中2层・2层10:00–19:00，3–8层10:00–18:30。部分店铺不同",
+    },
+    access: {
+      ja: "銀座線上野広小路駅直結。大江戸線上野御徒町駅から徒歩1分、JR御徒町駅から徒歩2分、日比谷線仲御徒町駅から徒歩3分、京成上野駅から徒歩7分",
+      en: "Directly connected to Ueno-hirokoji (Ginza Line); 1 min walk from Ueno-okachimachi (Oedo Line), 2 min from JR Okachimachi, 3 min from Naka-okachimachi (Hibiya Line), 7 min from Keisei Ueno",
+      "zh-cn": "与银座线上野广小路站直接相连。大江户线上野御徒町站步行1分钟，JR御徒町站步行2分钟，日比谷线仲御徒町站步行3分钟，京成上野站步行7分钟",
+    },
+    checkedAt: "2026-12-31",
+    source: "https://www.matsuzakaya.co.jp/ueno/hours.html",
+  },
 }
 
 export const VISITOR_INFO_LABELS: Record<"hours" | "closed" | "fee" | "free" | "access" | "notice", Texts> = {
@@ -269,4 +349,20 @@ export const VISITOR_INFO_LABELS: Record<"hours" | "closed" | "fee" | "free" | "
   free: { ja: "無料の対象・日", en: "Free admission", "zh-cn": "免费对象・日期" },
   access: { ja: "アクセス", en: "Access", "zh-cn": "交通" },
 }
+// 店舗・庭園・寺院は「開館時間」と呼ばないため、施設種別(翻訳前)に合わせた項目名を使う
+const HOURS_LABELS: Record<string, Texts> = {
+  商業施設: { ja: "営業時間", en: "Hours", "zh-cn": "营业时间" },
+  百貨店: { ja: "営業時間", en: "Hours", "zh-cn": "营业时间" },
+  動物園: { ja: "開園時間", en: "Hours", "zh-cn": "开放时间" },
+  庭園: { ja: "開園時間", en: "Hours", "zh-cn": "开放时间" },
+  寺院: { ja: "開門時間", en: "Hours", "zh-cn": "开放时间" },
+}
+const CLOSED_LABELS: Record<string, Texts> = {
+  動物園: { ja: "休園日", en: "Closed", "zh-cn": "休园日" },
+  庭園: { ja: "休園日", en: "Closed", "zh-cn": "休园日" },
+}
+export const visitorInfoLabel = (field: VisitorInfoField, spotType: string): Texts =>
+  (field === "hours" && HOURS_LABELS[spotType]) ||
+  (field === "closed" && CLOSED_LABELS[spotType]) ||
+  VISITOR_INFO_LABELS[field]
 export type VisitorInfoField = keyof typeof VISITOR_INFO_LABELS

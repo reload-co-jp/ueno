@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { Link } from "@/components/elements/link"
 import { notFound } from "next/navigation"
-import { FC } from "react"
+import { FC, Fragment } from "react"
 import { GuideLinks } from "@/components/elements/guide-links"
 import { InArticleAd } from "@/components/elements/ad-slot"
 import { Breadcrumb } from "@/components/elements/breadcrumb"
@@ -24,7 +24,8 @@ import { getI18n, type Texts } from "@/lib/i18n"
 import { absoluteUrl, eventListJsonLd, jsonLdString, pageMetadata, pageUrl } from "@/lib/seo"
 import { articlePath, isEventArticle, isListedEvent, type NewsArticle, type Spot } from "@/lib/types"
 import { EVENT_STATUS_LABELS } from "@/components/elements/card"
-import { VISITOR_INFO, VISITOR_INFO_CHECKED_AT, VISITOR_INFO_LABELS, type VisitorInfoField } from "@/lib/visitor-info"
+import { SPOT_DETAILS, SPOT_DETAILS_CHECKED_AT } from "@/lib/spot-details"
+import { VISITOR_INFO, VISITOR_INFO_CHECKED_AT, visitorInfoLabel, type VisitorInfoField } from "@/lib/visitor-info"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 
 // 施設種別→Schema.orgの型。該当が無いものはTouristAttraction
@@ -48,7 +49,17 @@ const spotHeading = (original: Spot, name: string): Texts => {
     en: `${name}: Events & Exhibitions`,
     "zh-cn": `${name}活动・展览资讯`,
   }
-  if (!VISITOR_INFO[original.id]?.hours) return base
+  const info = VISITOR_INFO[original.id]
+  if (!info?.hours) return base
+  // 料金・休館日の案内が無い施設(商業施設・寺院)は時間だけを見出しに出す
+  if (!info.fee) {
+    const hours = visitorInfoLabel("hours", original.type)
+    return {
+      ja: `${base.ja}｜${hours.ja}`,
+      en: `${name}: Hours & Events`,
+      "zh-cn": `${base["zh-cn"]}｜${hours["zh-cn"]}`,
+    }
+  }
   const isGarden = original.type === "動物園" || original.type === "庭園"
   return {
     ja: `${base.ja}｜料金・${isGarden ? "開園時間・休園日" : "開館時間・休館日"}`,
@@ -133,7 +144,7 @@ export const generateMetadata = async ({
   const info = VISITOR_INFO[original.id]
   // 料金・時間を検索結果のスニペットに出す
   const visitorSummary = (["fee", "hours"] as const)
-    .map((f) => info?.[f] && `${t(VISITOR_INFO_LABELS[f])}: ${t(info[f])}${t({ ja: "。", en: ". ", "zh-cn": "。" })}`)
+    .map((f) => info?.[f] && `${t(visitorInfoLabel(f, original.type))}: ${t(info[f])}${t({ ja: "。", en: ". ", "zh-cn": "。" })}`)
     .filter(Boolean)
     .join("")
   const metadata = await pageMetadata({
@@ -158,6 +169,7 @@ export const generateMetadata = async ({
 
 const sectionHeadingStyle = { fontSize: "1rem", margin: "0 0 .75rem" }
 const linkStyle = { color: "var(--accent)" }
+const detailTextStyle = { fontSize: ".875rem", lineHeight: 1.8, margin: 0 }
 
 const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { id } = await params
@@ -176,6 +188,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const mapUrl = googleMapsUrl(spot.lat, spot.lng)
   const hub = SPOT_HUBS[original.id]
   const visitorInfo = VISITOR_INFO[original.id]
+  const details = SPOT_DETAILS[original.id]
   const venueGroups = getVenueGroups(original, todayStr())
   const pastByMonth = groupByEndMonth(pastEvents)
 
@@ -183,6 +196,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     "@context": "https://schema.org",
     "@type": SCHEMA_TYPES[original.type] ?? "TouristAttraction",
     name: spot.name,
+    description: details && t(details.overview),
     image: spot.imageUrl ? absoluteUrl(spot.imageUrl) : undefined,
     address: {
       "@type": "PostalAddress",
@@ -270,6 +284,40 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             "zh-cn": `汇总上野・${spot.area}地区${spot.type}「${spot.name}」正在举办及即将举办的活动、展览和相关新闻。`,
           })}
         </p>
+        {details && (
+          <section style={{ marginBottom: "1.5rem" }}>
+            <h2 style={sectionHeadingStyle}>
+              {t({ ja: `${spot.name}について`, en: `About ${spot.name}`, "zh-cn": `关于${spot.name}` })}
+            </h2>
+            <p style={detailTextStyle}>{t(details.overview)}</p>
+            <h3 style={{ fontSize: ".9375rem", margin: "1rem 0 .5rem" }}>
+              {t({ ja: "見どころ・特徴", en: "Highlights", "zh-cn": "看点・特色" })}
+            </h3>
+            <dl style={{ margin: 0 }}>
+              {details.highlights.map(({ title, text }) => (
+                <div key={title.ja} style={{ marginBottom: ".75rem" }}>
+                  <dt style={{ fontSize: ".875rem", fontWeight: 700 }}>{t(title)}</dt>
+                  <dd style={{ ...detailTextStyle, marginTop: ".125rem" }}>{t(text)}</dd>
+                </div>
+              ))}
+            </dl>
+            <p style={{ fontSize: ".75rem", color: "var(--secondary)", margin: 0 }}>
+              {t({
+                ja: `${formatDate(SPOT_DETAILS_CHECKED_AT, locale)}時点の情報。出典: `,
+                en: `As of ${formatDate(SPOT_DETAILS_CHECKED_AT, locale)}. Sources: `,
+                "zh-cn": `截至${formatDate(SPOT_DETAILS_CHECKED_AT, locale)}的信息。来源：`,
+              })}
+              {details.sources.map((url, i) => (
+                <Fragment key={url}>
+                  {i > 0 && " / "}
+                  <a href={url} target="_blank" rel="noreferrer" style={linkStyle}>
+                    {new URL(url).hostname}
+                  </a>
+                </Fragment>
+              ))}
+            </p>
+          </section>
+        )}
         <h2 style={sectionHeadingStyle}>{t({ ja: "施設情報", en: "Information", "zh-cn": "设施信息" })}</h2>
         <ul
           style={{
@@ -286,7 +334,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
               return (
                 value && (
                   <li key={f}>
-                    {t(VISITOR_INFO_LABELS[f])}: {t(value)}
+                    {t(visitorInfoLabel(f, original.type))}: {t(value)}
                   </li>
                 )
               )
@@ -318,9 +366,9 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         {visitorInfo && (
           <p style={{ fontSize: ".75rem", color: "var(--secondary)", margin: ".5rem 0 0" }}>
             {t({
-              ja: `利用案内は${formatDate(VISITOR_INFO_CHECKED_AT, locale)}時点。最新情報は`,
-              en: `Visitor information as of ${formatDate(VISITOR_INFO_CHECKED_AT, locale)}. Latest details: `,
-              "zh-cn": `使用指南为${formatDate(VISITOR_INFO_CHECKED_AT, locale)}时的信息。最新信息请见`,
+              ja: `利用案内は${formatDate(visitorInfo.checkedAt ?? VISITOR_INFO_CHECKED_AT, locale)}時点。最新情報は`,
+              en: `Visitor information as of ${formatDate(visitorInfo.checkedAt ?? VISITOR_INFO_CHECKED_AT, locale)}. Latest details: `,
+              "zh-cn": `使用指南为${formatDate(visitorInfo.checkedAt ?? VISITOR_INFO_CHECKED_AT, locale)}时的信息。最新信息请见`,
             })}
             <a href={visitorInfo.source} target="_blank" rel="noreferrer" style={linkStyle}>
               {t({ ja: "公式の利用案内", en: "official visitor information", "zh-cn": "官方使用指南" })}
