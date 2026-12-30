@@ -12988,6 +12988,216 @@
         "address": "Inside Oyatsu Park, ecute Ueno, JR Ueno Station 3F, 7-1-1 Ueno, Taito-ku, Tokyo",
         "hours": "Mon–Thu 10:00–20:00, Fri 10:00–21:00, Sat, Sun & holidays 9:00–20:00"
       }
+    },
+    "saemaeul-sikdang-ueno": {
+      "hash": "261a3c21070f0a1a",
+      "fields": {
+        "name": "Saemaeul Sikdang Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "Ueno C-Road Bldg. 2F, 4-4-5 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-22:40"
+      }
+    },
+    "hong-kong-banjeom-0410-ueno": {
+      "hash": "8b08d544ab288cbd",
+      "fields": {
+        "name": "Hong Kong Banjeom 0410 Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "Ueno C-Road Bldg. 1F, 4-4-5 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-22:40"
+      }
+    },
+    "doya-jjamppong": {
+      "hash": "e3401a3273a2496a",
+      "fields": {
+        "name": "Doya Jjamppong",
+        "category": "Food & Drink",
+        "area": "Higashi-Ueno",
+        "address": "Chuo Bldg. 1F, 1-14-12 Higashi-Ueno, Taito-ku, Tokyo",
+        "hours": "Mon–Fri 11:00-15:00 & 17:00-22:00; Sat, Sun & holidays 11:00-21:30"
+      }
+    },
+    "tonmakkori-ueno": {
+      "hash": "f83cfa16bef721ae",
+      "fields": {
+        "name": "Tonmakkori Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "D.B Ueno II 2F, 6-16-7 Ueno, Taito-ku, Tokyo",
+        "hours": "Mon–Fri 16:30-23:00; Sat, Sun & holidays 12:00-23:00"
+      }
+    },
+    "tonchan-ueno": {
+      "hash": "6f9042bf94666e87",
+      "fields": {
+        "name": "Tonchan Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "Ueno-Hirokoji Nagatani Bldg. 1F, 2-8-7 Ueno, Taito-ku, Tokyo",
+        "hours": "17:00-5:00 the next day"
+      }
+    },
+    "hiton-17": {
+      "hash": "e596943f7839bd99",
+      "fields": {
+        "name": "Hiton 17 (飛豚17)",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "Matsumoto Tokeiten Bldg. 1F & 2F, 4-7-5 Ueno, Taito-ku, Tokyo",
+        "hours": "12:00-4:00 the next day"
+      }
+    },
+    "kanmi-ueno-honten": {
+      "hash": "276d3176a8ed2ec2",
+      "fields": {
+        "name": "Kanmi Ueno Main Shop (韓味)",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "Yasutomi Bldg. 1F, 4-5-11 Ueno, Taito-ku, Tokyo",
+        "hours": "12:00-1:00 the next day"
+      }
+    },
+    "todaemun-ueno-hirokoji": {
+      "hash": "31eb8c9ec0d87acb",
+      "fields": {
+        "name": "Yakiniku & Korean Food Todaemun Ueno-Hirokoji",
+        "category": "Food & Drink",
+        "area": "Yushima",
+        "address": "Shalom Yushima 1F, 3-38-15 Yushima, Bunkyo-ku, Tokyo",
+        "hours": "Tue–Fri 11:30-15:00 & 16:30-2:30 the next day; Sat 11:30-2:30 the next day; Sun 11:30-2:00 the next day"
+      }
+    },
+    "wangsan-sijiacai-ueno": {
+      "hash": "1c65a9ca40eb78c8",
+      "fields": {
+        "name": "Wang-san Sijiacai Ueno-Okachimachi",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "Koki Bldg. 2F, 4-2-8 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-24:00"
+      }
+    },
+    "haidilao-ueno": {
+      "hash": "fa1678f55ea9bdda",
+      "fields": {
+        "name": "Haidilao Hot Pot Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "Hulic Ueno-Hirokoji Bldg. 3F, 1-20-11 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-6:00 the next day"
+      }
+    },
+    "loushang-chongqing-hotpot-ueno": {
+      "hash": "e05d66743fd21b09",
+      "fields": {
+        "name": "Lou Shang Chongqing Hot Pot Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "Ueno C-Road Bldg. 5F, 4-4-5 Ueno, Taito-ku, Tokyo",
+        "hours": "11:30-23:00"
+      }
+    },
+    "shancheng-lameizi-ueno": {
+      "hash": "c1c51edc95cb04be",
+      "fields": {
+        "name": "Shancheng Lameizi Chongqing Hot Pot Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Park",
+        "address": "UENO3153 Bldg. 3F, 1-57 Uenokoen, Taito-ku, Tokyo",
+        "hours": "11:00-23:00"
+      }
+    },
+    "fanjie-laohuoguo-ueno": {
+      "hash": "da193b8ff8a9d7bc",
+      "fields": {
+        "name": "Fan Jie Lao Huo Guo Ueno Main Shop",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "Miura Bldg. 4F, 4-3-8 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-15:00 & 17:00-23:00"
+      }
+    },
+    "panda-hotpot-ueno": {
+      "hash": "3115d26b13ea6eee",
+      "fields": {
+        "name": "Panda Hot Pot Ueno",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "Passage Bldg. 1F & 2F, 4-6-9 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-24:00"
+      }
+    },
+    "sajiao-xiaojiuguan-ueno": {
+      "hash": "1a6b813e435f7bce",
+      "fields": {
+        "name": "Sa Jiao Xiao Jiu Guan Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "B&V Bldg. 7F, 4-4-6 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-23:30"
+      }
+    },
+    "ajibo-tetsunabeso": {
+      "hash": "add1a57ad1451a25",
+      "fields": {
+        "name": "Ajibo Tetsunabeso",
+        "category": "Food & Drink",
+        "area": "Ueno-Hirokoji",
+        "address": "1-12-9 Ueno, Taito-ku, Tokyo",
+        "hours": "17:00-23:00"
+      }
+    },
+    "sanyang-kaitai-ueno": {
+      "hash": "329584b2db0b7097",
+      "fields": {
+        "name": "San Yang Kai Tai",
+        "category": "Food & Drink",
+        "area": "Ueno Station Front",
+        "address": "TSD Bldg. 2F, 7-3-2 Ueno, Taito-ku, Tokyo",
+        "hours": "11:00-15:00 & 17:00-23:30"
+      }
+    },
+    "long-yan-ge-iriya": {
+      "hash": "15f537437afe8f12",
+      "fields": {
+        "name": "Long Yan Ge",
+        "category": "Food & Drink",
+        "area": "Negishi/Iriya",
+        "address": "Okubo Bldg. 1F & 2F, 2-30-8 Iriya, Taito-ku, Tokyo",
+        "hours": "11:00-15:00 & 17:00-23:00 (closed Wednesdays)"
+      }
+    },
+    "niu-mo-wang-ueno": {
+      "hash": "2a5c7a8ca1123390",
+      "fields": {
+        "name": "Niu Mo Wang Ueno",
+        "category": "Food & Drink",
+        "area": "Ameyoko",
+        "address": "OAK Bldg. B1F, 4-8-9 Ueno, Taito-ku, Tokyo",
+        "hours": "Mon–Sat & holidays 11:00-6:00 the next day; Sun 11:00-23:00"
+      }
+    },
+    "beijing-kaoyadian-ueno": {
+      "hash": "c93f558c6135e383",
+      "fields": {
+        "name": "Beijing Kaoya Dian Ueno",
+        "category": "Food & Drink",
+        "area": "Ueno Park",
+        "address": "UENO3153 Bldg. 1F, 1-57 Uenokoen, Taito-ku, Tokyo",
+        "hours": "11:00-23:00"
+      }
+    },
+    "xi-yang-men-okachimachi-honten": {
+      "hash": "6535fa6c6e473d05",
+      "fields": {
+        "name": "Xi Yang Men Okachimachi Main Shop",
+        "category": "Food & Drink",
+        "area": "Yushima",
+        "address": "Espace Ueno-Hirokoji 4F, 3-38-11 Yushima, Bunkyo-ku, Tokyo",
+        "hours": "11:00-15:00 & 17:00-23:30 (closed Tuesdays)"
+      }
     }
   }
 }

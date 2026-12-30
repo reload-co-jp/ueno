@@ -12988,6 +12988,216 @@
         "address": "东京都台东区上野7-1-1 JR上野站3F ecute上野 Oyatsu Park内",
         "hours": "周一至周四 10:00～20:00、周五 10:00～21:00、周六・周日・节假日 9:00～20:00"
       }
+    },
+    "saemaeul-sikdang-ueno": {
+      "hash": "261a3c21070f0a1a",
+      "fields": {
+        "name": "Saemaeul食堂上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-5 上野C-Road大厦 2F",
+        "hours": "11:00-22:40"
+      }
+    },
+    "hong-kong-banjeom-0410-ueno": {
+      "hash": "8b08d544ab288cbd",
+      "fields": {
+        "name": "香港饭店0410 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-5 上野C-Road大厦 1F",
+        "hours": "11:00-22:40"
+      }
+    },
+    "doya-jjamppong": {
+      "hash": "e3401a3273a2496a",
+      "fields": {
+        "name": "Doya炒码面（どやちゃんぽん）",
+        "category": "餐饮",
+        "area": "东上野",
+        "address": "东京都台东区东上野1-14-12 中央大厦 1F",
+        "hours": "周一至周五 11:00-15:00・17:00-22:00、周六・周日・节假日 11:00-21:30"
+      }
+    },
+    "tonmakkori-ueno": {
+      "hash": "f83cfa16bef721ae",
+      "fields": {
+        "name": "Tonmakkori（トンマッコル）上野店",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野6-16-7 D・B上野II 2F",
+        "hours": "周一至周五 16:30-23:00、周六・周日・节假日 12:00-23:00"
+      }
+    },
+    "tonchan-ueno": {
+      "hash": "6f9042bf94666e87",
+      "fields": {
+        "name": "Tonchan（とんちゃん）上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野2-8-7 上野广小路永谷大厦 1F",
+        "hours": "17:00-次日5:00"
+      }
+    },
+    "hiton-17": {
+      "hash": "e596943f7839bd99",
+      "fields": {
+        "name": "飞豚17",
+        "category": "餐饮",
+        "area": "阿美横",
+        "address": "东京都台东区上野4-7-5 松本时计店大厦 1・2F",
+        "hours": "12:00-次日4:00"
+      }
+    },
+    "kanmi-ueno-honten": {
+      "hash": "276d3176a8ed2ec2",
+      "fields": {
+        "name": "韩味 上野总店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-5-11 安富大厦 1F",
+        "hours": "12:00-次日1:00"
+      }
+    },
+    "todaemun-ueno-hirokoji": {
+      "hash": "31eb8c9ec0d87acb",
+      "fields": {
+        "name": "烤肉韩国料理 东大门 上野广小路",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都文京区汤岛3-38-15 Shalom汤岛 1F",
+        "hours": "周二至周五 11:30-15:00・16:30-次日2:30、周六 11:30-次日2:30、周日 11:30-次日2:00"
+      }
+    },
+    "wangsan-sijiacai-ueno": {
+      "hash": "1c65a9ca40eb78c8",
+      "fields": {
+        "name": "王先生私家菜 上野御徒町店",
+        "category": "餐饮",
+        "area": "阿美横",
+        "address": "东京都台东区上野4-2-8 光辉大厦 2F",
+        "hours": "11:00-24:00"
+      }
+    },
+    "haidilao-ueno": {
+      "hash": "fa1678f55ea9bdda",
+      "fields": {
+        "name": "海底捞火锅 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-20-11 Hulic上野广小路大厦 3F",
+        "hours": "11:00-次日6:00"
+      }
+    },
+    "loushang-chongqing-hotpot-ueno": {
+      "hash": "e05d66743fd21b09",
+      "fields": {
+        "name": "楼上重庆火锅 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-5 上野C-Road大厦 5F",
+        "hours": "11:30-23:00"
+      }
+    },
+    "shancheng-lameizi-ueno": {
+      "hash": "c1c51edc95cb04be",
+      "fields": {
+        "name": "山城辣妹子重庆火锅 上野店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-57 UENO3153大厦 3F",
+        "hours": "11:00-23:00"
+      }
+    },
+    "fanjie-laohuoguo-ueno": {
+      "hash": "da193b8ff8a9d7bc",
+      "fields": {
+        "name": "凡姐老火锅 上野总店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-3-8 三浦大厦 4F",
+        "hours": "11:00-15:00・17:00-23:00"
+      }
+    },
+    "panda-hotpot-ueno": {
+      "hash": "3115d26b13ea6eee",
+      "fields": {
+        "name": "熊猫火锅 上野店",
+        "category": "餐饮",
+        "area": "阿美横",
+        "address": "东京都台东区上野4-6-9 Passage大厦 1・2F",
+        "hours": "11:00-24:00"
+      }
+    },
+    "sajiao-xiaojiuguan-ueno": {
+      "hash": "1a6b813e435f7bce",
+      "fields": {
+        "name": "撒椒小酒馆 上野店",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野4-4-6 B&V大厦 7F",
+        "hours": "11:00-23:30"
+      }
+    },
+    "ajibo-tetsunabeso": {
+      "hash": "add1a57ad1451a25",
+      "fields": {
+        "name": "味坊铁锅庄",
+        "category": "餐饮",
+        "area": "上野广小路",
+        "address": "东京都台东区上野1-12-9",
+        "hours": "17:00-23:00"
+      }
+    },
+    "sanyang-kaitai-ueno": {
+      "hash": "329584b2db0b7097",
+      "fields": {
+        "name": "三羊开泰",
+        "category": "餐饮",
+        "area": "上野站前",
+        "address": "东京都台东区上野7-3-2 TSD大厦 2F",
+        "hours": "11:00-15:00・17:00-23:30"
+      }
+    },
+    "long-yan-ge-iriya": {
+      "hash": "15f537437afe8f12",
+      "fields": {
+        "name": "龙艳阁",
+        "category": "餐饮",
+        "area": "根岸・入谷",
+        "address": "东京都台东区入谷2-30-8 大久保大厦 1・2F",
+        "hours": "11:00-15:00・17:00-23:00（周三休息）"
+      }
+    },
+    "niu-mo-wang-ueno": {
+      "hash": "2a5c7a8ca1123390",
+      "fields": {
+        "name": "牛魔王 上野店",
+        "category": "餐饮",
+        "area": "阿美横",
+        "address": "东京都台东区上野4-8-9 OAK大厦 B1F",
+        "hours": "周一至周六・节假日 11:00-次日6:00、周日 11:00-23:00"
+      }
+    },
+    "beijing-kaoyadian-ueno": {
+      "hash": "c93f558c6135e383",
+      "fields": {
+        "name": "北京烤鸭店 上野店",
+        "category": "餐饮",
+        "area": "上野公园",
+        "address": "东京都台东区上野公园1-57 UENO3153大厦 1F",
+        "hours": "11:00-23:00"
+      }
+    },
+    "xi-yang-men-okachimachi-honten": {
+      "hash": "6535fa6c6e473d05",
+      "fields": {
+        "name": "喜羊门 御徒町总店",
+        "category": "餐饮",
+        "area": "汤岛",
+        "address": "东京都文京区汤岛3-38-11 Espace上野广小路 4F",
+        "hours": "11:00-15:00・17:00-23:30（周二休息）"
+      }
     }
   }
 }
