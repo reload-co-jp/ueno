@@ -83,7 +83,10 @@ export const formatMaterials = (materials: Material[]): string =>
 
 // サイトに登録済みの会場の情報(紹介・アクセス等)。催しの会場が登録施設のときに、会場案内の根拠として渡す
 export const formatVenueInfo = (
-  article: Pick<NewsArticle, "id" | "title" | "relatedSpotIds" | "eventLocation">
+  article: Pick<
+    NewsArticle,
+    "id" | "title" | "relatedSpotIds" | "eventLocation"
+  >
 ): string =>
   getArticleSpotIds(article as NewsArticle)
     .slice(0, 2)
@@ -111,6 +114,7 @@ export const WRITING_RULES = `- 与えられた事実情報と参考資料に書
 - 会場の情報は、会場の紹介とアクセスに使う。催しの内容や料金の根拠にはしない。
 - 参加自体は無料でも入館料・入園料が別に必要な場合は、料金に「無料」とだけ書かず、必要な入館料・入園料を明記する。
 - 受付期間や特典の配布が終わったものは、終了したことが分かるように書くか、省く。
+- 見出しは「## 見出し」、その下の小見出しは「### 小見出し」のMarkdownで書く。「■」や記号なしの見出しは使わない。
 - 「資料によると」「詳細は不明」など、執筆の過程や不足情報への言及は書かない。`
 
 export const BODY_SCHEMA = {

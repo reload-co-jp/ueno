@@ -12,11 +12,11 @@ import {
 const TEMPLATES: Partial<Record<Category, string>> = {
   new_opening: `【上野】○○が○月○日にオープン！
 
-概要
+## 概要
 
-店舗の特徴・主なメニューや商品
+## 店舗の特徴・主なメニューや商品
 
-店舗情報
+## 店舗情報
 - 店名
 - 住所
 - 営業時間
@@ -25,11 +25,11 @@ const TEMPLATES: Partial<Record<Category, string>> = {
 - アクセス`,
   event: `【上野】○○開催！○月○日から○○で
 
-概要
+## 概要
 
-見どころ・内容
+## 見どころ・内容
 
-イベント情報
+## イベント情報
 - 開催期間
 - 開催時間
 - 休館日
@@ -39,11 +39,11 @@ const TEMPLATES: Partial<Record<Category, string>> = {
 - アクセス`,
   exhibition: `【上野】○○開催！○月○日から○○で
 
-概要
+## 概要
 
-見どころ・内容
+## 見どころ・内容
 
-イベント情報
+## イベント情報
 - 開催期間
 - 開催時間
 - 休館日
