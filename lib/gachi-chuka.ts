@@ -138,6 +138,112 @@ export const STORE_NOTES: Record<string, Texts> = {
     en: "Yunnan cuisine, including steam-pot chicken and mixian rice noodles.",
     "zh-cn": "云南菜馆，可以品尝汽锅鸡和米线。",
   },
+  "wangsan-sijiacai-ueno": {
+    ja: "四川料理などの定番に加え、日本では店の少ない貴州料理を出す中華料理店。",
+    en: "A Chinese restaurant that serves dishes from Guizhou, rarely found in Japan, alongside Sichuan and other standards.",
+    "zh-cn": "除川菜等常见菜式外，还提供在日本较少见的贵州菜。",
+  },
+  "loushang-chongqing-hotpot-ueno": {
+    ja: "重慶火鍋の店。スープは4種類から選べ、辛さも調整できる。",
+    en: "A Chongqing hot pot restaurant with a choice of four broths and adjustable heat.",
+    "zh-cn": "重庆火锅店，有4种锅底可选，辣度也可调整。",
+  },
+  "shancheng-lameizi-ueno": {
+    ja: "上野駅前のビル3階にある重慶火鍋の店。鍋を格子状に仕切った重慶式の「九宮格」で麻辣スープを味わえる。",
+    en: "Chongqing hot pot on the third floor of a building in front of Ueno Station. The mala broth can be ordered in a jiugongge, the city's grid-divided pot.",
+    "zh-cn": "位于上野站前大楼3层的重庆火锅店，可用重庆特色的“九宫格”锅品尝麻辣锅底。",
+  },
+  "fanjie-laohuoguo-ueno": {
+    ja: "重慶火鍋の店。仕切りのある鍋を使い、火力の強い中央で肉、弱い周囲で野菜と、具材ごとに煮分ける。",
+    en: "A Chongqing hot pot restaurant using a divided pot: meat cooks in the hotter center and vegetables around the cooler edge.",
+    "zh-cn": "重庆火锅店，使用分格锅，火力强的中央涮肉、火力弱的四周煮蔬菜。",
+  },
+  "haidilao-ueno": {
+    ja: "四川省で創業した火鍋チェーンの上野店。目の前で麺を伸ばすカンフー麺のパフォーマンスがあり、翌朝6時まで営業する。",
+    en: "The Ueno branch of a hot pot chain founded in Sichuan. Noodles can be stretched at your table as a performance, and it is open until 6:00 a.m.",
+    "zh-cn": "创立于四川的火锅连锁店上野店。可观看现场拉面的“功夫面”表演，营业至次日清晨6点。",
+  },
+  "panda-hotpot-ueno": {
+    ja: "池袋の火鍋店の2号店。パンダの飾りで埋まる店内で、食べ放題の火鍋を出す。",
+    en: "The second branch of an Ikebukuro hot pot restaurant, serving all-you-can-eat hot pot in a panda-filled dining room.",
+    "zh-cn": "池袋火锅店的2号店，店内满是熊猫装饰，提供自助火锅。",
+  },
+  "sanyang-kaitai-ueno": {
+    ja: "羊肉専門店。羊の背骨を煮込む「羊蝎子」や、薬膳火鍋の食べ放題がある。",
+    en: "A mutton specialist with yangxiezi (stewed lamb spine) and all-you-can-eat medicinal hot pot.",
+    "zh-cn": "羊肉专门店，有羊蝎子和自助药膳火锅。",
+  },
+  "sajiao-xiaojiuguan-ueno": {
+    ja: "ネオンが光る店内の四川料理店。麻婆豆腐や担々麺のほか、焼いた魚を煮込む「烤魚」もある。",
+    en: "A neon-lit Sichuan restaurant serving mapo tofu, dan dan noodles and kaoyu, grilled fish simmered in sauce.",
+    "zh-cn": "霓虹灯装饰的四川菜馆，除麻婆豆腐、担担面外还有烤鱼。",
+  },
+  "ajibo-tetsunabeso": {
+    ja: "羊香味坊・老酒舗と同じ味坊グループの店。テーブルに埋め込まれた鉄鍋で、中国東北地方の煮込み料理を作る。",
+    en: "From the Ajibo group, which also runs Yang Xiang Ajibo and Lao Jiu Pu. Northeastern Chinese stews are cooked in iron pots built into the tables.",
+    "zh-cn": "与羊香味坊、老酒铺同属味坊集团，用嵌在餐桌上的铁锅烹制中国东北炖菜。",
+  },
+  "long-yan-ge-iriya": {
+    ja: "入谷の江西料理店。麻婆豆腐などの定番のほかに、江西省の料理をまとめた品書きがある。",
+    en: "A restaurant in Iriya with a separate menu of dishes from Jiangxi Province, in addition to standards such as mapo tofu.",
+    "zh-cn": "位于入谷的江西菜馆，除麻婆豆腐等常见菜外，另有江西菜菜单。",
+  },
+  "niu-mo-wang-ueno": {
+    ja: "手打ち麺の店。店名にもなっている牛肉麺のほか、河南省の名物「燴麺」がある。",
+    en: "A hand-pulled noodle shop known for its namesake beef noodles, with huimian, a specialty of Henan Province, also on the menu.",
+    "zh-cn": "手工面馆，除招牌牛肉面外，还有河南名吃烩面。",
+  },
+  "beijing-kaoyadian-ueno": {
+    ja: "上野駅前にある北京ダックの店。約120種類の中国料理の食べ放題も行う。",
+    en: "A Peking duck restaurant in front of Ueno Station that also offers an all-you-can-eat menu of about 120 Chinese dishes.",
+    "zh-cn": "位于上野站前的北京烤鸭店，也提供约120种中国菜的自助畅吃。",
+  },
+  "xi-yang-men-okachimachi-honten": {
+    ja: "羊料理の店。炭火で焼いた大きな羊肉を、テーブルで切り分ける。",
+    en: "A lamb restaurant where large cuts are charcoal-grilled and carved at the table.",
+    "zh-cn": "羊肉料理店，将炭火烤制的大块羊肉在桌边切分。",
+  },
+  // 韓国料理(ガチ中華ガイドには載せず、店舗ページだけに表示する)
+  "saemaeul-sikdang-ueno": {
+    ja: "韓国の料理研究家ペク・ジョンウォン氏が手がける食堂チェーンの上野店。サムギョプサルなどの肉料理が中心。",
+    en: "The Ueno branch of a restaurant chain by Korean food personality Paik Jong-won, centered on samgyeopsal and other grilled meats.",
+    "zh-cn": "韩国料理研究家白钟元创办的连锁食堂上野店，以五花肉等烤肉为主。",
+  },
+  "hong-kong-banjeom-0410-ueno": {
+    ja: "韓国式中華の専門店。黒味噌のチャジャン麺、辛いちゃんぽん、韓国風酢豚のタンスユクがある。",
+    en: "A Korean-Chinese specialist serving jajangmyeon (black bean noodles), spicy jjamppong and tangsuyuk (sweet-and-sour pork).",
+    "zh-cn": "韩式中餐专门店，有炸酱面、辣味炒码面和糖醋肉。",
+  },
+  "doya-jjamppong": {
+    ja: "韓国式ちゃんぽんの専門店。イカ・豚肉・野菜を使ったちゃんぽんと、ジャージャー麺が看板。",
+    en: "A Korean-style jjamppong specialist. The signatures are noodle soup with squid, pork and vegetables, and jajangmyeon.",
+    "zh-cn": "韩式炒码面专门店，招牌是加入鱿鱼、猪肉和蔬菜的炒码面以及炸酱面。",
+  },
+  "tonmakkori-ueno": {
+    ja: "マッコリと韓国料理の居酒屋。サムギョプサルやチーズダッカルビがある。",
+    en: "A Korean izakaya for makgeolli, with samgyeopsal and cheese dakgalbi.",
+    "zh-cn": "主打马格利酒的韩式居酒屋，有五花肉和芝士辣炒鸡排。",
+  },
+  "tonchan-ueno": {
+    ja: "生の三段バラ肉を焼くサムギョプサルの店。ドラム缶のテーブルが並び、翌朝5時まで営業する。",
+    en: "A samgyeopsal restaurant grilling fresh pork belly at oil-drum tables, open until 5:00 a.m.",
+    "zh-cn": "主打生五花肉的烤肉店，店内摆着油桶餐桌，营业至次日清晨5点。",
+  },
+  "hiton-17": {
+    ja: "チヂミやトッポギ、ヤンニョムチキンを韓国焼酎と楽しむ居酒屋。昼12時から翌朝4時まで営業する。",
+    en: "An izakaya pairing jeon, tteokbokki and yangnyeom chicken with soju, open from noon to 4:00 a.m.",
+    "zh-cn": "可就着韩国烧酒品尝煎饼、炒年糕和甜辣炸鸡的居酒屋，中午12点营业至次日清晨4点。",
+  },
+  "kanmi-ueno-honten": {
+    ja: "サムギョプサルや鍋料理の韓国料理店。半個室があり、食べ放題コースも用意する。",
+    en: "A Korean restaurant for samgyeopsal and hot pots, with semi-private rooms and all-you-can-eat courses.",
+    "zh-cn": "供应五花肉和锅类的韩国餐厅，设有半包间，也有自助套餐。",
+  },
+  "todaemun-ueno-hirokoji": {
+    ja: "焼肉と韓国料理の店。サムギョプサル、チャプチェ、チヂミなどがあり、深夜まで営業する。",
+    en: "Yakiniku and Korean dishes such as samgyeopsal, japchae and jeon, served until late at night.",
+    "zh-cn": "提供烤肉和韩国料理的店，有五花肉、炒杂菜、煎饼等，营业至深夜。",
+  },
 }
 
 export const GACHI_CHUKA_GUIDE: Guide = {
@@ -184,6 +290,8 @@ export const GACHI_CHUKA_GUIDE: Guide = {
         "yang-tan-zhang-ueno-okachimachi",
         "jiunianshiban-ueno",
         "yangguifei-yangtangguan-okachimachi",
+        "ajibo-tetsunabeso",
+        "xi-yang-men-okachimachi-honten",
       ],
     },
     {
@@ -201,11 +309,24 @@ export const GACHI_CHUKA_GUIDE: Guide = {
         "weishang-hunan-ueno",
         "saisaikou-ueno",
         "li-xiaoqi-malatang-ueno",
+        "sajiao-xiaojiuguan-ueno",
       ],
     },
     {
       heading: { ja: "火鍋・鍋料理", en: "Hot pot", "zh-cn": "火锅・锅物" },
-      storeIds: ["jiujiu-laohuoguo-ueno", "heshenggu-ueno", "sainuu-ueno", "anlaoye-frog-hotpot-ueno", "weihuang-yushima"],
+      storeIds: [
+        "jiujiu-laohuoguo-ueno",
+        "loushang-chongqing-hotpot-ueno",
+        "shancheng-lameizi-ueno",
+        "fanjie-laohuoguo-ueno",
+        "haidilao-ueno",
+        "panda-hotpot-ueno",
+        "sanyang-kaitai-ueno",
+        "heshenggu-ueno",
+        "sainuu-ueno",
+        "anlaoye-frog-hotpot-ueno",
+        "weihuang-yushima",
+      ],
     },
     {
       heading: { ja: "ハラール中華・ウイグル・西北料理", en: "Halal, Uyghur & northwestern Chinese", "zh-cn": "清真・维吾尔・西北菜" },
@@ -217,8 +338,17 @@ export const GACHI_CHUKA_GUIDE: Guide = {
       storeIds: ["aliya-qingzhen-ueno", "sheep-man", "changan-dapaidang-ueno"],
     },
     {
-      heading: { ja: "北京・上海・広東・雲南料理", en: "Beijing, Shanghai, Cantonese & Yunnan", "zh-cn": "北京菜・上海菜・广东菜・云南菜" },
-      storeIds: ["laojiupu", "dingshangji-ueno", "yuegang-meishi-ueno", "shokusai-unnan-yushima"],
+      heading: { ja: "北京・上海・広東・雲南などの地方料理", en: "Beijing, Shanghai, Cantonese, Yunnan & other regions", "zh-cn": "北京菜・上海菜・广东菜・云南菜等地方菜" },
+      storeIds: [
+        "laojiupu",
+        "beijing-kaoyadian-ueno",
+        "dingshangji-ueno",
+        "yuegang-meishi-ueno",
+        "shokusai-unnan-yushima",
+        "wangsan-sijiacai-ueno",
+        "long-yan-ge-iriya",
+        "niu-mo-wang-ueno",
+      ],
     },
     {
       heading: { ja: "目的別の選び方", en: "Choosing by occasion", "zh-cn": "按需求选择" },
