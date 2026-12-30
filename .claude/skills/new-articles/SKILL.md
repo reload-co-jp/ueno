@@ -51,9 +51,13 @@ pnpm scrape && pnpm extract && pnpm dedupe-and-link
 `--since` には今日の日付（YYYY-MM-DD）を入れる。
 
 ```bash
-pnpm generate-articles && pnpm publish-drafts && pnpm enrich-articles 800 --since=YYYY-MM-DD && pnpm register-stores
+pnpm generate-articles && pnpm publish-drafts && pnpm enrich-articles 1200 --since=YYYY-MM-DD && pnpm register-stores
 ```
 
+- `generate-articles` は情報源ページと、Web検索で特定した公式ページ・プレスリリース・報道記事の本文を読み、1500〜2500字を目安に本文を書く。1件ごとに検索と取得が入るため、`run_in_background: true` で実行する。
+- 根拠に使ったページは `sources` に自動で追加される。追加されたURLが別の年・別会場の催しでないか確認する。
+- 加筆後も1200字未満の記事は、公式サイトやプレスリリースを自分で調べ、見どころ・料金・時間・予約方法などを補う。確認できる事実が無ければ短いままでよい（言い換えや一般論で字数を増やさない）。
+- 展覧会・主要イベントは `eventFee`・`eventLocation`・`eventOfficialUrl` も埋める。有料の催しの `eventFee` に「無料」の語を入れない（無料扱いになる）。
 - `register-stores` が番地不足などでスキップした新店舗は、住所を調べるかユーザーに確認して手動登録する。
   - 座標は国土地理院: `https://msearch.gsi.go.jp/address-search/AddressSearch?q=<住所>`
   - `data/stores.json` のフィールド: id, name, category, address, lat, lng, hours, openingDate, officialUrl, source, area

@@ -1,5 +1,12 @@
 import type { Category } from "@/lib/types"
-import { runClaudeText } from "./claude-cli"
+import { runClaudeJson } from "./claude-cli"
+import {
+  BODY_SCHEMA,
+  WRITING_RULES,
+  formatMaterials,
+  type BodyResult,
+  type Material,
+} from "./source-materials"
 
 // README「9. 記事生成」準拠テンプレート
 const TEMPLATES: Partial<Record<Category, string>> = {
@@ -7,29 +14,42 @@ const TEMPLATES: Partial<Record<Category, string>> = {
 
 概要
 
+店舗の特徴・主なメニューや商品
+
 店舗情報
 - 店名
 - 住所
 - 営業時間
+- 定休日
 - オープン日
 - アクセス`,
   event: `【上野】○○開催！○月○日から○○で
 
 概要
 
+見どころ・内容
+
 イベント情報
 - 開催期間
+- 開催時間
+- 休館日
 - 場所
 - 料金
+- 予約・参加方法
 - アクセス`,
   exhibition: `【上野】○○開催！○月○日から○○で
 
 概要
 
+見どころ・内容
+
 イベント情報
 - 開催期間
+- 開催時間
+- 休館日
 - 場所
 - 料金
+- 予約・参加方法
 - アクセス`,
 }
 
@@ -48,12 +68,20 @@ export interface ArticleInput {
   officialUrl: string | null
 }
 
-export const generateArticleBody = async (input: ArticleInput): Promise<string> => {
+// 失敗時はnull
+export const generateArticleBody = async (
+  input: ArticleInput,
+  materials: Material[],
+  venueInfo: string
+): Promise<BodyResult | null> => {
   const template = TEMPLATES[input.category]
 
   const prompt = `上野地域メディアの記事執筆担当として記事本文を書く。
-与えられた事実情報のみをもとに書き、事実の誇張・推測での穴埋めは禁止。不明な項目は箇条書きから省く。
-文字数は1200字以上を目安にし、概要部分は背景・魅力・周辺情報などを厚めに記述して読み応えのある文章にする。ただし事実にない内容の水増しは禁止。
+
+ルール:
+${WRITING_RULES}
+- 不明な項目は箇条書きから省く。
+- 開催期間は「2026年10月23日（金）〜10月25日（日）」のように年から書く。
 ${template ? `以下のテンプレート構成に従う:\n${template}` : "見出し・概要・箇条書き情報を含む記事構成にする。"}
 
 タイトル: ${input.title}
@@ -68,8 +96,13 @@ ${template ? `以下のテンプレート構成に従う:\n${template}` : "見�
 料金: ${input.fee ?? "不明"}
 公式URL: ${input.officialUrl ?? "不明"}
 
-上記事実のみを用いて記事本文を書け。本文以外の前置き・説明は出力しない。`
+会場の情報:
+${venueInfo}
 
-  const result = await runClaudeText(prompt)
-  return result ?? input.summary
+参考資料:
+${materials.length ? formatMaterials(materials) : "なし"}
+
+bodyに記事本文だけを入れる(前置き・説明は含めない)。used_materialsには本文の根拠に使った資料の番号を入れる。`
+
+  return runClaudeJson<BodyResult>(prompt, BODY_SCHEMA)
 }

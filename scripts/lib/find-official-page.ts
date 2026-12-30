@@ -2,7 +2,7 @@ import { execFile } from "node:child_process"
 import { promisify } from "node:util"
 
 // 一覧ページ(kensetsu.metro.tokyo.lg.jp/.../event等)に詳細ページ・画像が一切無いイベント向け。
-// イベント名・主催者からWeb検索し、主催団体側の公式詳細ページ(サイトまたはSNS告知)を特定する。
+// 記事の題名・主催者からWeb検索し、公式の詳細ページや告知など、内容を詳しく載せたページを特定する。
 // URLはLLMに創作させず、Web検索結果に実在するものだけを返させる(幻覚防止)。
 const execFileAsync = promisify(execFile)
 
@@ -11,9 +11,9 @@ const MAX_BUFFER = 10 * 1024 * 1024
 const SCHEMA = {
   type: "object",
   properties: {
-    official_url: { type: ["string", "null"] },
+    urls: { type: "array", items: { type: "string" } },
   },
-  required: ["official_url"],
+  required: ["urls"],
 }
 
 interface ClaudeResultJson {
@@ -21,21 +21,25 @@ interface ClaudeResultJson {
   structured_output?: unknown
 }
 
-// Web検索でイベントの公式詳細ページURLを1件特定する。見つからなければnull。
-export const findOfficialUrl = async (
-  eventName: string,
+// Web検索で対象の詳しいページURLを、信頼できる順に最大3件返す。見つからなければ空配列。
+export const findDetailUrls = async (
+  title: string,
   organizer: string | null,
-  area: string
-): Promise<string | null> => {
-  const prompt = `Web検索で次のイベントの公式詳細ページURLを1件特定する。
-イベント名: ${eventName}
+  area: string,
+  knownUrls: string[]
+): Promise<string[]> => {
+  const prompt = `Web検索で、次の催し・店舗・告知の内容を詳しく載せたページのURLを最大3件特定する。
+題名: ${title}
 主催者: ${organizer ?? "不明"}
 エリア: ${area}
+把握済みのURL(返さない): ${knownUrls.join(" ") || "なし"}
 
 ルール:
 - 検索結果に実在するURLのみを返す。自分で生成・推測したURLは絶対に返さない。
-- 主催団体の公式サイトを優先する。無ければ公式SNS(Instagram/X等)の該当イベント告知投稿でもよい。
-- 該当イベントについて確信を持てるページが見つからなければofficial_urlをnullにする。`
+- 主催団体・店舗・会場の公式サイトの該当ページを最優先し、次に主催者のプレスリリース、報道機関の記事の順に選ぶ。まとめサイトや個人ブログは選ばない。
+- 開催年・会場・店舗が題名の対象と一致するページだけを選ぶ。前年以前の開催や別会場のページは選ばない。
+- 今日の日付は${new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10)}。
+- 確信を持てるページが無ければurlsを空配列にする。`
 
   try {
     const { stdout } = await execFileAsync(
@@ -53,11 +57,14 @@ export const findOfficialUrl = async (
       { maxBuffer: MAX_BUFFER }
     )
     const parsed: ClaudeResultJson = JSON.parse(stdout)
-    if (parsed.is_error) return null
-    const result = parsed.structured_output as { official_url: string | null } | undefined
-    return result?.official_url ?? null
+    if (parsed.is_error) return []
+    const result = parsed.structured_output as { urls: string[] } | undefined
+    return (result?.urls ?? []).slice(0, 3)
   } catch (err) {
-    console.error("公式URL検索失敗:", err instanceof Error ? err.message : err)
-    return null
+    console.error(
+      "詳細ページ検索失敗:",
+      err instanceof Error ? err.message : err
+    )
+    return []
   }
 }

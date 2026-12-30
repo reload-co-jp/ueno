@@ -290,7 +290,7 @@ pnpm pipeline   # scrape → extract → dedupe → generate-articles → publis
 | `pnpm scrape` | `1-scrape.ts` | Webサイトスクレイピング → `data/raw/` |
 | `pnpm extract` | `2-extract.ts` | LLMによる構造化データ抽出 → `data/extracted/` |
 | `pnpm dedupe-and-link` | `3-dedupe-and-link.ts` | 重複判定・店舗施設と紐付け → `data/drafts/articles.json` |
-| `pnpm generate-articles` | `4-generate-articles.ts` | ドラフト本文生成(LLM) → `articles.json`上書き |
+| `pnpm generate-articles` | `4-generate-articles.ts` | 情報源・公式ページの本文を資料にドラフト本文生成(LLM) → `articles.json`上書き |
 | `pnpm publish-drafts` | `5-publish-drafts.ts` | `data/news.json`へマージし公開、drafts空リセット |
 | `pnpm register-stores` | `11-register-stores.ts` | 新店・リニューアル記事から店舗情報を抽出し`data/stores.json`へ登録・記事と紐付け(既定は直近3日分、`--all`で全期間) |
 | `pnpm translate` | `9-translate.ts` | 記事・店舗・スポットの英語/中国語訳 → `data/i18n/` |
