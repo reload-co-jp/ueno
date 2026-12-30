@@ -277,9 +277,8 @@ export const STORE_MENUS: Record<string, StoreMenu> = {
         note: { ja: "辛さを抑えたい人と分け合える", en: "Good for sharing with someone who wants less heat", "zh-cn": "适合与不太能吃辣的人分享" },
       },
       {
-        name: { ja: "富士山牛肉", en: "Mount Fuji beef", "zh-cn": "富士山牛肉" },
-        price: 1639,
-        note: { ja: "牛肉を山の形に高く盛る。価格は最小の量のもの", en: "Beef piled into a mountain; price is for the smallest size", "zh-cn": "牛肉堆成山形，价格为最小份" },
+        name: { ja: "富士山牛肉(1,639円から)", en: "Mount Fuji beef (from ¥1,639)", "zh-cn": "富士山牛肉（1,639日元起）" },
+        note: { ja: "牛肉を山の形に高く盛る", en: "Beef piled into a mountain", "zh-cn": "牛肉堆成山形" },
       },
       {
         name: { ja: "手作りかき氷", en: "House-made shaved ice", "zh-cn": "手工刨冰" },
